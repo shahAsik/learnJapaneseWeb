@@ -2,24 +2,38 @@ let jaVoices = [];
 let selectedVoice = null;
 let repeat2x = false;
 let voiceGender = localStorage.getItem("jlpt_voice_gender") === "male" ? "male" : "female";
+let maleManifest = {};
+let activeAudio = null;
 
-const MALE_HINTS = ["keita", "ichiro", "otoya", "naoki", "daichi", "takumi", "hattori", "male", "man"];
-const FEMALE_HINTS = ["nanami", "haruka", "ayumi", "kyoko", "mayu", "shiori", "sayaka", "female", "woman"];
+// Real native Japanese male voice identifiers across Windows/Edge, macOS/iOS, and Android Google TTS
+const MALE_HINTS = ["keita", "ichiro", "otoya", "naoki", "daichi", "takumi", "hattori", "x-jac", "x-jad", "x-jaf", "male", "man"];
+const FEMALE_HINTS = ["nanami", "haruka", "ayumi", "kyoko", "mayu", "shiori", "sayaka", "x-jab", "x-htm", "female", "woman"];
 
 function isMaleVoice(v) {
-  const n = (v?.name || "").toLowerCase();
+  const n = ((v?.name || "") + " " + (v?.voiceURI || "")).toLowerCase();
   return MALE_HINTS.some(k => n.includes(k));
 }
 
 function isFemaleVoice(v) {
-  const n = (v?.name || "").toLowerCase();
+  const n = ((v?.name || "") + " " + (v?.voiceURI || "")).toLowerCase();
   return FEMALE_HINTS.some(k => n.includes(k));
+}
+
+async function loadMaleManifest() {
+  try {
+    const res = await fetch("./audio/male/manifest.json");
+    if (res.ok) {
+      maleManifest = await res.json();
+    }
+  } catch {
+    maleManifest = {};
+  }
 }
 
 function updateGenderButton() {
   const btn = document.getElementById("voiceGenderBtn");
   if (!btn) return;
-  btn.textContent = voiceGender === "male" ? "👨 Male" : "👩 Female";
+  btn.textContent = voiceGender === "male" ? "👨 Male (Keita)" : "👩 Female";
   btn.classList.toggle("active", voiceGender === "male");
 }
 
@@ -34,14 +48,6 @@ function pickBestVoiceForGender() {
   return chosenIdx;
 }
 
-function getEffectivePitch() {
-  if (voiceGender === "male") {
-    // If real native male voice is selected, keep natural pitch; otherwise deepen pitch for male tone
-    return selectedVoice && isMaleVoice(selectedVoice) ? 1.0 : 0.72;
-  }
-  return selectedVoice && isMaleVoice(selectedVoice) ? 1.18 : 1.0;
-}
-
 export function setRepeat2x(val) {
   repeat2x = Boolean(val);
 }
@@ -51,6 +57,8 @@ export function getRepeat2x() {
 }
 
 export function initVoices() {
+  loadMaleManifest();
+
   const load = () => {
     const all = speechSynthesis.getVoices();
     jaVoices = all.filter(v => v.lang && v.lang.toLowerCase().startsWith("ja"));
@@ -61,7 +69,7 @@ export function initVoices() {
     if (jaVoices.length === 0) {
       if (banner) banner.style.display = "block";
       const opt = document.createElement("option");
-      opt.textContent = voiceGender === "male" ? "👨 Default ja-JP (Male)" : "👩 Default ja-JP (Auto)";
+      opt.textContent = voiceGender === "male" ? "👨 Keita Neural (MP3)" : "👩 Default ja-JP";
       sel.appendChild(opt);
       selectedVoice = null;
     } else {
@@ -118,24 +126,66 @@ export function initVoices() {
 }
 
 export function cancelSpeech() {
-  speechSynthesis.cancel();
+  if (activeAudio) {
+    try {
+      activeAudio.pause();
+      activeAudio.currentTime = 0;
+    } catch {}
+    activeAudio = null;
+  }
+  if (window.speechSynthesis) {
+    speechSynthesis.cancel();
+  }
+}
+
+function playMp3Once(url, speed, onEnd, onFail) {
+  const audio = new Audio(url);
+  audio.playbackRate = Math.max(0.5, Math.min(2.0, speed));
+  activeAudio = audio;
+  audio.onended = () => {
+    if (activeAudio === audio) activeAudio = null;
+    if (onEnd) onEnd();
+  };
+  audio.onerror = () => {
+    if (activeAudio === audio) activeAudio = null;
+    if (onFail) onFail();
+  };
+  audio.play().catch(() => {
+    if (activeAudio === audio) activeAudio = null;
+    if (onFail) onFail();
+  });
+}
+
+function speakSystemOnce(text, speed, cb) {
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "ja-JP";
+  u.rate = speed;
+  u.pitch = voiceGender === "male" && (!selectedVoice || !isMaleVoice(selectedVoice)) ? 0.72 : 1.0;
+  if (selectedVoice) u.voice = selectedVoice;
+  u.onend = () => cb && cb();
+  u.onerror = () => cb && cb();
+  speechSynthesis.speak(u);
 }
 
 export function speakText(text, onEnd) {
-  speechSynthesis.cancel();
+  cancelSpeech();
+  const clean = String(text || "").trim();
+  if (!clean) {
+    if (onEnd) onEnd();
+    return;
+  }
   const speedEl = document.getElementById("speedSelect");
   const speed = speedEl ? parseFloat(speedEl.value) : 0.82;
-  const pitch = getEffectivePitch();
+  const mp3File = voiceGender === "male" ? maleManifest[clean] : null;
+
   const speakOnce = (cb) => {
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "ja-JP";
-    u.rate = speed;
-    u.pitch = pitch;
-    if (selectedVoice) u.voice = selectedVoice;
-    u.onend = () => cb && cb();
-    u.onerror = () => cb && cb();
-    speechSynthesis.speak(u);
+    if (mp3File) {
+      playMp3Once(`./audio/male/${mp3File}`, speed, cb, () => speakSystemOnce(clean, speed, cb));
+    } else {
+      speakSystemOnce(clean, speed, cb);
+    }
   };
+
   if (repeat2x) {
     speakOnce(() => setTimeout(() => speakOnce(onEnd), 350));
   } else {
@@ -144,12 +194,15 @@ export function speakText(text, onEnd) {
 }
 
 export function speakWithRate(text, rateOverride) {
-  speechSynthesis.cancel();
+  cancelSpeech();
+  const clean = String(text || "").trim();
+  if (!clean) return;
   const speedEl = document.getElementById("speedSelect");
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "ja-JP";
-  u.rate = rateOverride || (speedEl ? parseFloat(speedEl.value) : 0.82);
-  u.pitch = getEffectivePitch();
-  if (selectedVoice) u.voice = selectedVoice;
-  speechSynthesis.speak(u);
+  const speed = rateOverride || (speedEl ? parseFloat(speedEl.value) : 0.82);
+  const mp3File = voiceGender === "male" ? maleManifest[clean] : null;
+  if (mp3File) {
+    playMp3Once(`./audio/male/${mp3File}`, speed, null, () => speakSystemOnce(clean, speed, null));
+  } else {
+    speakSystemOnce(clean, speed, null);
+  }
 }
