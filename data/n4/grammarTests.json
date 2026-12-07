@@ -1,0 +1,2552 @@
+[
+  {
+    "id": 2001,
+    "lesson": 26,
+    "cat": "grammar",
+    "q_jp": "あたまが いたい（　）。",
+    "q_romaji": "Atama ga itai ( ).",
+    "q_bn": "আমার মাথা ব্যথা করছে (কারণ ব্যাখ্যা)।",
+    "options": [
+      "んです (n desu)",
+      "なんです (nan desu)",
+      "のですか (no desu ka)",
+      "でしょう (deshō)"
+    ],
+    "ans": 0,
+    "exp": "い-adjective-এর পরে ব্যাখ্যা দিতে সরাসরি んです বসে (なんです নয়)।",
+    "tts": "あたまがいたいんです"
+  },
+  {
+    "id": 2002,
+    "lesson": 26,
+    "cat": "grammar",
+    "q_jp": "きのうは びょうき（　）んです。",
+    "q_romaji": "Kinō wa byōki ( ) n desu.",
+    "q_bn": "গতকাল আমি অসুস্থ ছিলাম।",
+    "options": [
+      "だった (datta)",
+      "な (na)",
+      "でした (deshita)",
+      "だ (da)"
+    ],
+    "ans": 0,
+    "exp": "অতীতকালের Noun-এর সাথে んです বসাতে Plain Past だった বসে।",
+    "tts": "きのうはびょうきだったんです"
+  },
+  {
+    "id": 2003,
+    "lesson": 26,
+    "cat": "grammar",
+    "q_jp": "どこで カメラを かったら（　）。",
+    "q_romaji": "Doko de kamera o kattara ( ).",
+    "q_bn": "কোথায় ক্যামেরা কিনলে ভালো হবে?",
+    "options": [
+      "いいですか (ii desu ka)",
+      "ほしいですか (hoshii desu ka)",
+      "すみますか (sumimasu ka)",
+      "なりますか (narimasu ka)"
+    ],
+    "ans": 0,
+    "exp": "পরামর্শ চাইতে V た-form + ら いいですか ব্যবহৃত হয়।",
+    "tts": "どこでカメラをかったらいいですか"
+  },
+  {
+    "id": 2004,
+    "lesson": 26,
+    "cat": "grammar",
+    "q_jp": "えきへ いきたい（　）、みちを おしえてください。",
+    "q_romaji": "Eki e ikitai ( ), michi o oshiete kudasai.",
+    "q_bn": "স্টেশনে যেতে চাই, দয়া করে রাস্তাটা বলবেন।",
+    "options": [
+      "んですが (n desu ga)",
+      "んですから (n desu kara)",
+      "のに (noni)",
+      "ので (node)"
+    ],
+    "ans": 0,
+    "exp": "বিনয়ের সাথে অনুরোধের ভূমিকা তৈরি করতে ～んですが বসে।",
+    "tts": "えきへいきたいんですが、みちをおしえてください"
+  },
+  {
+    "id": 2005,
+    "lesson": 26,
+    "cat": "grammar",
+    "q_jp": "どうして きのう やすんだ（　）。",
+    "q_romaji": "Dōshite kinō yasunda ( ).",
+    "q_bn": "গতকাল কেন ছুটি নিয়েছিলেন?",
+    "options": [
+      "んですか (n desu ka)",
+      "なんですか (nan desu ka)",
+      "ですか (desu ka)",
+      "ますか (masu ka)"
+    ],
+    "ans": 0,
+    "exp": "কারণ জানতে চাইলে V Plain + んですか বসে।",
+    "tts": "どうしてきのうやすんだんですか"
+  },
+  {
+    "id": 2006,
+    "lesson": 26,
+    "cat": "grammar",
+    "q_jp": "かれは にほんじんな（　）、かんじが よめません。",
+    "q_romaji": "Kare wa Nihonjin na ( ), kanji ga yomemasen.",
+    "q_bn": "সে জাপানি হওয়া সত্ত্বেও কানজি পড়তে পারে না।",
+    "options": [
+      "のに (noni)",
+      "ので (node)",
+      "から (kara)",
+      "ため (tame)"
+    ],
+    "ans": 0,
+    "exp": "প্রত্যাশার বিপরীত ফল বোঝাতে Noun + なのに বসে।",
+    "tts": "かれはにほんじんなのに、かんじがよめません"
+  },
+  {
+    "id": 2007,
+    "lesson": 27,
+    "cat": "conjugation",
+    "q_jp": "「よみます」(পড়া) এর Potential Form (পড়তে পারি) কোনটি?",
+    "q_romaji": "Potential form of 'yomimasu'?",
+    "q_bn": "আমি পড়তে পারি।",
+    "options": [
+      "よめます (yomemasu)",
+      "よまれます (yomaremasu)",
+      "よみます (yomimasu)",
+      "よませます (yomasemasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 ক্রিয়ায় u-ধ্বনিকে e-ধ্বনি করে ます/る বসালে Potential Form হয়: よむ → よめる (よめます)।",
+    "tts": "よめます"
+  },
+  {
+    "id": 2008,
+    "lesson": 27,
+    "cat": "grammar",
+    "q_jp": "わたしは かんじ（　）よめます。",
+    "q_romaji": "Watashi wa kanji ( ) yomemasu.",
+    "q_bn": "আমি কানজি পড়তে পারি।",
+    "options": [
+      "が (ga)",
+      "を (o)",
+      "で (de)",
+      "へ (e)"
+    ],
+    "ans": 0,
+    "exp": "সম্ভাব্য ক্রিয়ার (Potential) আগে কর্মের সাথে সাধারণত が বসে।",
+    "tts": "わたしはかんじがよめます"
+  },
+  {
+    "id": 2009,
+    "lesson": 27,
+    "cat": "grammar",
+    "q_jp": "ひらがな（　）かけません。",
+    "q_romaji": "Hiragana ( ) kakemasen.",
+    "q_bn": "আমি শুধু হিরাগানাই লিখতে পারি।",
+    "options": [
+      "しか (shika)",
+      "だけ (dake)",
+      "ばかり (bakari)",
+      "も (mo)"
+    ],
+    "ans": 0,
+    "exp": "না-বোধক ক্রিয়ার (かけません) সাথে 'শুধুমাত্র' বোঝাতে しか বসে।",
+    "tts": "ひらがなしかかけません"
+  },
+  {
+    "id": 2010,
+    "lesson": 27,
+    "cat": "grammar",
+    "q_jp": "まどから ふじさんが（　）。",
+    "q_romaji": "Mado kara Fujisan ga ( ).",
+    "q_bn": "জানালা দিয়ে ফুজি পর্বত দেখা যায়।",
+    "options": [
+      "みえます (miemasu)",
+      "みられます (miraremasu)",
+      "みます (mimasu)",
+      "きこえます (kikoemasu)"
+    ],
+    "ans": 0,
+    "exp": "স্বাভাবিকভাবে চোখে পড়া বোঝাতে 見えます (miemasu) বসে।",
+    "tts": "まどからふじさんがみえます"
+  },
+  {
+    "id": 2011,
+    "lesson": 27,
+    "cat": "conjugation",
+    "q_jp": "「きます」(আসা) এর Potential Form (আসতে পারা) কোনটি?",
+    "q_romaji": "Potential form of 'kimasu'?",
+    "q_bn": "আসতে পারি।",
+    "options": [
+      "こられます (koraremasu)",
+      "きられます (kiraremasu)",
+      "きます (kimasu)",
+      "こさせます (kosasemasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 3 ব্যতিক্রম: くる → こられる (こられます)।",
+    "tts": "こられます"
+  },
+  {
+    "id": 2012,
+    "lesson": 27,
+    "cat": "grammar",
+    "q_jp": "となりの へやから おんがくが（　）。",
+    "q_romaji": "Tonari no heya kara ongaku ga ( ).",
+    "q_bn": "পাশের ঘর থেকে গান শোনা যাচ্ছে।",
+    "options": [
+      "きこえます (kikoemasu)",
+      "きけます (kikemasu)",
+      "ききます (kikimasu)",
+      "みえます (miemasu)"
+    ],
+    "ans": 0,
+    "exp": "স্বাভাবিকভাবে কানে শব্দ আসা বোঝাতে 聞こえます (kikoemasu) বসে।",
+    "tts": "となりのへやからおんがくがきこえます"
+  },
+  {
+    "id": 2013,
+    "lesson": 28,
+    "cat": "grammar",
+    "q_jp": "おんがくを（　）べんきょうします。",
+    "q_romaji": "Ongaku o ( ) benkyō shimasu.",
+    "q_bn": "গান শুনতে শুনতে পড়াশোনা করি।",
+    "options": [
+      "ききながら (kikinagara)",
+      "きいてながら (kiite nagara)",
+      "きくながら (kiku nagara)",
+      "きいたながら (kiita nagara)"
+    ],
+    "ans": 0,
+    "exp": "একসাথে দুটি কাজ বোঝাতে V1-এর ます-stem + ながら বসে।",
+    "tts": "おんがくをききながらべんきょうします"
+  },
+  {
+    "id": 2014,
+    "lesson": 28,
+    "cat": "grammar",
+    "q_jp": "この みせは やすい（　）、おいしい（　）、よく きます。",
+    "q_romaji": "Kono mise wa yasui ( ), oishii ( ), yoku kimasu.",
+    "q_bn": "এই দোকান সস্তাও, সুস্বাদুও, তাই প্রায়ই আসি।",
+    "options": [
+      "し / し (shi / shi)",
+      "て / て (te / te)",
+      "から / から (kara / kara)",
+      "けど / けど (kedo / kedo)"
+    ],
+    "ans": 0,
+    "exp": "একাধিক গুণ বা কারণ তালিকা করে বলতে ～し、～し ব্যবহৃত হয়।",
+    "tts": "このみせはやすいし、おいしいし、よくきます"
+  },
+  {
+    "id": 2015,
+    "lesson": 28,
+    "cat": "grammar",
+    "q_jp": "この へやは ひろいです。（　）、えきから ちかいです。",
+    "q_romaji": "Kono heya wa hiroi desu. ( ), eki kara chikai desu.",
+    "q_bn": "এই ঘরটা বড়। তাছাড়া, স্টেশনের কাছে।",
+    "options": [
+      "それに (soreni)",
+      "それで (sorede)",
+      "しかし (shikashi)",
+      "だから (dakara)"
+    ],
+    "ans": 0,
+    "exp": "অতিরিক্ত ভালো/খারাপ তথ্য যোগ করতে それに (তাছাড়া) বসে।",
+    "tts": "このへやはひろいです。それに、えきからちかいです"
+  },
+  {
+    "id": 2016,
+    "lesson": 28,
+    "cat": "grammar",
+    "q_jp": "あたまが いたかったです。（　）、やすみました。",
+    "q_romaji": "Atama ga itakatta desu. ( ), yasumimashita.",
+    "q_bn": "মাথা ব্যথা ছিল। সেই কারণে ছুটি নিয়েছি।",
+    "options": [
+      "それで (sorede)",
+      "それに (soreni)",
+      "でも (demo)",
+      "ところが (tokoro ga)"
+    ],
+    "ans": 0,
+    "exp": "আগের বাক্যের কারণের ফলাফল দেখাতে それで (তাই/সেই কারণে) বসে।",
+    "tts": "あたまがいたかったです。それで、やすみました"
+  },
+  {
+    "id": 2017,
+    "lesson": 28,
+    "cat": "grammar",
+    "q_jp": "はたらき（　）だいがくで べんきょうしています。",
+    "q_romaji": "Hataraki ( ) daigaku de benkyō shite imasu.",
+    "q_bn": "কাজ করতে করতে বিশ্ববিদ্যালয়ে পড়ছি।",
+    "options": [
+      "ながら (nagara)",
+      "あいだに (aida ni)",
+      "まま (mama)",
+      "うちに (uchi ni)"
+    ],
+    "ans": 0,
+    "exp": "একই ব্যক্তি একসাথে দুটি কাজ করলে V ます-stem + ながら বসে।",
+    "tts": "はたらきながらだいがくでべんきょうしています"
+  },
+  {
+    "id": 2018,
+    "lesson": 29,
+    "cat": "grammar",
+    "q_jp": "まどが（　）います。",
+    "q_romaji": "Mado ga ( ) imasu.",
+    "q_bn": "জানালাটা বন্ধ আছে।",
+    "options": [
+      "しまって (shimatte)",
+      "しめて (shimete)",
+      "あけて (akete)",
+      "おいて (oite)"
+    ],
+    "ans": 0,
+    "exp": "বর্তমান অবস্থা বোঝাতে অকর্মক ক্রিয়া (閉まります) + ています বসে।",
+    "tts": "まどがしまっています"
+  },
+  {
+    "id": 2019,
+    "lesson": 29,
+    "cat": "grammar",
+    "q_jp": "でんしゃに かさを わすれて（　）。",
+    "q_romaji": "Densha ni kasa o wasurete ( ).",
+    "q_bn": "ট্রেনে ছাতাটা ভুলে ফেলে এসেছি (আফসোস)।",
+    "options": [
+      "しまいました (shimaimashita)",
+      "おきました (okimashita)",
+      "みました (mimashita)",
+      "あります (arimasu)"
+    ],
+    "ans": 0,
+    "exp": "অনিচ্ছাকৃত ভুল বা আফসোস প্রকাশ করতে V て-form + しまいました বসে।",
+    "tts": "でんしゃにかさをわすれてしまいました"
+  },
+  {
+    "id": 2020,
+    "lesson": 29,
+    "cat": "grammar",
+    "q_jp": "この ほんは もう ぜんぶ よんで（　）。",
+    "q_romaji": "Kono hon wa mō zenbu yonde ( ).",
+    "q_bn": "এই বইটা পুরোপুরি পড়ে শেষ করে ফেলেছি।",
+    "options": [
+      "しまいました (shimaimashita)",
+      "あります (arimasu)",
+      "きます (kimasu)",
+      "いきます (ikimasu)"
+    ],
+    "ans": 0,
+    "exp": "কাজটি সম্পূর্ণ শেষ করে ফেলা বোঝাতেও ～てしまいました বসে।",
+    "tts": "このほんはもうぜんぶよんでしまいました"
+  },
+  {
+    "id": 2021,
+    "lesson": 29,
+    "cat": "grammar",
+    "q_jp": "この いすは（　）います。",
+    "q_romaji": "Kono isu wa ( ) imasu.",
+    "q_bn": "এই চেয়ারটা ভাঙা আছে।",
+    "options": [
+      "こわれて (kowarete)",
+      "こわして (kowashite)",
+      "こわされて (kowasarete)",
+      "こわらせて (kowarasete)"
+    ],
+    "ans": 0,
+    "exp": "ভাঙা অবস্থা বোঝাতে অকর্মক ক্রিয়া こわれます → こわれています বসে।",
+    "tts": "このいすはこわれています"
+  },
+  {
+    "id": 2022,
+    "lesson": 29,
+    "cat": "grammar",
+    "q_jp": "パスポートを なくして（　）。",
+    "q_romaji": "Pasupōto o nakushite ( ).",
+    "q_bn": "পাসপোর্টটা হারিয়ে ফেলেছি!",
+    "options": [
+      "しまいました (shimaimashita)",
+      "おきました (okimashita)",
+      "みました (mimashita)",
+      "あります (arimasu)"
+    ],
+    "ans": 0,
+    "exp": "দুঃখজনক বা অনিচ্ছাকৃত ঘটনা বোঝাতে ～てしまいました বসে।",
+    "tts": "パスポートをなくしてしまいました"
+  },
+  {
+    "id": 2023,
+    "lesson": 29,
+    "cat": "grammar",
+    "q_jp": "でんきが（　）います。",
+    "q_romaji": "Denki ga ( ) imasu.",
+    "q_bn": "লাইটটা জ্বলছে।",
+    "options": [
+      "ついて (tsuite)",
+      "つけて (tsukete)",
+      "けして (keshite)",
+      "しめて (shimete)"
+    ],
+    "ans": 0,
+    "exp": "বর্তমান অবস্থা বোঝাতে অকর্মক ক্রিয়া つきます → ついています বসে।",
+    "tts": "でんきがついています"
+  },
+  {
+    "id": 2024,
+    "lesson": 30,
+    "cat": "grammar",
+    "q_jp": "かべに カレンダーが かけて（　）。",
+    "q_romaji": "Kabe ni karendā ga kakete ( ).",
+    "q_bn": "দেয়ালে ক্যালেন্ডার টাঙানো আছে।",
+    "options": [
+      "あります (arimasu)",
+      "います (imasu)",
+      "しまいます (shimaimasu)",
+      "きます (kimasu)"
+    ],
+    "ans": 0,
+    "exp": "সকর্মক ক্রিয়া (かけます) + てあります দিয়ে উদ্দেশ্যমূলক অবস্থা বোঝায়।",
+    "tts": "かべにカレンダーがかけてあります"
+  },
+  {
+    "id": 2025,
+    "lesson": 30,
+    "cat": "grammar",
+    "q_jp": "りょこうの まえに ホテルを よやくして（　）。",
+    "q_romaji": "Ryokō no mae ni hoteru o yoyaku shite ( ).",
+    "q_bn": "ভ্রমণের আগে হোটেল বুক করে রাখব।",
+    "options": [
+      "おきます (okimasu)",
+      "しまいます (shimaimasu)",
+      "あります (arimasu)",
+      "みます (mimasu)"
+    ],
+    "ans": 0,
+    "exp": "ভবিষ্যতের প্রস্তুতির জন্য আগে থেকে করে রাখা বোঝাতে ～ておきます বসে।",
+    "tts": "りょこうのまえにホテルをよやくしておきます"
+  },
+  {
+    "id": 2026,
+    "lesson": 30,
+    "cat": "grammar",
+    "q_jp": "つくえの うえに メモ（　）おいてあります。",
+    "q_romaji": "Tsukue no ue ni memo ( ) oite arimasu.",
+    "q_bn": "টেবিলের ওপর নোট রাখা আছে।",
+    "options": [
+      "が (ga)",
+      "を (o)",
+      "で (de)",
+      "へ (e)"
+    ],
+    "ans": 0,
+    "exp": "～てあります গঠনে কর্মের সাথে を বদলে が বসে।",
+    "tts": "つくえのうえにメモがおいてあります"
+  },
+  {
+    "id": 2027,
+    "lesson": 30,
+    "cat": "grammar",
+    "q_jp": "つかった はさみは ここに もどして（　）ください。",
+    "q_romaji": "Tsukatta hasami wa koko ni modoshite ( ) kudasai.",
+    "q_bn": "ব্যবহারের পর কাঁচিটা এখানে রেখে দেবেন।",
+    "options": [
+      "おいて (oite)",
+      "しまって (shimatte)",
+      "あって (atte)",
+      "みて (mite)"
+    ],
+    "ans": 0,
+    "exp": "পরবর্তী ব্যবহারের জন্য রেখে দেওয়া বোঝাতে もどしておいてください বসে।",
+    "tts": "つかったはさみはここにもどしておいてください"
+  },
+  {
+    "id": 2028,
+    "lesson": 30,
+    "cat": "grammar",
+    "q_jp": "あした テストが あるので、ふくしゅうして（　）。",
+    "q_romaji": "Ashita tesuto ga aru node, fukushū shite ( ).",
+    "q_bn": "কাল পরীক্ষা তাই আগে থেকে রিভিশন দিয়ে রাখব।",
+    "options": [
+      "おきます (okimasu)",
+      "しまいます (shimaimasu)",
+      "あります (arimasu)",
+      "きます (kimasu)"
+    ],
+    "ans": 0,
+    "exp": "পূর্বপ্রস্তুতি বোঝাতে V て-form + おきます বসে।",
+    "tts": "あしたテストがあるので、ふくしゅうしておきます"
+  },
+  {
+    "id": 2029,
+    "lesson": 31,
+    "cat": "conjugation",
+    "q_jp": "「いきます」(যাওয়া) এর Volitional Form (চলো যাই) কোনটি?",
+    "q_romaji": "Volitional form of 'ikimasu'?",
+    "q_bn": "চলো যাই।",
+    "options": [
+      "いこう (ikō)",
+      "いけよう (ikeyō)",
+      "いよう (iyō)",
+      "いかう (ikau)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 ক্রিয়ায় u→o+う হয়: いく → いこう।",
+    "tts": "いこう"
+  },
+  {
+    "id": 2030,
+    "lesson": 31,
+    "cat": "conjugation",
+    "q_jp": "「たべます」(খাওয়া) এর Volitional Form (চলো খাই) কোনটি?",
+    "q_romaji": "Volitional form of 'tabemasu'?",
+    "q_bn": "চলো খাই।",
+    "options": [
+      "たべよう (tabeyō)",
+      "たぼう (tabō)",
+      "たべろう (taberō)",
+      "たべるう (taberū)"
+    ],
+    "ans": 0,
+    "exp": "Group 2 ক্রিয়ায় る বাদ দিয়ে よう বসে: たべる → たべよう।",
+    "tts": "たべよう"
+  },
+  {
+    "id": 2031,
+    "lesson": 31,
+    "cat": "grammar",
+    "q_jp": "らいねん にほんへ いこうと（　）。",
+    "q_romaji": "Rainen Nihon e ikō to ( ).",
+    "q_bn": "আগামী বছর জাপানে যাব বলে ভাবছি।",
+    "options": [
+      "おもっています (omotte imasu)",
+      "いいます (iimasu)",
+      "します (shimasu)",
+      "なります (narimasu)"
+    ],
+    "ans": 0,
+    "exp": "নিজের পরিকল্পনা বোঝাতে Volitional + と思っています বসে।",
+    "tts": "らいねんにほんへいこうとおもっています"
+  },
+  {
+    "id": 2032,
+    "lesson": 31,
+    "cat": "grammar",
+    "q_jp": "あしたは どこへも いかない（　）です。",
+    "q_romaji": "Ashita wa doko e mo ikanai ( ) desu.",
+    "q_bn": "আগামীকাল কোথাও না যাওয়ার ইচ্ছা আছে।",
+    "options": [
+      "つもり (tsumori)",
+      "よてい (yotei)",
+      "はず (hazu)",
+      "ところ (tokoro)"
+    ],
+    "ans": 0,
+    "exp": "দৃঢ় ইচ্ছা (না করার ইচ্ছা) বোঝাতে V ない-form + つもりです বসে।",
+    "tts": "あしたはどこへもいかないつもりです"
+  },
+  {
+    "id": 2033,
+    "lesson": 31,
+    "cat": "grammar",
+    "q_jp": "あしたから まいにち はしる（　）。",
+    "q_romaji": "Ashita kara mainichi hashiru ( ).",
+    "q_bn": "আগামীকাল থেকে প্রতিদিন দৌড়ানোর সিদ্ধান্ত নিয়েছি।",
+    "options": [
+      "ことにします (koto ni shimasu)",
+      "ことになります (koto ni narimasu)",
+      "ことができます (koto ga dekimasu)",
+      "ことがあります (koto ga arimasu)"
+    ],
+    "ans": 0,
+    "exp": "নিজের ব্যক্তিগত সিদ্ধান্ত বোঝাতে V Dict + ことにします বসে।",
+    "tts": "あしたからまいにちはしることにします"
+  },
+  {
+    "id": 2034,
+    "lesson": 31,
+    "cat": "grammar",
+    "q_jp": "らいげつ 大阪へ てんきんする（　）。",
+    "q_romaji": "Raigetsu Ōsaka e tenkin suru ( ).",
+    "q_bn": "আগামী মাসে ওসাকায় বদলি হওয়া ঠিক হয়েছে।",
+    "options": [
+      "ことになりました (koto ni narimashita)",
+      "ことにしました (koto ni shimashita)",
+      "つもりでした (tsumori deshita)",
+      "ところでした (tokoro deshita)"
+    ],
+    "ans": 0,
+    "exp": "কোম্পানি বা বাইরের সিদ্ধান্তে কিছু স্থির হলে ～ことになりました বসে।",
+    "tts": "らいげつおおさかへてんきんすることになりました"
+  },
+  {
+    "id": 2035,
+    "lesson": 31,
+    "cat": "conjugation",
+    "q_jp": "「します」(করা) এর Volitional Form (চলো করি) কোনটি?",
+    "q_romaji": "Volitional form of 'shimasu'?",
+    "q_bn": "চলো করি।",
+    "options": [
+      "しよう (shiyō)",
+      "しろ (shiro)",
+      "すろう (surō)",
+      "せよう (seyō)"
+    ],
+    "ans": 0,
+    "exp": "Group 3 ব্যতিক্রম: する → しよう।",
+    "tts": "しよう"
+  },
+  {
+    "id": 2036,
+    "lesson": 32,
+    "cat": "grammar",
+    "q_jp": "まいにち うんどう（　）ほうがいいですよ。",
+    "q_romaji": "Mainichi undō ( ) hō ga ii desu yo.",
+    "q_bn": "প্রতিদিন ব্যায়াম করা ভালো।",
+    "options": [
+      "した (shita)",
+      "する (suru)",
+      "して (shite)",
+      "しよう (shiyō)"
+    ],
+    "ans": 0,
+    "exp": "হ্যাঁ-বোধক উপদেশ দিতে সবসময় V た-form + ほうがいい বসে।",
+    "tts": "まいにちうんどうしたほうがいいですよ"
+  },
+  {
+    "id": 2037,
+    "lesson": 32,
+    "cat": "grammar",
+    "q_jp": "ねつが あるなら、おふろに（　）ほうがいいです。",
+    "q_romaji": "Netsu ga aru nara, ofuro ni ( ) hō ga ii desu.",
+    "q_bn": "জ্বর থাকলে গোসল না করাই ভালো।",
+    "options": [
+      "はいらない (hairanai)",
+      "はいらなかった (hairanakatta)",
+      "はいってない (haittenai)",
+      "はいる (hairu)"
+    ],
+    "ans": 0,
+    "exp": "না-বোধক উপদেশে সবসময় V ない-form + ほうがいい বসে।",
+    "tts": "ねつがあるなら、おふろにはいらないほうがいいです"
+  },
+  {
+    "id": 2038,
+    "lesson": 32,
+    "cat": "grammar",
+    "q_jp": "ごごから あめが ふる（　）。",
+    "q_romaji": "Gogo kara ame ga furu ( ).",
+    "q_bn": "বিকেল থেকে হয়তো বৃষ্টি হতে পারে।",
+    "options": [
+      "かもしれません (kamoshiremasen)",
+      "つもりです (tsumori desu)",
+      "ばかりです (bakari desu)",
+      "とおりです (tōri desu)"
+    ],
+    "ans": 0,
+    "exp": "অনিশ্চিত সম্ভাবনা ('হয়তো') বোঝাতে Plain Form + かもしれません বসে।",
+    "tts": "ごごからあめがふるかもしれません"
+  },
+  {
+    "id": 2039,
+    "lesson": 32,
+    "cat": "grammar",
+    "q_jp": "あしたは たぶん はれる（　）。",
+    "q_romaji": "Ashita wa tabun hareru ( ).",
+    "q_bn": "আগামীকাল সম্ভবত রোদ উঠবে।",
+    "options": [
+      "でしょう (deshō)",
+      "そうです (sō desu)",
+      "はずです (hazu desu)",
+      "べきです (beki desu)"
+    ],
+    "ans": 0,
+    "exp": "たぶん-এর সাথে বক্তার জোরালো অনুমান বোঝাতে でしょう বসে।",
+    "tts": "あしたはたぶんはれるでしょう"
+  },
+  {
+    "id": 2040,
+    "lesson": 32,
+    "cat": "grammar",
+    "q_jp": "かれは まだ かいしゃに いる（　）。",
+    "q_romaji": "Kare wa mada kaisha ni iru ( ).",
+    "q_bn": "সে হয়তো এখনো অফিসেই আছে।",
+    "options": [
+      "かもしれません (kamoshiremasen)",
+      "ほうがいいです (hō ga ii desu)",
+      "つもりです (tsumori desu)",
+      "ばかりです (bakari desu)"
+    ],
+    "ans": 0,
+    "exp": "অনিশ্চিত সম্ভাবনা বোঝাতে Plain + かもしれません বসে।",
+    "tts": "かれはまだかいしゃにいるかもしれません"
+  },
+  {
+    "id": 2041,
+    "lesson": 33,
+    "cat": "conjugation",
+    "q_jp": "「はしります」(দৌড়ানো) এর Imperative Form (আদেশ: দৌড়াও!) কোনটি?",
+    "q_romaji": "Imperative form of 'hashirimasu'?",
+    "q_bn": "দৌড়াও!",
+    "options": [
+      "はしれ (hashire)",
+      "はしろ (hashiro)",
+      "はしら (hashira)",
+      "はしり (hashiri)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 ক্রিয়ায় u→e হয়: はしる → はしれ।",
+    "tts": "はしれ"
+  },
+  {
+    "id": 2042,
+    "lesson": 33,
+    "cat": "grammar",
+    "q_jp": "ここに はいる（　）！（প্রবেশ নিষেধ!）",
+    "q_romaji": "Koko ni hairu ( )!",
+    "q_bn": "এখানে ঢুকো না!",
+    "options": [
+      "な (na)",
+      "ない (nai)",
+      "ろ (ro)",
+      "よ (yo)"
+    ],
+    "ans": 0,
+    "exp": "Prohibitive Form (সরাসরি নিষেধ) = V Dictionary Form + な।",
+    "tts": "ここにはいるな"
+  },
+  {
+    "id": 2043,
+    "lesson": 33,
+    "cat": "grammar",
+    "q_jp": "あそこに 「きつえんきんし」と（　）。",
+    "q_romaji": "Asoko ni 'kitsuen kinshi' to ( ).",
+    "q_bn": "ওখানে 'ধূমপান নিষেধ' লেখা আছে।",
+    "options": [
+      "かいてあります (kaite arimasu)",
+      "かいています (kaite imasu)",
+      "かきます (kakimasu)",
+      "かきました (kakimashita)"
+    ],
+    "ans": 0,
+    "exp": "সাইনবোর্ডে কী লেখা আছে বোঝাতে ～と書いてあります বসে।",
+    "tts": "あそこにきつえんきんしとかいてあります"
+  },
+  {
+    "id": 2044,
+    "lesson": 33,
+    "cat": "grammar",
+    "q_jp": "ミラーさんは あした やすむと（　）。",
+    "q_romaji": "Mirā-san wa ashita yasumu to ( ).",
+    "q_bn": "মিলার বলছিলেন যে কাল ছুটি নেবেন।",
+    "options": [
+      "いっていました (itte imashita)",
+      "いいます (iimasu)",
+      "ききました (kikimashita)",
+      "みました (mimashita)"
+    ],
+    "ans": 0,
+    "exp": "অন্য কারো কথা পরোক্ষভাবে জানাতে Plain + と言っていました বসে।",
+    "tts": "ミラーさんはあしたやすむといっていました"
+  },
+  {
+    "id": 2045,
+    "lesson": 33,
+    "cat": "conjugation",
+    "q_jp": "「たべます」(খাওয়া) এর Imperative Form (আদেশ: খাও!) কোনটি?",
+    "q_romaji": "Imperative form of 'tabemasu'?",
+    "q_bn": "খাও!",
+    "options": [
+      "たべろ (tabero)",
+      "たべれ (tabere)",
+      "たべな (tabena)",
+      "たべよう (tabeyō)"
+    ],
+    "ans": 0,
+    "exp": "Group 2 ক্রিয়ায় る বাদ দিয়ে ろ বসালে Imperative Form হয়: たべる → たべろ।",
+    "tts": "たべろ"
+  },
+  {
+    "id": 2046,
+    "lesson": 33,
+    "cat": "grammar",
+    "q_jp": "「立入禁止」は はいるなと いう（　）です。",
+    "q_romaji": "'Tachiiri kinshi' wa hairu na to iu ( ) desu.",
+    "q_bn": "'তাচিইরি কিনশি'-র অর্থ হলো প্রবেশ নিষেধ।",
+    "options": [
+      "いみ (imi)",
+      "こと (koto)",
+      "わけ (wake)",
+      "はず (hazu)"
+    ],
+    "ans": 0,
+    "exp": "কোনো চিহ্ন বা শব্দের অর্থ ব্যাখ্যা করতে ～という意味です বসে।",
+    "tts": "たちいりきんしははいるなといういみです"
+  },
+  {
+    "id": 2047,
+    "lesson": 34,
+    "cat": "grammar",
+    "q_jp": "わたしが やった（　）、やってください。",
+    "q_romaji": "Watashi ga yatta ( ), yatte kudasai.",
+    "q_bn": "আমি ঠিক যেভাবে করলাম, সেভাবে করুন।",
+    "options": [
+      "とおりに (tōri ni)",
+      "あとで (ato de)",
+      "まえに (mae ni)",
+      "うちに (uchi ni)"
+    ],
+    "ans": 0,
+    "exp": "'ঠিক যেভাবে / অনুসারে' বোঝাতে V た-form + とおりに বসে।",
+    "tts": "わたしがやったとおりに、やってください"
+  },
+  {
+    "id": 2048,
+    "lesson": 34,
+    "cat": "grammar",
+    "q_jp": "せつめいしょ（　）とおりに くみたてました。",
+    "q_romaji": "Setsumeisho ( ) tōri ni kumitatemashita.",
+    "q_bn": "ম্যানুয়াল অনুযায়ী জোড়া লাগিয়েছি।",
+    "options": [
+      "の (no)",
+      "な (na)",
+      "に (ni)",
+      "を (o)"
+    ],
+    "ans": 0,
+    "exp": "Noun-এর পরে とおりに বসাতে মাঝে の বসে।",
+    "tts": "せつめいしょのとおりにくみたてました"
+  },
+  {
+    "id": 2049,
+    "lesson": 34,
+    "cat": "grammar",
+    "q_jp": "しごとが おわった（　）、のみに いきます。",
+    "q_romaji": "Shigoto ga owatta ( ), nomi ni ikimasu.",
+    "q_bn": "কাজ শেষ হওয়ার পর পান করতে যাব।",
+    "options": [
+      "あとで (ato de)",
+      "まえに (mae ni)",
+      "ながら (nagara)",
+      "のに (noni)"
+    ],
+    "ans": 0,
+    "exp": "'পরে' বোঝাতে V た-form + あとで বসে।",
+    "tts": "しごとがおわったあとで、のみにいきます"
+  },
+  {
+    "id": 2050,
+    "lesson": 34,
+    "cat": "grammar",
+    "q_jp": "あさごはんを（　）、かいしゃへ いきました。",
+    "q_romaji": "Asagohan o ( ), kaisha e ikimashita.",
+    "q_bn": "সকালের নাশতা না করেই অফিসে চলে গেছি।",
+    "options": [
+      "たべないで (tabenaide)",
+      "たべなくて (tabenakute)",
+      "たべないて (tabenaite)",
+      "たべず (tabezu)"
+    ],
+    "ans": 0,
+    "exp": "কোনো কাজ না করেই অন্য কাজ করা বোঝাতে V ないで বসে।",
+    "tts": "あさごはんをたべないで、かいしゃへいきました"
+  },
+  {
+    "id": 2051,
+    "lesson": 34,
+    "cat": "grammar",
+    "q_jp": "でんきを つけた（　）ねてしまいました。",
+    "q_romaji": "Denki o tsuketa ( ) nete shimaimashita.",
+    "q_bn": "লাইট জ্বালানো অবস্থাতেই ঘুমিয়ে পড়েছি।",
+    "options": [
+      "まま (mama)",
+      "ながら (nagara)",
+      "あとで (ato de)",
+      "とおりに (tōri ni)"
+    ],
+    "ans": 0,
+    "exp": "কোনো অবস্থা অপরিবর্তিত রেখেই অন্য কাজ করলে V た-form + まま বসে।",
+    "tts": "でんきをつけたままねてしまいました"
+  },
+  {
+    "id": 2052,
+    "lesson": 34,
+    "cat": "grammar",
+    "q_jp": "こどもが ねている（　）、そうじをしました。",
+    "q_romaji": "Kodomo ga nete iru ( ), sōji o shimashita.",
+    "q_bn": "বাচ্চা ঘুমিয়ে থাকার ফাঁকে ঘর পরিষ্কার করেছি।",
+    "options": [
+      "あいだに (aida ni)",
+      "まま (mama)",
+      "あとで (ato de)",
+      "まえに (mae ni)"
+    ],
+    "ans": 0,
+    "exp": "একটি কাজ চলার মাঝে অন্য একটি কাজ শেষ হলে ～あいだに বসে।",
+    "tts": "こどもがねているあいだに、そうじをしました"
+  },
+  {
+    "id": 2053,
+    "lesson": 35,
+    "cat": "conjugation",
+    "q_jp": "「やすければ」 কোন শব্দের ば-form?",
+    "q_romaji": "Which adjective is 'yasukereba' from?",
+    "q_bn": "সস্তা হলে।",
+    "options": [
+      "やすい (yasui)",
+      "やすむ (yasumu)",
+      "やさしい (yasashii)",
+      "やすだ (yasuda)"
+    ],
+    "ans": 0,
+    "exp": "い-adjective-এ い বাদ দিয়ে ければ বসালে ば-form হয়: やすい → やすければ।",
+    "tts": "やすければ"
+  },
+  {
+    "id": 2054,
+    "lesson": 35,
+    "cat": "grammar",
+    "q_jp": "はるに（　）、さくらが さきます。",
+    "q_romaji": "Haru ni ( ), sakura ga sakimasu.",
+    "q_bn": "বসন্ত এলে সাকুরা ফুল ফোটে।",
+    "options": [
+      "なれば (nareba)",
+      "なったらば (nattaraba)",
+      "なるば (naruba)",
+      "なればに (nareba ni)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 ক্রিয়া なる-এর ば-form হলো なれば।",
+    "tts": "はるになれば、さくらがさきます"
+  },
+  {
+    "id": 2055,
+    "lesson": 35,
+    "cat": "grammar",
+    "q_jp": "おんせん（　）、はこねが いいですよ。",
+    "q_romaji": "Onsen ( ), Hakone ga ii desu yo.",
+    "q_bn": "অনসেন চাইলে হাকোনে দারুণ জায়গা!",
+    "options": [
+      "なら (nara)",
+      "ば (ba)",
+      "と (to)",
+      "たら (tara)"
+    ],
+    "ans": 0,
+    "exp": "অন্যের তোলা প্রসঙ্গে পরামর্শ দিতে Noun + なら বসে।",
+    "tts": "おんせんなら、はこねがいいですよ"
+  },
+  {
+    "id": 2056,
+    "lesson": 35,
+    "cat": "grammar",
+    "q_jp": "にほんごは べんきょうすれば（　）ほど おもしろいです。",
+    "q_romaji": "Nihongo wa benkyō sureba ( ) hodo omoshiroi desu.",
+    "q_bn": "জাপানি যত পড়বেন, ততই মজার।",
+    "options": [
+      "する (suru)",
+      "した (shita)",
+      "して (shite)",
+      "しよう (shiyō)"
+    ],
+    "ans": 0,
+    "exp": "'যত..., তত...' = V ば-form + V Dictionary Form + ほど।",
+    "tts": "にほんごはべんきょうすればするほどおもしろいです"
+  },
+  {
+    "id": 2057,
+    "lesson": 35,
+    "cat": "conjugation",
+    "q_jp": "「たべます」(খাওয়া) এর Conditional ば-form (যদি খাও) কোনটি?",
+    "q_romaji": "Conditional ba-form of 'tabemasu'?",
+    "q_bn": "যদি খাও।",
+    "options": [
+      "たべれば (tabereba)",
+      "たべば (tabeba)",
+      "たべらば (taberaba)",
+      "たべてば (tabeteba)"
+    ],
+    "ans": 0,
+    "exp": "Group 2 ক্রিয়ায় る → れば হয়: たべる → たべれば।",
+    "tts": "たべれば"
+  },
+  {
+    "id": 2058,
+    "lesson": 35,
+    "cat": "grammar",
+    "q_jp": "へやは ひろければ（　）ほど いいです。",
+    "q_romaji": "Heya wa hirokereba ( ) hodo ii desu.",
+    "q_bn": "ঘর যত বড় হয়, ততই ভালো।",
+    "options": [
+      "ひろい (hiroi)",
+      "ひろく (hiroku)",
+      "ひろかった (hirokatta)",
+      "ひろくて (hirokute)"
+    ],
+    "ans": 0,
+    "exp": "'যত..., তত...' = い-adj ければ + い-adj (Dict) + ほど।",
+    "tts": "へやはひろければひろいほどいいです"
+  },
+  {
+    "id": 2059,
+    "lesson": 35,
+    "cat": "grammar",
+    "q_jp": "ボタンを（　）、みずが でます。",
+    "q_romaji": "Botan o ( ), mizu ga demasu.",
+    "q_bn": "বাটন চাপলেই পানি বের হয়।",
+    "options": [
+      "おすと (osu to)",
+      "おして (oshite)",
+      "おすなら (osu nara)",
+      "おした (oshita)"
+    ],
+    "ans": 0,
+    "exp": "যন্ত্রের স্বাভাবিক ও অনিবার্য ফলাফল বোঝাতে V Dict + と বসে।",
+    "tts": "ボタンをおすと、みずがでます"
+  },
+  {
+    "id": 2060,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "わすれない（　）、メモします。",
+    "q_romaji": "Wasurenai ( ), memo shimasu.",
+    "q_bn": "যাতে ভুলে না যাই, তাই নোট করছি।",
+    "options": [
+      "ように (yō ni)",
+      "ために (tame ni)",
+      "のに (noni)",
+      "ので (node)"
+    ],
+    "ans": 0,
+    "exp": "V ない-form-এর সাথে উদ্দেশ্য ('যাতে না...') বোঝাতে ように বসে।",
+    "tts": "わすれないように、メモします"
+  },
+  {
+    "id": 2061,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "やっと かんじが よめるように（　）。",
+    "q_romaji": "Yatto kanji ga yomeru yō ni ( ).",
+    "q_bn": "অবশেষে কানজি পড়তে শিখে গেছি।",
+    "options": [
+      "なりました (narimashita)",
+      "しました (shimashita)",
+      "いました (imashita)",
+      "ありました (arimashita)"
+    ],
+    "ans": 0,
+    "exp": "নতুন দক্ষতা অর্জন বা অবস্থার পরিবর্তন বোঝাতে ～ようになりました বসে।",
+    "tts": "やっとかんじがよめるようになりました"
+  },
+  {
+    "id": 2062,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "まいにち やさいを たべるように（　）。",
+    "q_romaji": "Mainichi yasai o taberu yō ni ( ).",
+    "q_bn": "প্রতিদিন শাকসবজি খাওয়ার চেষ্টা করছি।",
+    "options": [
+      "しています (shite imasu)",
+      "なっています (natte imasu)",
+      "いきます (ikimasu)",
+      "きます (kimasu)"
+    ],
+    "ans": 0,
+    "exp": "নিয়মিত সচেতন অভ্যাস বা চেষ্টা বোঝাতে ～ようにしています বসে।",
+    "tts": "まいにちやさいをたべるようにしています"
+  },
+  {
+    "id": 2063,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "みんなに きこえる（　）、おおきい こえで はなしました。",
+    "q_romaji": "Minna ni kikoeru ( ), ōkii koe de hanashimashita.",
+    "q_bn": "যাতে সবাই শুনতে পায়, তাই বড় গলায় বললাম।",
+    "options": [
+      "ように (yō ni)",
+      "ために (tame ni)",
+      "ことに (koto ni)",
+      "そうに (sō ni)"
+    ],
+    "ans": 0,
+    "exp": "অনিচ্ছাধীন/সম্ভাব্য ক্রিয়া (きこえる)-এর সাথে উদ্দেশ্য বোঝাতে ように বসে।",
+    "tts": "みんなにきこえるように、おおきいこえではなしました"
+  },
+  {
+    "id": 2064,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "これから どんどん あつくなって（　）。",
+    "q_romaji": "Kore kara dondon atsuku natte ( ).",
+    "q_bn": "এখন থেকে ক্রমশ গরম বাড়তে থাকবে।",
+    "options": [
+      "いきます (ikimasu)",
+      "きます (kimasu)",
+      "あります (arimasu)",
+      "おきます (okimasu)"
+    ],
+    "ans": 0,
+    "exp": "বর্তমান থেকে ভবিষ্যতের দিকে ক্রমবর্ধমান পরিবর্তন বোঝাতে ～ていきます বসে।",
+    "tts": "これからどんどんあつくなっていきます"
+  },
+  {
+    "id": 2065,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "にほんごが すこしずつ わかって（　）。",
+    "q_romaji": "Nihongo ga sukoshizutsu wakatte ( ).",
+    "q_bn": "জাপানি ভাষা ধীরে ধীরে বুঝতে শুরু করেছি।",
+    "options": [
+      "きました (kimashita)",
+      "いきました (ikimashita)",
+      "おきました (okimashita)",
+      "ありました (arimashita)"
+    ],
+    "ans": 0,
+    "exp": "অতীত থেকে বর্তমান পর্যন্ত ঘটে আসা পরিবর্তন বোঝাতে ～てきました বসে।",
+    "tts": "にほんごがすこしずつわかってきました"
+  },
+  {
+    "id": 2066,
+    "lesson": 36,
+    "cat": "grammar",
+    "q_jp": "じてんしゃに のれる（　）なりました。",
+    "q_romaji": "Jitensha ni noreru ( ) narimashita.",
+    "q_bn": "সাইকেল চালাতে শিখে গেছি।",
+    "options": [
+      "ように (yō ni)",
+      "ために (tame ni)",
+      "ことに (koto ni)",
+      "そうに (sō ni)"
+    ],
+    "ans": 0,
+    "exp": "নতুন ক্ষমতা বা দক্ষতা অর্জন = Potential Verb + ようになりました।",
+    "tts": "じてんしゃにのれるようになりました"
+  },
+  {
+    "id": 2067,
+    "lesson": 37,
+    "cat": "conjugation",
+    "q_jp": "「ほめます」(প্রশংসা করা) এর Passive Form (প্রশংসিত হওয়া) কোনটি?",
+    "q_romaji": "Passive form of 'homemasu'?",
+    "q_bn": "প্রশংসিত হয়েছি।",
+    "options": [
+      "ほめられます (homeraremasu)",
+      "ほまれます (homaremasu)",
+      "ほめさせます (homesasemasu)",
+      "ほめます (homemasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 2 ক্রিয়ায় る → られる হয়: ほめる → ほめられる (ほめられます)।",
+    "tts": "ほめられます"
+  },
+  {
+    "id": 2068,
+    "lesson": 37,
+    "cat": "grammar",
+    "q_jp": "わたしは せんせい（　）ほめられました。",
+    "q_romaji": "Watashi wa sensei ( ) homeraremashita.",
+    "q_bn": "আমি শিক্ষকের কাছে প্রশংসিত হয়েছি।",
+    "options": [
+      "に (ni)",
+      "を (o)",
+      "で (de)",
+      "へ (e)"
+    ],
+    "ans": 0,
+    "exp": "Passive বাক্যে যে কাজটি করেছে তার পরে に বসে।",
+    "tts": "わたしはせんせいにほめられました"
+  },
+  {
+    "id": 2069,
+    "lesson": 37,
+    "cat": "grammar",
+    "q_jp": "あめに（　）、ぬれました。",
+    "q_romaji": "Ame ni ( ), nuremashita.",
+    "q_bn": "বৃষ্টিতে ভিজে গেছি।",
+    "options": [
+      "ふられて (furarete)",
+      "ふって (futte)",
+      "ふらせて (furasete)",
+      "ふれて (furete)"
+    ],
+    "ans": 0,
+    "exp": "বৃষ্টির কারণে ঝামেলায় পড়া বোঝাতে পরোক্ষ Passive (降られて) বসে।",
+    "tts": "あめにふられて、ぬれました"
+  },
+  {
+    "id": 2070,
+    "lesson": 37,
+    "cat": "grammar",
+    "q_jp": "でんわは ベル（　）はつめいされました。",
+    "q_romaji": "Denwa wa Beru ( ) hatsumei saremashita.",
+    "q_bn": "টেলিফোন বেল আবিষ্কার করেছিলেন।",
+    "options": [
+      "によって (ni yotte)",
+      "について (ni tsuite)",
+      "にとって (ni totte)",
+      "によっての (ni yotte no)"
+    ],
+    "ans": 0,
+    "exp": "আবিষ্কার বা ঐতিহাসিক সৃষ্টির স্রষ্টা বোঝাতে によって বসে।",
+    "tts": "でんわはベルによってはつめいされました"
+  },
+  {
+    "id": 2071,
+    "lesson": 37,
+    "cat": "conjugation",
+    "q_jp": "「かきます」(লেখা) এর Passive Form (লেখা হওয়া) কোনটি?",
+    "q_romaji": "Passive form of 'kakimasu'?",
+    "q_bn": "লেখা হয়েছে।",
+    "options": [
+      "かかれます (kakaremasu)",
+      "かけられます (kakeraremasu)",
+      "かかせます (kakasemasu)",
+      "かきます (kakimasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 ক্রিয়ায় u→a+れる হয়: かく → かかれる (かかれます)।",
+    "tts": "かかれます"
+  },
+  {
+    "id": 2072,
+    "lesson": 37,
+    "cat": "grammar",
+    "q_jp": "でんしゃの なかで あしを（　）。",
+    "q_romaji": "Densha no naka de ashi o ( ).",
+    "q_bn": "ট্রেনে কেউ আমার পা মাড়িয়ে দিয়েছে।",
+    "options": [
+      "ふまれました (fumaremashita)",
+      "ふみました (fumimashita)",
+      "ふませました (fumasemashita)",
+      "ふめました (fumemashita)"
+    ],
+    "ans": 0,
+    "exp": "পা মাড়িয়ে দেওয়ার শিকার হয়েছি — তাই Passive ふまれる → ふまれました বসে।",
+    "tts": "でんしゃのなかであしをふまれました"
+  },
+  {
+    "id": 2073,
+    "lesson": 38,
+    "cat": "grammar",
+    "q_jp": "にほんごを はなす（　）は おもしろいです。",
+    "q_romaji": "Nihongo o hanasu ( ) wa omoshiroi desu.",
+    "q_bn": "জাপানি ভাষায় কথা বলা মজার।",
+    "options": [
+      "の (no)",
+      "もの (mono)",
+      "ところ (tokoro)",
+      "ため (tame)"
+    ],
+    "ans": 0,
+    "exp": "ক্রিয়াকে বিশেষ্য বানাতে (Nominalization) V Plain + のは বসে।",
+    "tts": "にほんごをはなすのはおもしろいです"
+  },
+  {
+    "id": 2074,
+    "lesson": 38,
+    "cat": "grammar",
+    "q_jp": "わたしは りょうりを つくる（　）すきです。",
+    "q_romaji": "Watashi wa ryōri o tsukuru ( ) suki desu.",
+    "q_bn": "আমি রান্না করতে ভালোবাসি।",
+    "options": [
+      "のが (no ga)",
+      "のを (no o)",
+      "のに (no ni)",
+      "ので (no de)"
+    ],
+    "ans": 0,
+    "exp": "すき / じょうず / へた-এর আগে সবসময় のが বসে।",
+    "tts": "わたしはりょうりをつくるのがすきです"
+  },
+  {
+    "id": 2075,
+    "lesson": 38,
+    "cat": "grammar",
+    "q_jp": "しゅくだいを だす（　）わすれました。",
+    "q_romaji": "Shukudai o dasu ( ) wasuremashita.",
+    "q_bn": "হোমওয়ার্ক জমা দিতে ভুলে গেছি।",
+    "options": [
+      "のを (no o)",
+      "のが (no ga)",
+      "のは (no wa)",
+      "のに (no ni)"
+    ],
+    "ans": 0,
+    "exp": "わすれました-এর কর্ম হিসেবে V Dict + のを বসে।",
+    "tts": "しゅくだいをだすのをわすれました"
+  },
+  {
+    "id": 2076,
+    "lesson": 38,
+    "cat": "grammar",
+    "q_jp": "ミラーさんが けっこんした（　）しっていますか。",
+    "q_romaji": "Mirā-san ga kekkon shita ( ) shitte imasu ka.",
+    "q_bn": "মিলার যে বিয়ে করেছেন তা কি জানেন?",
+    "options": [
+      "のを (no o)",
+      "のが (no ga)",
+      "のに (no ni)",
+      "ので (no de)"
+    ],
+    "ans": 0,
+    "exp": "কোনো তথ্য জানা আছে কিনা জিজ্ঞেস করতে Plain + のを知っていますか বসে।",
+    "tts": "ミラーさんがけっこんしたのをしっていますか"
+  },
+  {
+    "id": 2077,
+    "lesson": 38,
+    "cat": "grammar",
+    "q_jp": "かのじょは えを かく（　）じょうずです。",
+    "q_romaji": "Kanojo wa e o kaku ( ) jōzu desu.",
+    "q_bn": "সে ছবি আঁকায় দারুণ দক্ষ।",
+    "options": [
+      "のが (no ga)",
+      "のを (no o)",
+      "のは (no wa)",
+      "のに (no ni)"
+    ],
+    "ans": 0,
+    "exp": "じょうず・へた・すき-এর আগে সবসময় のが বসে।",
+    "tts": "かのじょはえをかくのがじょうずです"
+  },
+  {
+    "id": 2078,
+    "lesson": 39,
+    "cat": "grammar",
+    "q_jp": "ニュースを（　）、びっくりしました。",
+    "q_romaji": "Nyūsu o ( ), bikkuri shimashita.",
+    "q_bn": "খবরটা শুনে অবাক হয়ে গেলাম।",
+    "options": [
+      "きいて (kiite)",
+      "きく (kiku)",
+      "きいた (kiita)",
+      "きけば (kikeba)"
+    ],
+    "ans": 0,
+    "exp": "অনুভূতির (びっくりした) কারণ বোঝাতে V て-form বসে।",
+    "tts": "ニュースをきいて、びっくりしました"
+  },
+  {
+    "id": 2079,
+    "lesson": 39,
+    "cat": "grammar",
+    "q_jp": "じしん（　）ビルが たおれました。",
+    "q_romaji": "Jishin ( ) biru ga taoremashita.",
+    "q_bn": "ভূমিকম্পে বিল্ডিং ধসে পড়েছে।",
+    "options": [
+      "で (de)",
+      "を (o)",
+      "に (ni)",
+      "が (ga)"
+    ],
+    "ans": 0,
+    "exp": "কোনো দুর্যোগ বা রোগের কারণে কিছু ঘটা বোঝাতে Noun + で বসে।",
+    "tts": "じしんでビルがたおれました"
+  },
+  {
+    "id": 2080,
+    "lesson": 39,
+    "cat": "grammar",
+    "q_jp": "ここは しずか（　）、べんきょうしやすいです。",
+    "q_romaji": "Koko wa shizuka ( ), benkyō shiyasui desu.",
+    "q_bn": "এখানে নিরিবিলি হওয়ায় পড়াশোনা করতে সুবিধা।",
+    "options": [
+      "なので (na node)",
+      "だので (da node)",
+      "ので (node)",
+      "のので (no node)"
+    ],
+    "ans": 0,
+    "exp": "な-adjective ও Noun-এর সাথে ので বসাতে মাঝে な বসে (なので)।",
+    "tts": "ここはしずかなので、べんきょうしやすいです"
+  },
+  {
+    "id": 2081,
+    "lesson": 39,
+    "cat": "grammar",
+    "q_jp": "ようじが ある（　）、おさきに しつれいします。",
+    "q_romaji": "Yōji ga aru ( ), osaki ni shitsurei shimasu.",
+    "q_bn": "কাজ থাকায় আগে বিদায় নিচ্ছি।",
+    "options": [
+      "ので (node)",
+      "のに (noni)",
+      "ながら (nagara)",
+      "し (shi)"
+    ],
+    "ans": 0,
+    "exp": "অফিসে ভদ্রভাবে কারণ জানিয়ে অনুমতি বা বিদায় নিতে ～ので বসে।",
+    "tts": "ようじがあるので、おさきにしつれいします"
+  },
+  {
+    "id": 2082,
+    "lesson": 39,
+    "cat": "grammar",
+    "q_jp": "あえて（　）です。",
+    "q_romaji": "Aete ( ) desu.",
+    "q_bn": "আপনার সাথে দেখা হয়ে আনন্দিত।",
+    "options": [
+      "うれしい (ureshii)",
+      "うれしく (ureshiku)",
+      "うれしくて (ureshikute)",
+      "うれしかった (ureshikatta)"
+    ],
+    "ans": 0,
+    "exp": "て-form-এর পর অনুভূতির বিশেষণ সরাসরি বসে: あえてうれしいです।",
+    "tts": "あえてうれしいです"
+  },
+  {
+    "id": 2083,
+    "lesson": 40,
+    "cat": "grammar",
+    "q_jp": "あした あめが ふる（　）わかりません。",
+    "q_romaji": "Ashita ame ga furu ( ) wakarimasen.",
+    "q_bn": "আগামীকাল বৃষ্টি হবে কিনা জানি না।",
+    "options": [
+      "かどうか (ka dō ka)",
+      "か (ka)",
+      "のを (no o)",
+      "のに (noni)"
+    ],
+    "ans": 0,
+    "exp": "হ্যাঁ/না পরোক্ষ প্রশ্ন (whether or not) বোঝাতে Plain + かどうか বসে।",
+    "tts": "あしたあめがふるかどうかわかりません"
+  },
+  {
+    "id": 2084,
+    "lesson": 40,
+    "cat": "grammar",
+    "q_jp": "パーティーに なんにん くる（　）しっていますか。",
+    "q_romaji": "Pātī ni nan-nin kuru ( ) shitte imasu ka.",
+    "q_bn": "পার্টিতে কতজন আসবে জানেন কি?",
+    "options": [
+      "か (ka)",
+      "かどうか (ka dō ka)",
+      "のを (no o)",
+      "こと (koto)"
+    ],
+    "ans": 0,
+    "exp": "প্রশ্নবাচক শব্দ (なんにん) থাকলে শুধু か বসে, かどうか নয়।",
+    "tts": "パーティーになんにんくるかしっていますか"
+  },
+  {
+    "id": 2085,
+    "lesson": 40,
+    "cat": "grammar",
+    "q_jp": "この くつを はいて（　）いいですか。",
+    "q_romaji": "Kono kutsu o haite ( ) ii desu ka.",
+    "q_bn": "এই জুতাটা পরে দেখতে পারি কি?",
+    "options": [
+      "みても (mite mo)",
+      "おいても (oite mo)",
+      "しまっても (shimatte mo)",
+      "あっても (atte mo)"
+    ],
+    "ans": 0,
+    "exp": "ট্রাই করে দেখা বোঝাতে V て-form + みます বসে।",
+    "tts": "このくつをはいてみてもいいですか"
+  },
+  {
+    "id": 2086,
+    "lesson": 40,
+    "cat": "grammar",
+    "q_jp": "ふじさんの（　）は ３７７６メートルです。",
+    "q_romaji": "Fujisan no ( ) wa 3776 mētoru desu.",
+    "q_bn": "ফুজি পর্বতের উচ্চতা ৩৭৭৬ মিটার।",
+    "options": [
+      "たかさ (takasa)",
+      "たかい (takai)",
+      "たかく (takaku)",
+      "たかくて (takakute)"
+    ],
+    "ans": 0,
+    "exp": "い-adjective থেকে い বাদ দিয়ে さ বসালে পরিমাপের Noun হয় (たかい → たかさ)।",
+    "tts": "ふじさんのたかさは３７７６メートルです"
+  },
+  {
+    "id": 2087,
+    "lesson": 40,
+    "cat": "grammar",
+    "q_jp": "かれに ほんとうの ことを はなして（　）。",
+    "q_romaji": "Kare ni hontō no koto o hanashite ( ).",
+    "q_bn": "আমি চাই সে সত্যি কথাটা বলুক।",
+    "options": [
+      "ほしいです (hoshii desu)",
+      "たいです (tai desu)",
+      "みます (mimasu)",
+      "おきます (okimasu)"
+    ],
+    "ans": 0,
+    "exp": "অন্য কেউ কোনো কাজ করুক চাইলে V て-form + ほしい বসে।",
+    "tts": "かれにほんとうのことをはなしてほしいです"
+  },
+  {
+    "id": 2088,
+    "lesson": 40,
+    "cat": "grammar",
+    "q_jp": "むすこは にほんへ いきた（　）。",
+    "q_romaji": "Musuko wa Nihon e ikita ( ).",
+    "q_bn": "আমার ছেলে জাপানে যেতে চাইছে।",
+    "options": [
+      "がっています (gatte imasu)",
+      "いです (i desu)",
+      "そうです (sō desu)",
+      "ようです (yō desu)"
+    ],
+    "ans": 0,
+    "exp": "তৃতীয় ব্যক্তির (むすこ) ইচ্ছা বর্ণনা করতে ～たがっています বসে।",
+    "tts": "むすこはにほんへいきたがっています"
+  },
+  {
+    "id": 2089,
+    "lesson": 41,
+    "cat": "grammar",
+    "q_jp": "まいあさ はなに みずを（　）。",
+    "q_romaji": "Maiasa hana ni mizu o ( ).",
+    "q_bn": "প্রতিদিন সকালে ফুলগাছে পানি দিই।",
+    "options": [
+      "やります (yarimasu)",
+      "くださいます (kudasaimasu)",
+      "いただきます (itadakimasu)",
+      "くれます (kuremasu)"
+    ],
+    "ans": 0,
+    "exp": "গাছপালা, প্রাণী বা ছোট কাউকে কিছু দেওয়া বোঝাতে やります বসে।",
+    "tts": "まいあさはなにみずをやります"
+  },
+  {
+    "id": 2090,
+    "lesson": 41,
+    "cat": "grammar",
+    "q_jp": "しゃちょうが おみやげを（　）。",
+    "q_romaji": "Shachō ga omiyage o ( ).",
+    "q_bn": "প্রেসিডেন্ট আমাকে উপহার দিয়েছেন।",
+    "options": [
+      "くださいました (kudasaimashita)",
+      "いただきました (itadakimashita)",
+      "やりました (yarimashita)",
+      "あげました (agemashita)"
+    ],
+    "ans": 0,
+    "exp": "সম্মানীয় কেউ (しゃちょう) আমাকে দিলে くださいます বসে।",
+    "tts": "しゃちょうがおみやげをくださいました"
+  },
+  {
+    "id": 2091,
+    "lesson": 41,
+    "cat": "grammar",
+    "q_jp": "せんせいに じしょを（　）。",
+    "q_romaji": "Sensei ni jisho o ( ).",
+    "q_bn": "শিক্ষকের কাছ থেকে অভিধান পেয়েছি।",
+    "options": [
+      "いただきました (itadakimashita)",
+      "くださいました (kudasaimashita)",
+      "やりました (yarimashita)",
+      "くれました (kuremashita)"
+    ],
+    "ans": 0,
+    "exp": "সম্মানীয় কারো (せんせい) কাছ থেকে পেলে いただきます বসে।",
+    "tts": "せんせいにじしょをいただきました"
+  },
+  {
+    "id": 2092,
+    "lesson": 41,
+    "cat": "grammar",
+    "q_jp": "もう いちど せつめいして（　）。",
+    "q_romaji": "Mō ichido setsumei shite ( ).",
+    "q_bn": "আরেকবার একটু বুঝিয়ে দেবেন কি?",
+    "options": [
+      "いただけませんか (itadakemasen ka)",
+      "やりませんか (yarimasen ka)",
+      "あげませんか (agemasen ka)",
+      "もらいませんか (moraimasen ka)"
+    ],
+    "ans": 0,
+    "exp": "অত্যন্ত বিনয়ী অনুরোধ = V て-form + いただけませんか।",
+    "tts": "もういちどせつめいしていただけませんか"
+  },
+  {
+    "id": 2093,
+    "lesson": 41,
+    "cat": "grammar",
+    "q_jp": "ぶちょうが くるまで おくって（　）。",
+    "q_romaji": "Buchō ga kuruma de okutte ( ).",
+    "q_bn": "ম্যানেজার আমাকে গাড়িতে পৌঁছে দিয়েছেন।",
+    "options": [
+      "くださいました (kudasaimashita)",
+      "いただきました (itadakimashita)",
+      "やりました (yarimashita)",
+      "あげました (agemashita)"
+    ],
+    "ans": 0,
+    "exp": "সম্মানীয় ব্যক্তি (ぶちょう) আমার জন্য কাজটি করে দিলে ～てくださいました বসে।",
+    "tts": "ぶちょうがくるまでおくってくださいました"
+  },
+  {
+    "id": 2094,
+    "lesson": 41,
+    "cat": "grammar",
+    "q_jp": "せんせいに さくぶんを なおして（　）。",
+    "q_romaji": "Sensei ni sakubun o naoshite ( ).",
+    "q_bn": "শিক্ষককে দিয়ে রচনাটি সংশোধন করিয়ে নিয়েছি।",
+    "options": [
+      "いただきました (itadakimashita)",
+      "くださいました (kudasaimashita)",
+      "やりました (yarimashita)",
+      "くれました (kuremashita)"
+    ],
+    "ans": 0,
+    "exp": "সম্মানীয় কারো কাছ থেকে উপকার পেলে (せんせいに) ～ていただきました বসে।",
+    "tts": "せんせいにさくぶんをなおしていただきました"
+  },
+  {
+    "id": 2095,
+    "lesson": 42,
+    "cat": "grammar",
+    "q_jp": "にほんへ りゅうがくする（　）、ちょきんしています。",
+    "q_romaji": "Nihon e ryūgaku suru ( ), chokin shite imasu.",
+    "q_bn": "জাপানে পড়াশোনা করার জন্য টাকা জমাচ্ছি।",
+    "options": [
+      "ために (tame ni)",
+      "のに (noni)",
+      "ように (yō ni)",
+      "ので (node)"
+    ],
+    "ans": 0,
+    "exp": "সচেতন লক্ষ্য/উদ্দেশ্য বোঝাতে V Dict + ために বসে।",
+    "tts": "にほんへりゅうがくするために、ちょきんしています"
+  },
+  {
+    "id": 2096,
+    "lesson": 42,
+    "cat": "grammar",
+    "q_jp": "この はさみは はなを きる（　）つかいます。",
+    "q_romaji": "Kono hasami wa hana o kiru ( ) tsukaimasu.",
+    "q_bn": "এই কাঁচি ফুল কাটার কাজে ব্যবহৃত হয়।",
+    "options": [
+      "のに (no ni)",
+      "ために (tame ni)",
+      "ように (yō ni)",
+      "ので (node)"
+    ],
+    "ans": 0,
+    "exp": "কোনো জিনিসের ব্যবহার (つかいます / べんり) বোঝাতে V Dict + のに বসে।",
+    "tts": "このはさみははなをきるのにつかいます"
+  },
+  {
+    "id": 2097,
+    "lesson": 42,
+    "cat": "grammar",
+    "q_jp": "かぞく（　）ために、いえを かいました。",
+    "q_romaji": "Kazoku ( ) tame ni, ie o kaimashita.",
+    "q_bn": "পরিবারের জন্য বাড়ি কিনেছি।",
+    "options": [
+      "の (no)",
+      "な (na)",
+      "に (ni)",
+      "を (o)"
+    ],
+    "ans": 0,
+    "exp": "Noun-এর সাথে ために বসাতে মাঝে の বসে।",
+    "tts": "かぞくのために、いえをかいました"
+  },
+  {
+    "id": 2098,
+    "lesson": 42,
+    "cat": "grammar",
+    "q_jp": "きのう ５じかん（　）べんきょうしました！",
+    "q_romaji": "Kinō go-jikan ( ) benkyō shimashita!",
+    "q_bn": "গতকাল পুরো ৫ ঘণ্টা পড়াশোনা করেছি!",
+    "options": [
+      "も (mo)",
+      "しか (shika)",
+      "だけ (dake)",
+      "ほど (hodo)"
+    ],
+    "ans": 0,
+    "exp": "বিস্ময়করভাবে বেশি পরিমাণ বোঝাতে সংখ্যার পরে も বসে।",
+    "tts": "きのう５じかんもべんきょうしました"
+  },
+  {
+    "id": 2099,
+    "lesson": 42,
+    "cat": "grammar",
+    "q_jp": "くうこうまで １じかん（　）かかります。",
+    "q_romaji": "Kūkō made ichi-jikan ( ) kakarimasu.",
+    "q_bn": "এয়ারপোর্টে যেতে কমপক্ষে ১ ঘণ্টা লাগবে।",
+    "options": [
+      "は (wa)",
+      "しか (shika)",
+      "ほど (hodo)",
+      "に (ni)"
+    ],
+    "ans": 0,
+    "exp": "ন্যূনতম পরিমাণ ('কমপক্ষে') বোঝাতে সংখ্যার পরে は বসে।",
+    "tts": "くうこうまで１じかんはかかります"
+  },
+  {
+    "id": 2100,
+    "lesson": 42,
+    "cat": "grammar",
+    "q_jp": "この じしょは かんじを しらべる（　）べんりです。",
+    "q_romaji": "Kono jisho wa kanji o shiraberu ( ) benri desu.",
+    "q_bn": "এই ডিকশনারি কানজি খোঁজার জন্য সুবিধাজনক।",
+    "options": [
+      "のに (no ni)",
+      "ために (tame ni)",
+      "ように (yō ni)",
+      "ので (node)"
+    ],
+    "ans": 0,
+    "exp": "べんり / やくにたちます / つかいます-এর আগে ব্যবহার বোঝাতে V Dict + のに বসে।",
+    "tts": "このじしょはかんじをしらべるのにべんりです"
+  },
+  {
+    "id": 2101,
+    "lesson": 43,
+    "cat": "grammar",
+    "q_jp": "いまにも あめが（　）です。",
+    "q_romaji": "Ima ni mo ame ga ( ) desu.",
+    "q_bn": "এই বুঝি বৃষ্টি নামবে বলে মনে হচ্ছে!",
+    "options": [
+      "ふりそう (furisō)",
+      "ふるそう (furusō)",
+      "ふったそう (futtasō)",
+      "ふってそう (futtesō)"
+    ],
+    "ans": 0,
+    "exp": "চোখে দেখে আন্দাজ (আসন্ন ঘটনা) = V ます-stem + そうです।",
+    "tts": "いまにもあめがふりそうです"
+  },
+  {
+    "id": 2102,
+    "lesson": 43,
+    "cat": "grammar",
+    "q_jp": "この ケーキは とても（　）ですね。",
+    "q_romaji": "Kono kēki wa totemo ( ) desu ne.",
+    "q_bn": "এই কেকটা দেখতে খুব সুস্বাদু লাগছে।",
+    "options": [
+      "おいしそう (oishisō)",
+      "おいしいそう (oishiisō)",
+      "おいしくそう (oishikusō)",
+      "おいしかったそう (oishikattasō)"
+    ],
+    "ans": 0,
+    "exp": "দেখে মনে হওয়া বোঝাতে い-adj থেকে い বাদ দিয়ে そう বসে (おいしい → おいしそう)।",
+    "tts": "このケーキはとてもおいしそうですね"
+  },
+  {
+    "id": 2103,
+    "lesson": 43,
+    "cat": "grammar",
+    "q_jp": "この ほんは（　）です。（ভালো বলে মনে হচ্ছে）",
+    "q_romaji": "Kono hon wa ( ) desu.",
+    "q_bn": "এই বইটা ভালো বলে মনে হচ্ছে।",
+    "options": [
+      "よさそう (yosasō)",
+      "いそう (isō)",
+      "いいそう (iisō)",
+      "よそう (yosō)"
+    ],
+    "ans": 0,
+    "exp": "ব্যতিক্রম: いい + そうです = よさそうです (এবং ない → なさそう)।",
+    "tts": "このほんはよさそうです"
+  },
+  {
+    "id": 2104,
+    "lesson": 43,
+    "cat": "grammar",
+    "q_jp": "ちょっと コーヒーを かって（　）。",
+    "q_romaji": "Chotto kōhī o katte ( ).",
+    "q_bn": "একটু কফি কিনে নিয়ে আসছি।",
+    "options": [
+      "きます (kimasu)",
+      "いきます (ikimasu)",
+      "あります (arimasu)",
+      "しまいます (shimaimasu)"
+    ],
+    "ans": 0,
+    "exp": "গিয়ে কাজটি সেরে ফিরে আসা বোঝাতে V て-form + きます বসে।",
+    "tts": "ちょっとコーヒーをかってきます"
+  },
+  {
+    "id": 2105,
+    "lesson": 43,
+    "cat": "grammar",
+    "q_jp": "かれは とても げんき（　）です。（দেখে মনে হচ্ছে）",
+    "q_romaji": "Kare wa totemo genki ( ) desu.",
+    "q_bn": "তাকে দেখে বেশ সুস্থ-সবল মনে হচ্ছে।",
+    "options": [
+      "そう (sō)",
+      "なそう (nasō)",
+      "のそう (nosō)",
+      "だそう (dasō)"
+    ],
+    "ans": 0,
+    "exp": "な-adjective-এর সাথে দেখে মনে হওয়া বোঝাতে সরাসরি そう বসে (げんきそう)।",
+    "tts": "かれはとてもげんきそうです"
+  },
+  {
+    "id": 2106,
+    "lesson": 43,
+    "cat": "grammar",
+    "q_jp": "てを あらって（　）。（হাত ধুয়ে আসছি）",
+    "q_romaji": "Te o aratte ( ).",
+    "q_bn": "হাত ধুয়ে আসছি।",
+    "options": [
+      "きます (kimasu)",
+      "いきます (ikimasu)",
+      "おきます (okimasu)",
+      "しまいます (shimaimasu)"
+    ],
+    "ans": 0,
+    "exp": "গিয়ে কাজটি করে আবার ফিরে আসা = V て-form + きます।",
+    "tts": "てをあらってきます"
+  },
+  {
+    "id": 2107,
+    "lesson": 44,
+    "cat": "grammar",
+    "q_jp": "きのう おさけを（　）。",
+    "q_romaji": "Kinō osake o ( ).",
+    "q_bn": "গতকাল অতিরিক্ত মদ খেয়ে ফেলেছি।",
+    "options": [
+      "のみすぎました (nomisugimashita)",
+      "のむすぎました (nomusugimashita)",
+      "のんですぎました (nondesugimashita)",
+      "のんだすぎました (nondasugimashita)"
+    ],
+    "ans": 0,
+    "exp": "'অতিরিক্ত' বোঝাতে V ます-stem + すぎます বসে।",
+    "tts": "きのうおさけをのみすぎました"
+  },
+  {
+    "id": 2108,
+    "lesson": 44,
+    "cat": "grammar",
+    "q_jp": "この ペンは とても（　）です。",
+    "q_romaji": "Kono pen wa totemo ( ) desu.",
+    "q_bn": "এই কলমটা দিয়ে লেখা খুব সহজ।",
+    "options": [
+      "かきやすい (kakiyasui)",
+      "かくやすい (kakuyasui)",
+      "かいてやすい (kaiteyasui)",
+      "かいたやすい (kaitayasui)"
+    ],
+    "ans": 0,
+    "exp": "'করা সহজ' = V ます-stem + やすい।",
+    "tts": "このペンはとてもかきやすいです"
+  },
+  {
+    "id": 2109,
+    "lesson": 44,
+    "cat": "grammar",
+    "q_jp": "テレビの おとを（　）してください。",
+    "q_romaji": "Terebi no oto o ( ) shite kudasai.",
+    "q_bn": "টিভির সাউন্ডটা বাড়িয়ে দিন।",
+    "options": [
+      "おおきく (ōkiku)",
+      "おおきい (ōkii)",
+      "おおきに (ōkini)",
+      "おおきな (ōkina)"
+    ],
+    "ans": 0,
+    "exp": "い-adjective-এর সাথে します বসাতে い বাদ দিয়ে く বসে।",
+    "tts": "テレビのおとをおおきくしてください"
+  },
+  {
+    "id": 2110,
+    "lesson": 44,
+    "cat": "grammar",
+    "q_jp": "へやを（　）しました。",
+    "q_romaji": "Heya o ( ) shimashita.",
+    "q_bn": "ঘরটা পরিষ্কার করে ফেলেছি।",
+    "options": [
+      "きれいに (kirei ni)",
+      "きれいく (kireiku)",
+      "きれいな (kirei na)",
+      "きれいで (kirei de)"
+    ],
+    "ans": 0,
+    "exp": "な-adjective (きれい)-এর সাথে します বসাতে に বসে।",
+    "tts": "へやをきれいにしました"
+  },
+  {
+    "id": 2111,
+    "lesson": 44,
+    "cat": "grammar",
+    "q_jp": "この ズボンは（　）。（অতিরিক্ত লম্বা）",
+    "q_romaji": "Kono zubon wa ( ).",
+    "q_bn": "এই প্যান্টটা অতিরিক্ত লম্বা।",
+    "options": [
+      "ながすぎます (nagasugimasu)",
+      "ながいすぎます (nagaisugimasu)",
+      "ながくすぎます (nagakusugimasu)",
+      "ながすぎて (nagasugite)"
+    ],
+    "ans": 0,
+    "exp": "い-adjective-এ い বাদ দিয়ে すぎます বসে (ながい → ながすぎます)।",
+    "tts": "このズボンはながすぎます"
+  },
+  {
+    "id": 2112,
+    "lesson": 44,
+    "cat": "grammar",
+    "q_jp": "この くすりは にがくて（　）です。（খাওয়া কঠিন）",
+    "q_romaji": "Kono kusuri wa nigakute ( ) desu.",
+    "q_bn": "এই ওষুধটা তেতো হওয়ায় খাওয়া কঠিন।",
+    "options": [
+      "のみにくい (nominikui)",
+      "のむにくい (nomunikui)",
+      "のんでにくい (nondenikui)",
+      "のみやすい (nomiyasui)"
+    ],
+    "ans": 0,
+    "exp": "'করা কঠিন' = V ます-stem + にくい।",
+    "tts": "このくすりはにがくてのみにくいです"
+  },
+  {
+    "id": 2113,
+    "lesson": 45,
+    "cat": "grammar",
+    "q_jp": "じしん（　）ばあいは、エレベーターを つかわないでください。",
+    "q_romaji": "Jishin ( ) baai wa, erebētā o tsukawanaide kudasai.",
+    "q_bn": "ভূমিকম্প হলে লিফট ব্যবহার করবেন না।",
+    "options": [
+      "の (no)",
+      "な (na)",
+      "に (ni)",
+      "で (de)"
+    ],
+    "ans": 0,
+    "exp": "Noun + の + ばあいは (যদি ... হয়)।",
+    "tts": "じしんのばあいは、エレベーターをつかわないでください"
+  },
+  {
+    "id": 2114,
+    "lesson": 45,
+    "cat": "grammar",
+    "q_jp": "いっしょうけんめい べんきょうした（　）、テストに おちました。",
+    "q_romaji": "Isshōkenmei benkyō shita ( ), tesuto ni ochimashita.",
+    "q_bn": "মন দিয়ে পড়া সত্ত্বেও পরীক্ষায় ফেল করেছি।",
+    "options": [
+      "のに (noni)",
+      "ので (node)",
+      "から (kara)",
+      "ために (tame ni)"
+    ],
+    "ans": 0,
+    "exp": "প্রত্যাশার বিপরীত ফল ('সত্ত্বেও') বোঝাতে Plain + のに বসে।",
+    "tts": "いっしょうけんめいべんきょうしたのに、テストにおちました"
+  },
+  {
+    "id": 2115,
+    "lesson": 45,
+    "cat": "grammar",
+    "q_jp": "にちようび（　）、しごとを しています。",
+    "q_romaji": "Nichiyōbi ( ), shigoto o shite imasu.",
+    "q_bn": "রবিবার হওয়া সত্ত্বেও কাজ করছি।",
+    "options": [
+      "なのに (na noni)",
+      "だのに (da noni)",
+      "のに (noni)",
+      "ののに (no noni)"
+    ],
+    "ans": 0,
+    "exp": "Noun ও な-adjective-এর সাথে のに বসাতে মাঝে な বসে (なのに)।",
+    "tts": "にちようびなのに、しごとをしています"
+  },
+  {
+    "id": 2116,
+    "lesson": 45,
+    "cat": "grammar",
+    "q_jp": "かいぎに おくれる（　）、れんらくしてください。",
+    "q_romaji": "Kaigi ni okureru ( ), renraku shite kudasai.",
+    "q_bn": "মিটিংয়ে দেরি হলে যোগাযোগ করবেন।",
+    "options": [
+      "ばあいは (baai wa)",
+      "のに (noni)",
+      "ばかりは (bakari wa)",
+      "はずは (hazu wa)"
+    ],
+    "ans": 0,
+    "exp": "বিশেষ পরিস্থিতিতে করণীয় বোঝাতে V Dict + ばあいは বসে।",
+    "tts": "かいぎにおくれるばあいは、れんらくしてください"
+  },
+  {
+    "id": 2117,
+    "lesson": 45,
+    "cat": "grammar",
+    "q_jp": "やくそくした（　）、かれは きませんでした。",
+    "q_romaji": "Yakusoku shita ( ), kare wa kimasen deshita.",
+    "q_bn": "কথা দেওয়া সত্ত্বেও সে আসেনি!",
+    "options": [
+      "のに (noni)",
+      "ので (node)",
+      "から (kara)",
+      "なら (nara)"
+    ],
+    "ans": 0,
+    "exp": "হতাশা বা প্রত্যাশার বিপরীত ফল বোঝাতে ～のに বসে।",
+    "tts": "やくそくしたのに、かれはきませんでした"
+  },
+  {
+    "id": 2118,
+    "lesson": 46,
+    "cat": "grammar",
+    "q_jp": "これから ひるごはんを（　）ところです。",
+    "q_romaji": "Kore kara hirugohan o ( ) tokoro desu.",
+    "q_bn": "এইমাত্র দুপুরের খাবার খেতে যাচ্ছি।",
+    "options": [
+      "たべる (taberu)",
+      "たべた (tabeta)",
+      "たべている (tabete iru)",
+      "たべよう (tabeyō)"
+    ],
+    "ans": 0,
+    "exp": "これから (শুরু করতে যাচ্ছি) হলে V Dict + ところです বসে।",
+    "tts": "これからひるごはんをたべるところです"
+  },
+  {
+    "id": 2119,
+    "lesson": 46,
+    "cat": "grammar",
+    "q_jp": "さっき いえに（　）ところです。",
+    "q_romaji": "Sakki ie ni ( ) tokoro desu.",
+    "q_bn": "এইমাত্র বাসায় পৌঁছালাম।",
+    "options": [
+      "ついた (tsuita)",
+      "つく (tsuku)",
+      "ついている (tsuite iru)",
+      "つけ (tsuke)"
+    ],
+    "ans": 0,
+    "exp": "さっき (মাত্র শেষ হলো) হলে V た-form + ところです বসে।",
+    "tts": "さっきいえについたところです"
+  },
+  {
+    "id": 2120,
+    "lesson": 46,
+    "cat": "grammar",
+    "q_jp": "せんげつ にほんへ（　）ばかりです。",
+    "q_romaji": "Sengetsu Nihon e ( ) bakari desu.",
+    "q_bn": "গত মাসেই জাপানে এসেছি।",
+    "options": [
+      "きた (kita)",
+      "くる (kuru)",
+      "きている (kite iru)",
+      "きて (kite)"
+    ],
+    "ans": 0,
+    "exp": "'সম্প্রতি করেছি' বোঝাতে সবসময় V た-form + ばかりです বসে।",
+    "tts": "せんげつにほんへきたばかりです"
+  },
+  {
+    "id": 2121,
+    "lesson": 46,
+    "cat": "grammar",
+    "q_jp": "ミラーさんは きょう くる（　）です。",
+    "q_romaji": "Mirā-san wa kyō kuru ( ) desu.",
+    "q_bn": "মিলার সাহেবের আজ আসার কথা।",
+    "options": [
+      "はず (hazu)",
+      "つもり (tsumori)",
+      "ばかり (bakari)",
+      "ところ (tokoro)"
+    ],
+    "ans": 0,
+    "exp": "যুক্তিসঙ্গত প্রত্যাশা ('হওয়ার কথা') বোঝাতে Plain + はずです বসে।",
+    "tts": "ミラーさんはきょうくるはずです"
+  },
+  {
+    "id": 2122,
+    "lesson": 46,
+    "cat": "grammar",
+    "q_jp": "いま しらべて（　）ところです。",
+    "q_romaji": "Ima shirabete ( ) tokoro desu.",
+    "q_bn": "এই মুহূর্তে খুঁজে দেখছি।",
+    "options": [
+      "いる (iru)",
+      "いた (ita)",
+      "ある (aru)",
+      "くる (kuru)"
+    ],
+    "ans": 0,
+    "exp": "কাজটি ঠিক এখন চলছে বোঝাতে V ている + ところです বসে।",
+    "tts": "いましらべているところです"
+  },
+  {
+    "id": 2123,
+    "lesson": 46,
+    "cat": "grammar",
+    "q_jp": "かれは にほんに １０ねん すんでいたので、にほんごが じょうず（　）はずです。",
+    "q_romaji": "Kare wa Nihon ni jū-nen sunde ita node, Nihongo ga jōzu ( ) hazu desu.",
+    "q_bn": "১০ বছর জাপানে ছিল তাই জাপানিতে দক্ষ হওয়ার কথা।",
+    "options": [
+      "な (na)",
+      "の (no)",
+      "だ (da)",
+      "に (ni)"
+    ],
+    "ans": 0,
+    "exp": "な-adjective-এর সাথে はず বসাতে মাঝে な বসে (じょうずなはず)।",
+    "tts": "かれはにほんごがじょうずなはずです"
+  },
+  {
+    "id": 2124,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "てんきよほうによると、あしたは あめが（　）そうです。",
+    "q_romaji": "Tenkiyohō ni yoru to, ashita wa ame ga ( ) sō desu.",
+    "q_bn": "আবহাওয়া বার্তা অনুযায়ী, কাল বৃষ্টি হবে শুনেছি।",
+    "options": [
+      "ふる (furu)",
+      "ふり (furi)",
+      "ふって (futte)",
+      "ふろう (furō)"
+    ],
+    "ans": 0,
+    "exp": "শোনা কথা (Hearsay) বোঝাতে Plain Form (ふる) + そうです বসে।",
+    "tts": "てんきよほうによると、あしたはあめがふるそうです"
+  },
+  {
+    "id": 2125,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "あの レストランは おいしい（　）。（শুনেছি খুব মজার）",
+    "q_romaji": "Ano resutoran wa oishii ( ).",
+    "q_bn": "শুনেছি ওই রেস্টুরেন্টটা খুব সুস্বাদু।",
+    "options": [
+      "そうです (sō desu)",
+      "ばかりです (bakari desu)",
+      "ところです (tokoro desu)",
+      "つもりです (tsumori desu)"
+    ],
+    "ans": 0,
+    "exp": "い না কেটে সরাসরি おいしいそうです বললে 'শুনেছি মজার' (Hearsay) বোঝায়।",
+    "tts": "あのレストランはおいしいそうです"
+  },
+  {
+    "id": 2126,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "そとは さむい（　）。（মানুষের কোট দেখে মনে হচ্ছে）",
+    "q_romaji": "Soto wa samui ( ).",
+    "q_bn": "বাইরে মনে হচ্ছে ঠান্ডা পড়েছে।",
+    "options": [
+      "ようです (yō desu)",
+      "つもりです (tsumori desu)",
+      "ためです (tame desu)",
+      "ばかりです (bakari desu)"
+    ],
+    "ans": 0,
+    "exp": "নিজের ইন্দ্রিয় দিয়ে পাওয়া তথ্যের ভিত্তিতে অনুমান করতে ～ようです বসে।",
+    "tts": "そとはさむいようです"
+  },
+  {
+    "id": 2127,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "ニュース（　）、たいふうが くるそうです。",
+    "q_romaji": "Nyūsu ( ), taifū ga kuru sō desu.",
+    "q_bn": "খবর অনুযায়ী, টাইফুন আসছে।",
+    "options": [
+      "によると (ni yoru to)",
+      "について (ni tsuite)",
+      "によって (ni yotte)",
+      "にとって (ni totte)"
+    ],
+    "ans": 0,
+    "exp": "তথ্যের উৎস ('অনুযায়ী') বোঝাতে Noun + によると বসে।",
+    "tts": "ニュースによると、たいふうがくるそうです"
+  },
+  {
+    "id": 2128,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "あしたは ゆきが ふる（　）ですよ。（শুনলাম নাকি...）",
+    "q_romaji": "Ashita wa yuki ga furu ( ) desu yo.",
+    "q_bn": "শুনলাম আগামীকাল নাকি তুষারপাত হবে।",
+    "options": [
+      "らしい (rashii)",
+      "ばかり (bakari)",
+      "ところ (tokoro)",
+      "ため (tame)"
+    ],
+    "ans": 0,
+    "exp": "নির্ভরযোগ্য সূত্র বা গুজব শুনে বললে Plain + らしい বসে।",
+    "tts": "あしたはゆきがふるらしいですよ"
+  },
+  {
+    "id": 2129,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "かれは もう かえった（　）です。（কথ্য অনুমান）",
+    "q_romaji": "Kare wa mō kaetta ( ) desu.",
+    "q_bn": "মনে হচ্ছে সে ইতিমধ্যেই চলে গেছে।",
+    "options": [
+      "みたい (mitai)",
+      "そう (sō)",
+      "はず (hazu)",
+      "つもり (tsumori)"
+    ],
+    "ans": 0,
+    "exp": "কথ্য ভাষায় ようです-এর বিকল্প হিসেবে Plain + みたいです বসে।",
+    "tts": "かれはもうかえったみたいです"
+  },
+  {
+    "id": 2130,
+    "lesson": 47,
+    "cat": "grammar",
+    "q_jp": "あの ひとは せんせい（　）。（নিশ্চয়ই শিক্ষক）",
+    "q_romaji": "Ano hito wa sensei ( ).",
+    "q_bn": "ওই ব্যক্তি নিশ্চয়ই শিক্ষক।",
+    "options": [
+      "にちがいありません (ni chigai arimasen)",
+      "かもしれません (kamoshiremasen)",
+      "そうです (sō desu)",
+      "ばかりです (bakari desu)"
+    ],
+    "ans": 0,
+    "exp": "প্রায় ১০০% নিশ্চিত অনুমান বোঝাতে ～にちがいありません বসে।",
+    "tts": "あのひとはせんせいにちがいありません"
+  },
+  {
+    "id": 2131,
+    "lesson": 48,
+    "cat": "conjugation",
+    "q_jp": "「たべます」(খাওয়া) এর Causative Form (খাওয়ানো) কোনটি?",
+    "q_romaji": "Causative form of 'tabemasu'?",
+    "q_bn": "খাওয়ানো।",
+    "options": [
+      "たべさせます (tabesasemasu)",
+      "たべられます (taberaremasu)",
+      "たばせます (tabasemasu)",
+      "たべせます (tabesemasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 2 ক্রিয়ায় る → させる হয়: たべる → たべさせる (たべさせます)।",
+    "tts": "たべさせます"
+  },
+  {
+    "id": 2132,
+    "lesson": 48,
+    "cat": "conjugation",
+    "q_jp": "「いきます」(যাওয়া) এর Causative Form (যেতে দেওয়া/পাঠানো) কোনটি?",
+    "q_romaji": "Causative form of 'ikimasu'?",
+    "q_bn": "যেতে দেওয়া।",
+    "options": [
+      "いかせます (ikasemasu)",
+      "いさせます (isasemasu)",
+      "いけさせます (ikesasemasu)",
+      "いかれます (ikaremasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 ক্রিয়ায় u→a+せる হয়: いく → いかせる (いかせます)।",
+    "tts": "いかせます"
+  },
+  {
+    "id": 2133,
+    "lesson": 48,
+    "cat": "grammar",
+    "q_jp": "ははは こども（　）やさいを たべさせました。",
+    "q_romaji": "Haha wa kodomo ( ) yasai o tabesasemashita.",
+    "q_bn": "মা বাচ্চাকে শাকসবজি খাইয়েছেন।",
+    "options": [
+      "に (ni)",
+      "を (o)",
+      "で (de)",
+      "へ (e)"
+    ],
+    "ans": 0,
+    "exp": "সকর্মক ক্রিয়ায় (やさいを) যাকে দিয়ে করানো হয় তার পরে に বসে।",
+    "tts": "はははこどもにやさいをたべさせました"
+  },
+  {
+    "id": 2134,
+    "lesson": 48,
+    "cat": "grammar",
+    "q_jp": "あした やすませて（　）。",
+    "q_romaji": "Ashita yasumasete ( ).",
+    "q_bn": "আগামীকাল আমাকে কি ছুটি নেওয়ার অনুমতি দেবেন?",
+    "options": [
+      "いただけませんか (itadakemasen ka)",
+      "あげませんか (agemasen ka)",
+      "やりませんか (yarimasen ka)",
+      "みませんか (mimasen ka)"
+    ],
+    "ans": 0,
+    "exp": "অত্যন্ত বিনয়ী অনুমতি চাওয়া = Causative て-form + いただけませんか।",
+    "tts": "あしたやすませていただけませんか"
+  },
+  {
+    "id": 2135,
+    "lesson": 48,
+    "cat": "conjugation",
+    "q_jp": "「たべます」 এর Causative-Passive (খেতে বাধ্য হওয়া) কোনটি?",
+    "q_romaji": "Causative-Passive of 'tabemasu'?",
+    "q_bn": "খেতে বাধ্য হয়েছি।",
+    "options": [
+      "たべさせられます (tabesaseraremasu)",
+      "たべられます (taberaremasu)",
+      "たべさせます (tabesasemasu)",
+      "たべされます (tabesaremasu)"
+    ],
+    "ans": 0,
+    "exp": "Group 2 Causative-Passive: る → させられる (たべさせられます)।",
+    "tts": "たべさせられます"
+  },
+  {
+    "id": 2136,
+    "lesson": 48,
+    "cat": "grammar",
+    "q_jp": "せんせいに まいにち かんじを（　）。（লিখতে বাধ্য হতাম）",
+    "q_romaji": "Sensei ni mainichi kanji o ( ).",
+    "q_bn": "শিক্ষকের চাপে প্রতিদিন কানজি লিখতে হতো।",
+    "options": [
+      "かかされました (kakasaremashita)",
+      "かかせました (kakasemashita)",
+      "かかれました (kakaremashita)",
+      "かけました (kakemashita)"
+    ],
+    "ans": 0,
+    "exp": "Group 1 Causative-Passive সংক্ষিপ্ত রূপ: かく → かかされる (かかされました)।",
+    "tts": "せんせいにまいにちかんじをかかされました"
+  },
+  {
+    "id": 2137,
+    "lesson": 48,
+    "cat": "grammar",
+    "q_jp": "ぶちょうは わたし（　）東京へ しゅっちょうさせました。",
+    "q_romaji": "Buchō wa watashi ( ) Tōkyō e shutchō sasemashita.",
+    "q_bn": "ম্যানেজার আমাকে টোকিওতে বিজনেস ট্রিপে পাঠিয়েছেন।",
+    "options": [
+      "を (o)",
+      "が (ga)",
+      "で (de)",
+      "へ (e)"
+    ],
+    "ans": 0,
+    "exp": "অকর্মক ক্রিয়ায় (しゅっちょうします) যাকে দিয়ে করানো হয় তার পরে を বসে।",
+    "tts": "ぶちょうはわたしをとうきょうへしゅっちょうさせました"
+  },
+  {
+    "id": 2138,
+    "lesson": 49,
+    "cat": "grammar",
+    "q_jp": "しゃちょうは もう おかえりに（　）。",
+    "q_romaji": "Shachō wa mō okaeri ni ( ).",
+    "q_bn": "প্রেসিডেন্ট ইতিমধ্যেই বাসায় ফিরে গেছেন।",
+    "options": [
+      "なりました (narimashita)",
+      "しました (shimashita)",
+      "いました (imashita)",
+      "ありました (arimashita)"
+    ],
+    "ans": 0,
+    "exp": "Sonkeigo (সম্মানসূচক) গঠন = お + V ます-stem + になります।",
+    "tts": "しゃちょうはもうおかえりになりました"
+  },
+  {
+    "id": 2139,
+    "lesson": 49,
+    "cat": "grammar",
+    "q_jp": "せんせいは けんきゅうしつに（　）。（থাকা — সম্মানসূচক）",
+    "q_romaji": "Sensei wa kenkyūshitsu ni ( ).",
+    "q_bn": "স্যার রিসার্চ রুমে আছেন।",
+    "options": [
+      "いらっしゃいます (irasshaimasu)",
+      "おります (orimasu)",
+      "まいります (mairimasu)",
+      "いたします (itashimasu)"
+    ],
+    "ans": 0,
+    "exp": "います-এর সম্মানসূচক (Sonkeigo) রূপ হলো いらっしゃいます।",
+    "tts": "せんせいはけんきゅうしつにいらっしゃいます"
+  },
+  {
+    "id": 2140,
+    "lesson": 49,
+    "cat": "grammar",
+    "q_jp": "どうぞ たくさん（　）ください。（খাওয়া — সম্মানসূচক）",
+    "q_romaji": "Dōzo takusan ( ) kudasai.",
+    "q_bn": "দয়া করে পেট ভরে খান।",
+    "options": [
+      "めしあがって (meshiagatte)",
+      "いただいて (itadaite)",
+      "たべて (tabete)",
+      "もうして (mōshite)"
+    ],
+    "ans": 0,
+    "exp": "たべます-এর সম্মানসূচক (Sonkeigo) রূপ হলো めしあがります।",
+    "tts": "どうぞたくさんめしあがってください"
+  },
+  {
+    "id": 2141,
+    "lesson": 49,
+    "cat": "grammar",
+    "q_jp": "しゃちょうは なんと（　）か。（বলা — সম্মানসূচক）",
+    "q_romaji": "Shachō wa nan to ( ) ka.",
+    "q_bn": "প্রেসিডেন্ট কী বলেছেন?",
+    "options": [
+      "おっしゃいました (osshaimashita)",
+      "もうしました (mōshimashita)",
+      "いたしました (itashimashita)",
+      "はいけんしました (haiken shimashita)"
+    ],
+    "ans": 0,
+    "exp": "いいます-এর সম্মানসূচক (Sonkeigo) রূপ হলো おっしゃいます।",
+    "tts": "しゃちょうはなんとおっしゃいましたか"
+  },
+  {
+    "id": 2142,
+    "lesson": 49,
+    "cat": "grammar",
+    "q_jp": "どうぞ おすわり（　）。（দয়া করে বসুন — ভদ্র）",
+    "q_romaji": "Dōzo osuwari ( ).",
+    "q_bn": "দয়া করে বসুন।",
+    "options": [
+      "ください (kudasai)",
+      "します (shimasu)",
+      "いたします (itashimasu)",
+      "もうします (mōshimasu)"
+    ],
+    "ans": 0,
+    "exp": "ভদ্র আমন্ত্রণ/অনুরোধ = お + V ます-stem + ください।",
+    "tts": "どうぞおすわりください"
+  },
+  {
+    "id": 2143,
+    "lesson": 49,
+    "cat": "grammar",
+    "q_jp": "せんせいは その ことを（　）か。（জানেন কি — সম্মানসূচক）",
+    "q_romaji": "Sensei wa sono koto o ( ) ka.",
+    "q_bn": "স্যার কি সেই বিষয়টি জানেন?",
+    "options": [
+      "ごぞんじです (gozonji desu)",
+      "ぞんじております (zonjite orimasu)",
+      "はいけんします (haiken shimasu)",
+      "うかがいます (ukagaimasu)"
+    ],
+    "ans": 0,
+    "exp": "しっています-এর সম্মানসূচক (Sonkeigo) রূপ হলো ごぞんじです।",
+    "tts": "せんせいはそのことをごぞんじですか"
+  },
+  {
+    "id": 2144,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "わたしは ミラーと（　）。（বিনয়ী পরিচয়）",
+    "q_romaji": "Watashi wa Mirā to ( ).",
+    "q_bn": "আমার নাম মিলার।",
+    "options": [
+      "もうします (mōshimasu)",
+      "おっしゃいます (osshaimasu)",
+      "いらっしゃいます (irasshaimasu)",
+      "なさいます (nasaimasu)"
+    ],
+    "ans": 0,
+    "exp": "নিজের নাম বিনয়ের সাথে বলতে Kenjougo もうします বসে।",
+    "tts": "わたしはミラーともうします"
+  },
+  {
+    "id": 2145,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "おにもつを おもち（　）か。",
+    "q_romaji": "Onimotsu o omochi ( ) ka.",
+    "q_bn": "আপনার ব্যাগটা কি আমি বহন করে দেব?",
+    "options": [
+      "しましょう (shimashō)",
+      "になりましょう (ni narimashō)",
+      "ください (kudasai)",
+      "いらっしゃい (irasshai)"
+    ],
+    "ans": 0,
+    "exp": "Kenjougo (নিজের বিনয়ী কাজ) = お + V ます-stem + します / しましょうか।",
+    "tts": "おにもつをおもちしましょうか"
+  },
+  {
+    "id": 2146,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "あした １０じに（　）。（আপনার ওখানে যাব — বিনয়ী）",
+    "q_romaji": "Ashita jū-ji ni ( ).",
+    "q_bn": "আগামীকাল ১০টায় আপনার ওখানে উপস্থিত হব।",
+    "options": [
+      "うかがいます (ukagaimasu)",
+      "いらっしゃいます (irasshaimasu)",
+      "ごらんになります (goran ni narimasu)",
+      "めしあがります (meshiagarimasu)"
+    ],
+    "ans": 0,
+    "exp": "কারো বাড়ি/অফিসে যাওয়া বোঝাতে বিনয়ী ক্রিয়া うかがいます (বা まいります) বসে।",
+    "tts": "あした１０じにうかがいます"
+  },
+  {
+    "id": 2147,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "しゃしんを（　）。（দেখলাম — বিনয়ী）",
+    "q_romaji": "Shashin o ( ).",
+    "q_bn": "আপনার ছবিগুলো দেখলাম।",
+    "options": [
+      "はいけんしました (haiken shimashita)",
+      "ごらんになりました (goran ni narimashita)",
+      "おっしゃいました (osshaimashita)",
+      "なさいました (nasaimashita)"
+    ],
+    "ans": 0,
+    "exp": "みます-এর বিনয়ী (Kenjougo) রূপ হলো はいけんします।",
+    "tts": "しゃしんをはいけんしました"
+  },
+  {
+    "id": 2148,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "えきまで（　）します。（পথ দেখিয়ে নিয়ে যাব — বিনয়ী）",
+    "q_romaji": "Eki made ( ) shimasu.",
+    "q_bn": "আমি আপনাকে স্টেশন পর্যন্ত পথ দেখিয়ে নিয়ে যাচ্ছি।",
+    "options": [
+      "ごあんない (goannai)",
+      "おあんない (oannai)",
+      "あんないに (annai ni)",
+      "あんないを (annai o)"
+    ],
+    "ans": 0,
+    "exp": "Group 3 (সিনো-জাপানি Noun + します)-এর Kenjougo গঠনে ご বসে: ごあんないします।",
+    "tts": "えきまでごあんないします"
+  },
+  {
+    "id": 2149,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "すぐ（　）。（এখনই করে দিচ্ছি — বিনয়ী）",
+    "q_romaji": "Sugu ( ).",
+    "q_bn": "এখনই করে দিচ্ছি।",
+    "options": [
+      "いたします (itashimasu)",
+      "なさいます (nasaimasu)",
+      "いらっしゃいます (irasshaimasu)",
+      "めしあがります (meshiagarimasu)"
+    ],
+    "ans": 0,
+    "exp": "します-এর বিনয়ী (Kenjougo) রূপ হলো いたします।",
+    "tts": "すぐいたします"
+  },
+  {
+    "id": 2150,
+    "lesson": 50,
+    "cat": "grammar",
+    "q_jp": "あした わたしは かいしゃに（　）。（থাকব — বিনয়ী）",
+    "q_romaji": "Ashita watashi wa kaisha ni ( ).",
+    "q_bn": "আগামীকাল আমি অফিসেই থাকব।",
+    "options": [
+      "おります (orimasu)",
+      "いらっしゃいます (irasshaimasu)",
+      "なさいます (nasaimasu)",
+      "おっしゃいます (osshaimasu)"
+    ],
+    "ans": 0,
+    "exp": "います-এর বিনয়ী (Kenjougo) রূপ হলো おります।",
+    "tts": "あしたわたしはかいしゃにおります"
+  }
+]

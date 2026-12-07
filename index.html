@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JLPT N5 Bangla Study Hub — All-in-One Interactive Course</title>
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/vocab.css">
+  <link rel="stylesheet" href="./styles/grammar.css">
+  <link rel="stylesheet" href="./styles/kanji.css">
+  <link rel="stylesheet" href="./styles/tests.css">
+</head>
+<body>
+
+<div id="sakuraBgLayer" class="sakura-bg-layer" aria-hidden="true"></div>
+<div id="sakuraFgLayer" class="sakura-fg-layer" aria-hidden="true"></div>
+
+<header id="appHeader">
+  <div class="level-switcher" role="tablist" aria-label="JLPT Level">
+    <button class="level-btn active" id="lvlN5">🇯🇵 JLPT N5 (L1–25)</button>
+    <button class="level-btn" id="lvlN4">🌸 JLPT N4 (L26–50)</button>
+  </div>
+  <h1 id="headerTitle">🇯🇵 JLPT N5 Bangla Study Hub — All-in-One Interactive Course</h1>
+  <p id="headerSubtitle">Minna no Nihongo Lessons 1–25 • ১,০৫০টি ভোকাবুলারি + ২৫টি গ্রামার পাঠ + ২৫৮টি কানজি + ৭ ধরনের আনলিমিটেড টেস্ট ও মক এক্সাম</p>
+  <div class="main-tabs">
+    <button class="main-tab active" id="tabVocab">📚 Vocabulary (১,০৫০)</button>
+    <button class="main-tab" id="tabGrammar">📖 Grammar (পাঠ ১–২৫)</button>
+    <button class="main-tab" id="tabKanji">🈶 Kanji (২৫৮)</button>
+    <button class="main-tab" id="tabHard">⭐ Hard (0)</button>
+    <button class="main-tab" id="tabTests">📝 Tests &amp; Exams (১১ মোড)</button>
+  </div>
+  <div class="progress-wrap">
+    <span id="progressLabel">ভোকাবুলারি শেখা:</span>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <span id="progressText">0 / 0</span>
+    <span id="dbStatusBadge" class="lesson-tag" style="margin-left:6px;">🗄️ DB</span>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="controls-row">
+    <div class="ctrl-search-wrap">
+      <input type="search" id="searchBox" placeholder="🔍 খুঁজুন (জাপানি, Romaji, English বা বাংলা)..." />
+    </div>
+    <div class="ctrl-group" aria-label="Audio Controls">
+      <select id="voiceSelect" title="জাপানি ভয়েস সিলেক্ট করুন"></select>
+      <select id="speedSelect" title="উচ্চারণের গতি">
+        <option value="0.6">🐢 0.6x</option>
+        <option value="0.82" selected>🚶 0.8x</option>
+        <option value="1.0">⚡ 1.0x</option>
+      </select>
+      <button id="autoPlayBtn" class="primary">▶ Auto-Play</button>
+      <button id="repeatBtn" title="প্রতিটি শব্দ ২ বার বলবে">🔁 2x</button>
+    </div>
+    <div class="ctrl-group" aria-label="View &amp; Theme Controls">
+      <button id="modeBtn">🃏 Flashcards</button>
+      <label class="opacity-ctrl" title="ওয়ার্ড লিস্টের স্বচ্ছতা (Opacity)">
+        <span>🫧</span>
+        <input type="range" id="opacitySlider" min="0" max="100" value="85" />
+        <span id="opacityVal">85%</span>
+      </label>
+      <button id="blossomBtn" title="সাকুরা ফুল ও পাপড়ি অন/অফ করুন">🌸</button>
+      <button id="themeBtn" title="লাইট / ডার্ক মোড পরিবর্তন করুন">🌙</button>
+    </div>
+  </div>
+</div>
+
+<div class="voice-banner" id="voiceBanner">
+  ⚠️ আপনার ব্রাউজারে এখনো কোনো <b>Japanese (ja-JP)</b> ভয়েস পাওয়া যায়নি। সেরা ন্যাচারাল জাপানি ভয়েস শুনতে ফাইলটি <b>Microsoft Edge</b> বা <b>Google Chrome</b>-এ খুলুন।
+</div>
+
+<div class="lesson-pills" id="lessonPills"></div>
+
+<main>
+  <!-- VOCABULARY SECTION -->
+  <section id="vocabSection">
+    <div class="stats-line">
+      <span id="showingCount">Loading...</span>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <button id="openAddWordBtn" style="padding:4px 10px; font-size:0.8rem;">➕ নতুন শব্দ যোগ করুন</button>
+        <label style="cursor:pointer; display:inline-flex; align-items:center; gap:6px;">
+          <input type="checkbox" id="hideLearnedChk" style="width:15px;height:15px;"> শুধু না-শেখা শব্দ দেখাও
+        </label>
+      </div>
+    </div>
+
+    <!-- Dynamic Add New Word Drawer (saves directly to DB via POST /api/vocab) -->
+    <div id="addWordBox" class="add-word-box" style="display:none;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <strong>➕ ডেটাবেজে নতুন শব্দ যোগ করুন (Live DB)</strong>
+        <button id="closeAddWordBtn" style="padding:2px 8px;">✕</button>
+      </div>
+      <div class="add-word-grid">
+        <input id="awLesson" type="number" min="1" max="50" placeholder="Lesson (যেমন: 1)" />
+        <input id="awJp" type="text" placeholder="জাপানি (হিরাগানা/কাতাকানা) *" />
+        <input id="awRomaji" type="text" placeholder="Romaji *" />
+        <input id="awBnPron" type="text" placeholder="বাংলা উচ্চারণ" />
+        <input id="awKanji" type="text" placeholder="কানজি (ঐচ্ছিক)" />
+        <input id="awEn" type="text" placeholder="English meaning" />
+        <input id="awBn" type="text" placeholder="বাংলা অর্থ *" />
+      </div>
+      <div style="margin-top:10px; display:flex; align-items:center; gap:10px;">
+        <button id="saveNewWordBtn" class="primary">💾 ডেটাবেজে সেভ করুন</button>
+        <span id="awStatus" style="font-size:0.82rem; color:var(--muted);"></span>
+      </div>
+    </div>
+
+    <div id="tableView">
+      <table class="v-table">
+        <thead>
+          <tr>
+            <th style="width:52px; text-align:center;">🔊</th>
+            <th>にほんご / Romaji</th>
+            <th class="hide-sm">বাংলা উচ্চারণ</th>
+            <th>কানজি 漢字</th>
+            <th class="hide-sm">English</th>
+            <th>বাংলা অর্থ</th>
+            <th style="width:48px; text-align:center;" title="কঠিন শব্দ হিসেবে স্টার করুন">⭐</th>
+            <th style="width:54px; text-align:center;">✅</th>
+          </tr>
+        </thead>
+        <tbody id="vocabBody"></tbody>
+      </table>
+    </div>
+
+    <div id="flashcardView">
+      <div style="margin-bottom:10px; color:var(--muted); font-size:0.88rem;" id="fcCounter">1 / 1</div>
+      <div class="fc-card" id="fcCard">
+        <div class="fc-jp" id="fcJp"></div>
+        <div class="fc-kanji" id="fcKanji"></div>
+        <div class="fc-romaji" id="fcRomaji"></div>
+        <div style="margin-top:10px; font-size:0.85rem; color:var(--muted);" id="fcPron"></div>
+        <div class="fc-back" id="fcBack">
+          <div class="fc-bn" id="fcBn"></div>
+          <div class="fc-en" id="fcEn"></div>
+        </div>
+        <div style="margin-top:14px; font-size:0.78rem; color:var(--muted);">(অর্থ দেখতে কার্ডে ক্লিক করুন)</div>
+      </div>
+      <div class="fc-nav">
+        <button id="fcPrev">⬅️ আগেরটি</button>
+        <button id="fcSpeak" class="primary">🔊 শুনুন</button>
+        <button id="fcFlip">👁️ অর্থ দেখাও</button>
+        <button id="fcHard">☆ কঠিন হিসেবে রাখুন</button>
+        <button id="fcMark">✅ শিখেছি</button>
+        <button id="fcNext">পরেরটি ➡️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRAMMAR SECTION -->
+  <section id="grammarSection">
+    <div class="grammar-card" id="grammarContent"></div>
+    <div class="grammar-nav-bottom">
+      <button id="gPrevBtn">⬅️ আগের পাঠ</button>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="gSwitchVocabBtn" class="primary">📚 এই পাঠের Vocabulary দেখুন</button>
+        <button id="gTakeTestBtn">📝 এই পাঠের টেস্ট দিন</button>
+      </div>
+      <button id="gNextBtn">পরের পাঠ ➡️</button>
+    </div>
+  </section>
+
+  <!-- KANJI SECTION -->
+  <section id="kanjiSection">
+    <div class="stats-line">
+      <span id="kanjiShowingCount">Loading...</span>
+      <label style="cursor:pointer; display:inline-flex; align-items:center; gap:6px;">
+        <input type="checkbox" id="hideLearnedKanjiChk" style="width:15px;height:15px;"> শুধু না-শেখা কানজি দেখাও
+      </label>
+    </div>
+    <div id="kanjiTableView">
+      <table class="v-table">
+        <thead>
+          <tr>
+            <th style="width:86px; text-align:center;">Kanji</th>
+            <th style="width:165px;">Meaning (EN / বাংলা)</th>
+            <th class="hide-sm" style="width:290px;">Radicals &amp; Memory Story</th>
+            <th>Words in Your N5 List (🔊 Click to Listen)</th>
+            <th style="width:48px; text-align:center;" title="কঠিন কানজি হিসেবে স্টার করুন">⭐</th>
+            <th style="width:50px; text-align:center;">✅</th>
+          </tr>
+        </thead>
+        <tbody id="kanjiBody"></tbody>
+      </table>
+    </div>
+    <div id="kanjiFlashcardView">
+      <div style="margin-bottom:10px; color:var(--muted); font-size:0.88rem;" id="kfcCounter">1 / 258</div>
+      <div class="fc-card" id="kfcCard">
+        <div class="kfc-char" id="kfcChar"></div>
+        <div id="kfcMeta" style="margin-top:6px; font-size:0.84rem; color:var(--muted);"></div>
+        <div class="fc-back" id="kfcBack">
+          <div class="fc-bn" id="kfcMeaning"></div>
+          <div class="k-radicals" id="kfcRadicals" style="margin-top:8px;"></div>
+          <div class="k-story" id="kfcStory" style="margin-bottom:12px;"></div>
+          <div id="kfcWords" style="text-align:left;"></div>
+        </div>
+        <div style="margin-top:14px; font-size:0.78rem; color:var(--muted);">(অর্থ ও গল্প দেখতে কার্ডে ক্লিক করুন)</div>
+      </div>
+      <div class="fc-nav">
+        <button id="kfcPrev">⬅️ আগেরটি</button>
+        <button id="kfcSpeak" class="primary">🔊 শুনুন</button>
+        <button id="kfcFlip">👁️ উত্তর দেখাও</button>
+        <button id="kfcHard">☆ কঠিন হিসেবে রাখুন</button>
+        <button id="kfcMark">✅ শিখেছি</button>
+        <button id="kfcNext">পরেরটি ➡️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HARD WORDS & KANJI PRACTICE SECTION -->
+  <section id="hardSection" style="display:none;">
+    <div class="hard-toolbar">
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <button id="hSubVocab" class="active">📚 কঠিন শব্দ (0)</button>
+        <button id="hSubKanji">🈶 কঠিন কানজি (0)</button>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <button id="hAutoPlayBtn" class="primary">▶ সবগুলো শুনুন (Auto-Play)</button>
+        <button id="hCardModeBtn">🃏 ফ্ল্যাশকার্ড প্র্যাকটিস</button>
+        <button id="hQuizMainBtn" class="primary">📝 কুইজ দিন</button>
+        <button id="hQuizRevBtn">🔄 রিভার্স কুইজ</button>
+        <button id="hQuizListenBtn">🎧 লিসেনিং কুইজ</button>
+      </div>
+    </div>
+
+    <div id="hardEmptyState" class="hard-empty">
+      <div style="font-size:2.2rem; margin-bottom:8px;">⭐</div>
+      <h3 style="margin:0 0 6px;">এখনো কোনো কঠিন শব্দ বা কানজি মার্ক করা হয়নি!</h3>
+      <p style="margin:0; color:var(--muted); font-size:0.9rem;">
+        <b>Vocabulary</b> বা <b>Kanji</b> পড়ার সময় যে শব্দগুলো মনে রাখতে কষ্ট হয়, তার পাশের <b>☆</b> বাটনে ক্লিক করুন — সেগুলো এখানে জমা হবে এবং আলাদা করে ফ্ল্যাশকার্ড, অডিও ও কুইজ প্র্যাকটিস করতে পারবেন!
+      </p>
+    </div>
+
+    <div id="hardContentWrap" style="display:none;">
+      <div id="hardTableWrap">
+        <table class="v-table">
+          <thead>
+            <tr>
+              <th style="width:52px; text-align:center;">🔊</th>
+              <th>শব্দ / কানজি</th>
+              <th>কানজি / গল্প</th>
+              <th>অর্থ (বাংলা / EN)</th>
+              <th style="width:140px; text-align:center;">অ্যাকশন</th>
+            </tr>
+          </thead>
+          <tbody id="hardBody"></tbody>
+        </table>
+      </div>
+
+      <div id="hardFlashcardWrap" style="display:none; max-width:640px; margin:20px auto; text-align:center;">
+        <div style="margin-bottom:10px; color:var(--muted); font-size:0.88rem;" id="hFcCounter">1 / 1</div>
+        <div class="fc-card" id="hFcCard">
+          <div class="fc-jp" id="hFcMain"></div>
+          <div class="fc-romaji" id="hFcSub"></div>
+          <div style="margin-top:8px; font-size:0.85rem; color:var(--muted);" id="hFcExtra"></div>
+          <div class="fc-back" id="hFcBack">
+            <div class="fc-bn" id="hFcBn"></div>
+            <div class="fc-en" id="hFcEn"></div>
+          </div>
+          <div style="margin-top:14px; font-size:0.78rem; color:var(--muted);">(অর্থ দেখতে কার্ডে ক্লিক করুন)</div>
+        </div>
+        <div class="fc-nav">
+          <button id="hFcPrev">⬅️ আগেরটি</button>
+          <button id="hFcSpeak" class="primary">🔊 শুনুন</button>
+          <button id="hFcFlip">👁️ অর্থ দেখাও</button>
+          <button id="hFcMastered" class="primary">✅ আয়ত্ত হয়েছে (সরান)</button>
+          <button id="hFcNext">পরেরটি ➡️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTS & EXAMS SECTION -->
+  <section id="testsSection">
+    <div id="testLobby">
+      <div class="t-hero">
+        <div>
+          <h2>📝 JLPT N5 Test &amp; Mock Exam Center</h2>
+          <p>১৪৪টি কিউরেটেড গ্রামার ও কনজুগেশন প্রশ্ন + ১,০৫০টি ভোকাবুলারি + ২৫৮টি কানজি থেকে আনলিমিটেড র‍্যান্ডম টেস্ট! কীবোর্ড শর্টকাট: <b>1–4</b> উত্তর, <b>Enter</b> পরের প্রশ্ন।</p>
+        </div>
+        <div class="t-stat-badges">
+          <div class="t-stat-badge"><b id="tStatTotal">0</b>মোট টেস্ট</div>
+          <div class="t-stat-badge"><b id="tStatBest">—</b>সেরা স্কোর</div>
+          <div class="t-stat-badge"><b id="tStatAvg">—</b>গড় স্কোর</div>
+        </div>
+      </div>
+
+      <div class="t-mode-grid" id="testModeGrid">
+        <div class="t-mode-card selected" data-mode="grammar">
+          <div class="t-mode-title">🧩 Grammar &amp; Particles</div>
+          <div class="t-mode-desc">Minna no Nihongo L1–25 পার্টিকেল (は/が/を/に/で/へ), বাক্য গঠন ও ব্যাকরণের ১৪৪টি কিউরেটেড প্রশ্ন + বাংলা ব্যাখ্যা।</div>
+          <span class="t-mode-tag">১৪৪টি প্রশ্ন • বাংলা ব্যাখ্যা + 🔊</span>
+        </div>
+        <div class="t-mode-card" data-mode="conjugation">
+          <div class="t-mode-title">✍️ Verb &amp; Adj Conjugation</div>
+          <div class="t-mode-desc">て-form, ない-form, た-form, Dictionary-form, い/な বিশেষণ ও Plain Form রূপান্তরের বিশেষ ড্রিল।</div>
+          <span class="t-mode-tag">ক্রিয়া ও বিশেষণ রূপান্তর</span>
+        </div>
+        <div class="t-mode-card" data-mode="vocab_jp_bn">
+          <div class="t-mode-title">📚 Vocabulary (JP → বাংলা/EN)</div>
+          <div class="t-mode-desc">জাপানি শব্দ + Romaji ও অডিও শুনে সঠিক বাংলা ও ইংরেজি অর্থ বাছুন।</div>
+          <span class="t-mode-tag">১,০৫০টি শব্দের ব্যাংক</span>
+        </div>
+        <div class="t-mode-card" data-mode="vocab_bn_jp">
+          <div class="t-mode-title">🔄 Reverse Vocab (বাংলা → JP)</div>
+          <div class="t-mode-desc">বাংলা ও ইংরেজি অর্থ দেখে ৪টি অপশনের মধ্যে সঠিক জাপানি শব্দ + Romaji খুঁজে বের করুন।</div>
+          <span class="t-mode-tag">রিভার্স রিকল টেস্ট</span>
+        </div>
+        <div class="t-mode-card" data-mode="listening">
+          <div class="t-mode-title">🎧 Listening Test (শুনে উত্তর দিন)</div>
+          <div class="t-mode-desc">জাপানি অডিও অটো-প্লে হবে (লেখা লুকানো থাকবে)! শুনে সঠিক অর্থ বাছুন — উত্তর দিলে লেখা দেখাবে।</div>
+          <span class="t-mode-tag">অডিও-অনলি • অটো প্লে 🔊</span>
+        </div>
+        <div class="t-mode-card" data-mode="kanji">
+          <div class="t-mode-title">🈶 Kanji Meaning &amp; Reading</div>
+          <div class="t-mode-desc">২৫৮টি N5 কানজির অর্থ (EN/বাংলা) এবং বাস্তব জাপানি কানজি শব্দের সঠিক পঠন (Kana + Romaji) পরীক্ষা।</div>
+          <span class="t-mode-tag">২৫৮ কানজি + ৫০০+ ওয়ার্ড</span>
+        </div>
+        <div class="t-mode-card" data-mode="mock">
+          <div class="t-mode-title">🏆 Full JLPT N5 Mock Exam</div>
+          <div class="t-mode-desc">আসল JLPT N5 পরীক্ষার মতো মিক্সড এক্সাম! Grammar + Vocabulary + Kanji + Listening একসাথে (১০০ প্রশ্ন পর্যন্ত)।</div>
+          <span class="t-mode-tag">ফুল মিক্সড এক্সাম • ৬০% পাস</span>
+        </div>
+        <div class="t-mode-card" data-mode="passage">
+          <div class="t-mode-title">📖 Reading Passage (অনুচ্ছেদ)</div>
+          <div class="t-mode-desc">আসল JLPT-স্টাইল জাপানি অনুচ্ছেদ (ডায়েরি, ইমেইল, নোটিশ) পড়ে প্রশ্নের উত্তর দিন + অডিও ও Romaji হিন্ট।</div>
+          <span class="t-mode-tag">JLPT Dokkai • 🔊 + বাংলা হিন্ট</span>
+        </div>
+        <div class="t-mode-card" data-mode="cloze">
+          <div class="t-mode-title">🕳️ Passage Fill-in-the-Gap</div>
+          <div class="t-mode-desc">পুরো অনুচ্ছেদের ভেতরে (১)(২)(৩)(৪) শূন্যস্থান পূরণ করুন — প্রতিটি শূন্যস্থানের বাংলা ব্যাখ্যাসহ!</div>
+          <span class="t-mode-tag">Cloze Test • অনুচ্ছেদে শূন্যস্থান</span>
+        </div>
+        <div class="t-mode-card" data-mode="match">
+          <div class="t-mode-title">🔗 Match the Pairs (জোড়া মেলানো)</div>
+          <div class="t-mode-desc">বাম দিকের জাপানি শব্দ/কানজির সাথে ডান দিকের বাংলা অর্থ ক্লিক করে মেলান — আনলিমিটেড রাউন্ড!</div>
+          <span class="t-mode-tag">Vocab &amp; Kanji • আনলিমিটেড গেম</span>
+        </div>
+        <div class="t-mode-card" data-mode="scramble">
+          <div class="t-mode-title">🔀 Sentence Scramble (★ বাক্য সাজানো)</div>
+          <div class="t-mode-desc">JLPT পরীক্ষার বিখ্যাত ★ স্টার প্রশ্ন — এলোমেলো জাপানি শব্দ-টুকরো সাজিয়ে সঠিক বাক্য তৈরি করুন!</div>
+          <span class="t-mode-tag">JLPT ★ Ordering • ক্লিক করে সাজান</span>
+        </div>
+      </div>
+
+      <div class="t-config-bar">
+        <div class="t-cfg-group">
+          <label for="testScopeSelect">📌 পাঠের পরিসর (Lesson Scope)</label>
+          <select id="testScopeSelect">
+            <option value="all" selected>সব পাঠ (Lessons 1–25)</option>
+            <option value="1-5">Lessons 1–5 (মৌলিক ও সময়)</option>
+            <option value="6-10">Lessons 6–10 (ক্রিয়া, বিশেষণ ও あります)</option>
+            <option value="11-15">Lessons 11–15 (সংখ্যা ও て-form)</option>
+            <option value="16-20">Lessons 16–20 (ない/Dictionary/た/Plain)</option>
+            <option value="21-25">Lessons 21–25 (Advanced N5 ও শর্ত)</option>
+          </select>
+        </div>
+        <div class="t-cfg-group">
+          <label for="testCountSelect">🔢 প্রশ্ন সংখ্যা (Questions)</label>
+          <select id="testCountSelect">
+            <option value="10">১০টি প্রশ্ন (কুইক)</option>
+            <option value="20" selected>২০টি প্রশ্ন (স্ট্যান্ডার্ড)</option>
+            <option value="30">৩০টি প্রশ্ন (প্র্যাকটিস)</option>
+            <option value="50">৫০টি প্রশ্ন (মিনি মক)</option>
+            <option value="100">১০০টি প্রশ্ন (মেগা এক্সাম)</option>
+          </select>
+        </div>
+        <div class="t-cfg-group">
+          <label for="testTimerSelect">⏱️ টাইমার (Countdown Timer)</label>
+          <select id="testTimerSelect">
+            <option value="off" selected>OFF (সময়সীমা নেই)</option>
+            <option value="on">ON (প্রতি প্রশ্ন ৩০ সেকেন্ড)</option>
+          </select>
+        </div>
+        <button id="startTestBtn" class="primary t-start-btn">🚀 টেস্ট শুরু করুন</button>
+      </div>
+
+      <div class="t-history-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <h3 style="margin:0; font-size:0.98rem;">📊 সাম্প্রতিক টেস্টের ফলাফল (Recent History)</h3>
+          <button id="clearHistoryBtn" style="font-size:0.78rem; padding:4px 10px;">🗑️ হিস্টোরি মুছুন</button>
+        </div>
+        <div id="testHistoryList" style="color:var(--muted); font-size:0.86rem;">এখনো কোনো টেস্ট দেওয়া হয়নি। উপরে একটি মোড বেছে নিয়ে শুরু করুন!</div>
+      </div>
+    </div>
+
+    <div id="testRunner" class="t-runner" style="display:none;">
+      <div class="t-topbar">
+        <div>
+          <strong id="tRunModeLabel">Grammar Test</strong> •
+          <span id="tRunCounter">প্রশ্ন 1 / 20</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span id="tRunScore">✅ 0 &nbsp; ❌ 0</span>
+          <span id="tRunTimer" class="t-timer" style="display:none;">⏱️ 10:00</span>
+          <button id="tQuitBtn" style="padding:4px 10px;">✕ বের হন</button>
+        </div>
+      </div>
+      <div class="t-qprog"><div class="t-qprog-fill" id="tProgFill"></div></div>
+
+      <div class="t-qcard">
+        <div class="t-qmeta">
+          <span id="tQPromptLabel">সঠিক উত্তর বাছুন</span>
+          <span id="tQLessonBadge" class="lesson-tag">Lesson 1</span>
+        </div>
+
+        <div id="tListenBox" class="t-listen-box" style="display:none;">
+          <div style="font-size:0.92rem; margin-bottom:10px;">🎧 মনোযোগ দিয়ে জাপানি উচ্চারণ শুনুন এবং নিচ থেকে সঠিক অর্থ বাছুন</div>
+          <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+            <button id="tListenPlayBtn" class="primary">🔊 আবার শুনুন</button>
+            <button id="tListenSlowBtn">🐢 খুব ধীরে শুনুন (0.6x)</button>
+          </div>
+        </div>
+
+        <div id="tQTextWrap">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+            <div class="t-qjp" id="tQJp"></div>
+            <button id="tQSpeakBtn" class="play-btn" title="জাপানি উচ্চারণ শুনুন" style="flex-shrink:0;">🔊</button>
+          </div>
+          <div class="t-qromaji" id="tQRomaji"></div>
+          <div class="t-qbn" id="tQBn"></div>
+        </div>
+
+        <div class="t-opts" id="tOptsGrid"></div>
+
+        <div id="tFeedback" class="t-feedback">
+          <div id="tFbTitle" style="font-weight:700; margin-bottom:4px;"></div>
+          <div id="tFbExp" style="font-size:0.9rem;"></div>
+          <div class="t-next-row">
+            <button id="tFbSpeakBtn">🔊 পুরো উত্তর শুনুন</button>
+            <button id="tNextBtn" class="primary">পরের প্রশ্ন ➡️</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="testResult" class="t-runner" style="display:none;">
+      <div class="t-result-card">
+        <div id="tResMode" style="font-size:0.9rem; color:var(--muted); margin-bottom:6px;"></div>
+        <div class="t-score-big" id="tResScore">0 / 0</div>
+        <div id="tResPct" style="font-size:1.15rem; font-weight:700; margin-top:4px;">0%</div>
+        <div id="tResPassBadge" class="t-pass-badge pass"></div>
+        <div id="tResTime" style="font-size:0.84rem; color:var(--muted); margin-top:8px;"></div>
+        <div id="tResBreakdown" style="margin-top:12px; font-size:0.86rem; color:var(--muted);"></div>
+        <div style="margin-top:18px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+          <button id="tRetryWrongBtn" class="primary" style="display:none;">🔁 শুধু ভুলগুলো আবার দিন</button>
+          <button id="tNewRandomBtn" class="primary">🆕 নতুন র‍্যান্ডম টেস্ট</button>
+          <button id="tBackLobbyBtn">🏠 টেস্ট লবিতে ফিরুন</button>
+        </div>
+      </div>
+      <div id="tMistakeList"></div>
+    </div>
+
+    <!-- SPECIAL INTERACTIVE MODES RUNNER (Passage, Cloze, Match, Scramble) -->
+    <div id="testSpecialRunner" class="t-runner" style="display:none;"></div>
+  </section>
+</main>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

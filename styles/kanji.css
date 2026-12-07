@@ -1,0 +1,29 @@
+#kanjiSection { display: none; }
+.k-char {
+  font-family: 'Yu Gothic', 'Meiryo', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.1;
+  cursor: pointer;
+  color: var(--accent);
+}
+.k-char:hover { color: var(--accent-2); }
+.k-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  padding: 1px 6px;
+  border-radius: 999px;
+  margin-top: 4px;
+  font-weight: 600;
+}
+.k-badge.core { background: #f9e6ec; color: #b03d5f; border: 1px solid #f0ced9; }
+.k-badge.rec { background: #eefaf4; color: #0f766e; border: 1px solid #b7e6d2; }
+body.dark .k-badge.core { background: #2b221d; color: #e8be72; border-color: #544234; }
+body.dark .k-badge.rec { background: #192926; color: #7ec4b7; border-color: #365c54; }
+.k-radicals { font-weight: 600; color: var(--accent); font-size: 0.86rem; margin-bottom: 3px; }
+.k-story { font-size: 0.84rem; color: var(--muted); }
+.k-word-item { display: flex; align-items: flex-start; gap: 6px; margin-bottom: 5px; font-size: 0.85rem; }
+.k-word-item:last-child { margin-bottom: 0; }
+.k-word-main { font-family: 'Yu Gothic', sans-serif; font-weight: 700; }
+#kanjiFlashcardView { display: none; max-width: 680px; margin: 20px auto; text-align: center; }
+.kfc-char { font-family: 'Yu Gothic', sans-serif; font-size: 4.5rem; font-weight: 700; color: var(--accent); line-height: 1.1; }

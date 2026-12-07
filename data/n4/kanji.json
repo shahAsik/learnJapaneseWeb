@@ -1,0 +1,4938 @@
+[
+  {
+    "id": 2001,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "建",
+    "en": "Build",
+    "bn": "নির্মাণ করা",
+    "radicals": "廴 (Stretch) + 聿 (Brush)",
+    "story": "নকশা এঁকে বড় ভবন নির্মাণ (建) করা।",
+    "words": [
+      {
+        "word": "建てる",
+        "kana": "たてる",
+        "romaji": "tateru",
+        "meaning": "নির্মাণ করা",
+        "tts": "たてる"
+      },
+      {
+        "word": "建物",
+        "kana": "たてもの",
+        "romaji": "tatemono",
+        "meaning": "ভবন",
+        "tts": "たてもの"
+      }
+    ],
+    "tts": "たてる"
+  },
+  {
+    "id": 2002,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "連",
+    "en": "Connect / Take along",
+    "bn": "যুক্ত করা / সাথে নেওয়া",
+    "radicals": "⻌ (Road) + 車 (Car)",
+    "story": "রাস্তায় গাড়িগুলো একটার পর একটা যুক্ত হয়ে চলে।",
+    "words": [
+      {
+        "word": "連絡",
+        "kana": "れんらく",
+        "romaji": "renraku",
+        "meaning": "যোগাযোগ",
+        "tts": "れんらく"
+      },
+      {
+        "word": "連休",
+        "kana": "れんきゅう",
+        "romaji": "renkyū",
+        "meaning": "টানা ছুটি",
+        "tts": "れんきゅう"
+      }
+    ],
+    "tts": "れんらく"
+  },
+  {
+    "id": 2003,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "家",
+    "en": "House / Family",
+    "bn": "বাড়ি / পরিবার",
+    "radicals": "宀 (Roof) + 豕 (Pig)",
+    "story": "ছাদের নিচে পরিবার ও গৃহপালিত প্রাণী = বাড়ি (家)।",
+    "words": [
+      {
+        "word": "家族",
+        "kana": "かぞく",
+        "romaji": "kazoku",
+        "meaning": "পরিবার",
+        "tts": "かぞく"
+      },
+      {
+        "word": "家",
+        "kana": "いえ",
+        "romaji": "ie",
+        "meaning": "বাড়ি",
+        "tts": "いえ"
+      }
+    ],
+    "tts": "かぞく"
+  },
+  {
+    "id": 2004,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "遅",
+    "en": "Late / Slow",
+    "bn": "দেরি / ধীর",
+    "radicals": "⻌ (Road) + 犀 (Rhino)",
+    "story": "রাস্তায় গণ্ডারের মতো ধীরে হাঁটলে দেরি (遅) হয়।",
+    "words": [
+      {
+        "word": "遅れる",
+        "kana": "おくれる",
+        "romaji": "okureru",
+        "meaning": "দেরি হওয়া",
+        "tts": "おくれる"
+      },
+      {
+        "word": "遅い",
+        "kana": "おそい",
+        "romaji": "osoi",
+        "meaning": "দেরি / ধীর",
+        "tts": "おそい"
+      }
+    ],
+    "tts": "おくれる"
+  },
+  {
+    "id": 2005,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "場",
+    "en": "Place / Location",
+    "bn": "জায়গা / স্থান",
+    "radicals": "土 (Earth) + 昜 (Sun rays)",
+    "story": "রোদ পড়া মাটির খোলা জায়গাই হলো স্থান (場)।",
+    "words": [
+      {
+        "word": "場所",
+        "kana": "ばしょ",
+        "romaji": "basho",
+        "meaning": "জায়গা",
+        "tts": "ばしょ"
+      },
+      {
+        "word": "工場",
+        "kana": "こうじょう",
+        "romaji": "kōjō",
+        "meaning": "কারখানা",
+        "tts": "こうじょう"
+      }
+    ],
+    "tts": "ばしょ"
+  },
+  {
+    "id": 2006,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "所",
+    "en": "Place / Spot",
+    "bn": "স্থান / ঠিকানা",
+    "radicals": "戸 (Door) + 斤 (Axe)",
+    "story": "দরজার পাশে কুড়াল রাখার নির্দিষ্ট স্থান।",
+    "words": [
+      {
+        "word": "住所",
+        "kana": "じゅうしょ",
+        "romaji": "jūsho",
+        "meaning": "ঠিকানা",
+        "tts": "じゅうしょ"
+      },
+      {
+        "word": "台所",
+        "kana": "だいどころ",
+        "romaji": "daidokoro",
+        "meaning": "রান্নাঘর",
+        "tts": "だいどころ"
+      }
+    ],
+    "tts": "じゅうしょ"
+  },
+  {
+    "id": 2007,
+    "part": 1,
+    "lesson": 26,
+    "kanji": "室",
+    "en": "Room",
+    "bn": "কক্ষ / ঘর",
+    "radicals": "宀 (Roof) + 至 (Arrive)",
+    "story": "ছাদের নিচে আরামের কক্ষ (室)।",
+    "words": [
+      {
+        "word": "教室",
+        "kana": "きょうしつ",
+        "romaji": "kyōshitsu",
+        "meaning": "শ্রেণিকক্ষ",
+        "tts": "きょうしつ"
+      },
+      {
+        "word": "会議室",
+        "kana": "かいぎしつ",
+        "romaji": "kaigishitsu",
+        "meaning": "মিটিং রুম",
+        "tts": "かいぎしつ"
+      }
+    ],
+    "tts": "きょうしつ"
+  },
+  {
+    "id": 2008,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "鳥",
+    "en": "Bird",
+    "bn": "পাখি",
+    "radicals": "Pictograph of bird",
+    "story": "পালক ও ঠোঁটসহ উড়ন্ত পাখি (鳥)।",
+    "words": [
+      {
+        "word": "鳥",
+        "kana": "とり",
+        "romaji": "tori",
+        "meaning": "পাখি",
+        "tts": "とり"
+      },
+      {
+        "word": "鶏肉",
+        "kana": "とりにく",
+        "romaji": "toriniku",
+        "meaning": "মুরগির মাংস",
+        "tts": "とりにく"
+      }
+    ],
+    "tts": "とり"
+  },
+  {
+    "id": 2009,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "配",
+    "en": "Distribute / Worry",
+    "bn": "বণ্টন / চিন্তা",
+    "radicals": "酉 (Jar) + 己 (Self)",
+    "story": "নিজে হাতে পাত্র থেকে সবাইকে ভাগ করে দেওয়া।",
+    "words": [
+      {
+        "word": "心配",
+        "kana": "しんぱい",
+        "romaji": "shinpai",
+        "meaning": "দুশ্চিন্তা",
+        "tts": "しんぱい"
+      },
+      {
+        "word": "配達",
+        "kana": "はいたつ",
+        "romaji": "haitatsu",
+        "meaning": "ডেলিভারি",
+        "tts": "はいたつ"
+      }
+    ],
+    "tts": "しんぱい"
+  },
+  {
+    "id": 2010,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "心",
+    "en": "Heart / Mind",
+    "bn": "মন / হৃদয়",
+    "radicals": "Pictograph of heart",
+    "story": "হৃদপিণ্ড ও তিনটি রক্তবিন্দুর ছবি থেকে মন (心)।",
+    "words": [
+      {
+        "word": "心配",
+        "kana": "しんぱい",
+        "romaji": "shinpai",
+        "meaning": "দুশ্চিন্তা",
+        "tts": "しんぱい"
+      },
+      {
+        "word": "安心",
+        "kana": "あんしん",
+        "romaji": "anshin",
+        "meaning": "স্বস্তি",
+        "tts": "あんしん"
+      }
+    ],
+    "tts": "しんぱい"
+  },
+  {
+    "id": 2011,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "主",
+    "en": "Master / Main",
+    "bn": "প্রধান / কর্তা",
+    "radicals": "丶 + 王 (King)",
+    "story": "মাথায় মুকুট পরা প্রধান ব্যক্তি বা কর্তা (主)।",
+    "words": [
+      {
+        "word": "ご主人",
+        "kana": "ごしゅじん",
+        "romaji": "goshujin",
+        "meaning": "স্বামী (ভদ্র)",
+        "tts": "ごしゅじん"
+      },
+      {
+        "word": "主な",
+        "kana": "おもな",
+        "romaji": "omona",
+        "meaning": "প্রধান",
+        "tts": "おもな"
+      }
+    ],
+    "tts": "ごしゅじん"
+  },
+  {
+    "id": 2012,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "道",
+    "en": "Road / Way",
+    "bn": "রাস্তা / পথ",
+    "radicals": "⻌ (Road) + 首 (Head)",
+    "story": "মাথা সোজা করে হাঁটার পথই রাস্তা (道)।",
+    "words": [
+      {
+        "word": "道",
+        "kana": "みち",
+        "romaji": "michi",
+        "meaning": "রাস্তা",
+        "tts": "みち"
+      },
+      {
+        "word": "茶道",
+        "kana": "さどう",
+        "romaji": "sadō",
+        "meaning": "চা উৎসব",
+        "tts": "さどう"
+      }
+    ],
+    "tts": "みち"
+  },
+  {
+    "id": 2013,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "走",
+    "en": "Run",
+    "bn": "দৌড়ানো",
+    "radicals": "土 (Ground) + 止 (Foot)",
+    "story": "মাটির ওপর দ্রুত পা চালানোই দৌড়ানো (走)।",
+    "words": [
+      {
+        "word": "走る",
+        "kana": "はしる",
+        "romaji": "hashiru",
+        "meaning": "দৌড়ানো",
+        "tts": "はしる"
+      },
+      {
+        "word": "競争",
+        "kana": "きょうそう",
+        "romaji": "kyōsō",
+        "meaning": "প্রতিযোগিতা",
+        "tts": "きょうそう"
+      }
+    ],
+    "tts": "はしる"
+  },
+  {
+    "id": 2014,
+    "part": 1,
+    "lesson": 27,
+    "kanji": "声",
+    "en": "Voice",
+    "bn": "কণ্ঠস্বর",
+    "radicals": "士 (Samurai) + 尸 (Flag)",
+    "story": "সামুরাইয়ের জোরালো কণ্ঠস্বর (声)।",
+    "words": [
+      {
+        "word": "声",
+        "kana": "こえ",
+        "romaji": "koe",
+        "meaning": "কণ্ঠস্বর",
+        "tts": "こえ"
+      },
+      {
+        "word": "大声",
+        "kana": "おおごえ",
+        "romaji": "ōgoe",
+        "meaning": "উচ্চস্বর",
+        "tts": "おおごえ"
+      }
+    ],
+    "tts": "こえ"
+  },
+  {
+    "id": 2015,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "選",
+    "en": "Choose / Select",
+    "bn": "বেছে নেওয়া",
+    "radicals": "⻌ (Road) + 巽 (Arrange)",
+    "story": "অনেকগুলো পথের মধ্যে সেরাটি বেছে নেওয়া (選)।",
+    "words": [
+      {
+        "word": "選ぶ",
+        "kana": "えらぶ",
+        "romaji": "erabu",
+        "meaning": "বেছে নেওয়া",
+        "tts": "えらぶ"
+      },
+      {
+        "word": "選手",
+        "kana": "せんしゅ",
+        "romaji": "senshu",
+        "meaning": "খেলোয়াড়",
+        "tts": "せんしゅ"
+      }
+    ],
+    "tts": "えらぶ"
+  },
+  {
+    "id": 2016,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "色",
+    "en": "Color",
+    "bn": "রং",
+    "radicals": "⺈ + 巴",
+    "story": "নানা রঙের বৈচিত্র্য (色)।",
+    "words": [
+      {
+        "word": "色",
+        "kana": "いろ",
+        "romaji": "iro",
+        "meaning": "রং",
+        "tts": "いろ"
+      },
+      {
+        "word": "景色",
+        "kana": "けしき",
+        "romaji": "keshiki",
+        "meaning": "দৃশ্য",
+        "tts": "けしき"
+      }
+    ],
+    "tts": "いろ"
+  },
+  {
+    "id": 2017,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "品",
+    "en": "Goods / Article",
+    "bn": "পণ্য / মান",
+    "radicals": "口+口+口 (Three boxes)",
+    "story": "তিনটি বাক্স সাজানো মানে পণ্যসামগ্রী (品)।",
+    "words": [
+      {
+        "word": "品物",
+        "kana": "しなもの",
+        "romaji": "shinamono",
+        "meaning": "পণ্যসামগ্রী",
+        "tts": "しなもの"
+      },
+      {
+        "word": "作品",
+        "kana": "さくひん",
+        "romaji": "sakuhin",
+        "meaning": "সৃষ্টিকর্ম",
+        "tts": "さくひん"
+      }
+    ],
+    "tts": "しなもの"
+  },
+  {
+    "id": 2018,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "熱",
+    "en": "Heat / Fever / Passion",
+    "bn": "তাপ / জ্বর / উৎসাহ",
+    "radicals": "執 (Hold) + 灬 (Fire)",
+    "story": "আগুনের ওপর ধরে রাখলে প্রচণ্ড তাপ (熱) তৈরি হয়।",
+    "words": [
+      {
+        "word": "熱",
+        "kana": "ねつ",
+        "romaji": "netsu",
+        "meaning": "জ্বর",
+        "tts": "ねつ"
+      },
+      {
+        "word": "熱心",
+        "kana": "ねっしん",
+        "romaji": "nesshin",
+        "meaning": "উৎসাহী",
+        "tts": "ねっしん"
+      }
+    ],
+    "tts": "ねつ"
+  },
+  {
+    "id": 2019,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "通",
+    "en": "Pass through / Commute",
+    "bn": "যাতায়াত / অতিক্রম",
+    "radicals": "⻌ (Road) + 甬 (Path)",
+    "story": "প্রতিদিন একই রাস্তা দিয়ে যাতায়াত করা (通)।",
+    "words": [
+      {
+        "word": "通う",
+        "kana": "かよう",
+        "romaji": "kayou",
+        "meaning": "নিয়মিত যাতায়াত",
+        "tts": "かよう"
+      },
+      {
+        "word": "交通",
+        "kana": "こうつう",
+        "romaji": "kōtsū",
+        "meaning": "যানবাহন / ট্রাফিক",
+        "tts": "こうつう"
+      }
+    ],
+    "tts": "かよう"
+  },
+  {
+    "id": 2020,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "力",
+    "en": "Power / Strength",
+    "bn": "শক্তি / ক্ষমতা",
+    "radicals": "Pictograph of muscle/plow",
+    "story": "পেশির জোর বা শক্তি (力)।",
+    "words": [
+      {
+        "word": "力",
+        "kana": "ちから",
+        "romaji": "chikara",
+        "meaning": "শক্তি",
+        "tts": "ちから"
+      },
+      {
+        "word": "努力",
+        "kana": "どりょく",
+        "romaji": "doryoku",
+        "meaning": "প্রচেষ্টা",
+        "tts": "どりょく"
+      }
+    ],
+    "tts": "ちから"
+  },
+  {
+    "id": 2021,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "売",
+    "en": "Sell",
+    "bn": "বিক্রি করা",
+    "radicals": "士 (Merchant) + 買-bottom",
+    "story": "দোকানি হাতে পণ্য নিয়ে বিক্রি (売) করছে।",
+    "words": [
+      {
+        "word": "売る",
+        "kana": "うる",
+        "romaji": "uru",
+        "meaning": "বিক্রি করা",
+        "tts": "うる"
+      },
+      {
+        "word": "売れる",
+        "kana": "うれる",
+        "romaji": "ureru",
+        "meaning": "বিক্রি হওয়া",
+        "tts": "うれる"
+      }
+    ],
+    "tts": "うる"
+  },
+  {
+    "id": 2022,
+    "part": 1,
+    "lesson": 28,
+    "kanji": "歌",
+    "en": "Song / Sing",
+    "bn": "গান / গাওয়া",
+    "radicals": "哥 + 欠 (Open mouth)",
+    "story": "মুখ খুলে সুর করে গান (歌) গাওয়া।",
+    "words": [
+      {
+        "word": "歌う",
+        "kana": "うたう",
+        "romaji": "utau",
+        "meaning": "গান গাওয়া",
+        "tts": "うたう"
+      },
+      {
+        "word": "歌手",
+        "kana": "かしゅ",
+        "romaji": "kashu",
+        "meaning": "গায়ক",
+        "tts": "かしゅ"
+      }
+    ],
+    "tts": "うたう"
+  },
+  {
+    "id": 2023,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "袋",
+    "en": "Bag / Sack",
+    "bn": "ব্যাগ / থলে",
+    "radicals": "代 + 衣 (Clothes)",
+    "story": "কাপড়ের তৈরি ব্যাগ বা থলে (袋)।",
+    "words": [
+      {
+        "word": "袋",
+        "kana": "ふくろ",
+        "romaji": "fukuro",
+        "meaning": "ব্যাগ",
+        "tts": "ふくろ"
+      },
+      {
+        "word": "手袋",
+        "kana": "てぶくろ",
+        "romaji": "tebukuro",
+        "meaning": "হাতমোজা",
+        "tts": "てぶくろ"
+      }
+    ],
+    "tts": "ふくろ"
+  },
+  {
+    "id": 2024,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "閉",
+    "en": "Close / Shut",
+    "bn": "বন্ধ করা",
+    "radicals": "門 (Gate) + 才 (Bolt)",
+    "story": "দরজায় ছিটকিনি দিয়ে বন্ধ করা (閉)।",
+    "words": [
+      {
+        "word": "閉まる",
+        "kana": "しまる",
+        "romaji": "shimaru",
+        "meaning": "বন্ধ হওয়া",
+        "tts": "しまる"
+      },
+      {
+        "word": "閉める",
+        "kana": "しめる",
+        "romaji": "shimeru",
+        "meaning": "বন্ধ করা",
+        "tts": "しめる"
+      }
+    ],
+    "tts": "しまる"
+  },
+  {
+    "id": 2025,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "消",
+    "en": "Extinguish / Erase",
+    "bn": "নেভানো / মুছে ফেলা",
+    "radicals": "氵 (Water) + 肖 (Small)",
+    "story": "পানি ঢেলে আগুন নিভিয়ে ছোট করে দেওয়া (消)।",
+    "words": [
+      {
+        "word": "消える",
+        "kana": "きえる",
+        "romaji": "kieru",
+        "meaning": "নিভে যাওয়া",
+        "tts": "きえる"
+      },
+      {
+        "word": "消す",
+        "kana": "けす",
+        "romaji": "kesu",
+        "meaning": "নেভানো / মোছা",
+        "tts": "けす"
+      }
+    ],
+    "tts": "きえる"
+  },
+  {
+    "id": 2026,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "落",
+    "en": "Fall / Drop",
+    "bn": "পড়া / ফেলে দেওয়া",
+    "radicals": "艹 (Grass) + 氵 (Water) + 各",
+    "story": "পাতা থেকে পানির ফোঁটা নিচে পড়ে যাওয়া (落)।",
+    "words": [
+      {
+        "word": "落ちる",
+        "kana": "おちる",
+        "romaji": "ochiru",
+        "meaning": "পড়ে যাওয়া",
+        "tts": "おちる"
+      },
+      {
+        "word": "落とす",
+        "kana": "おとす",
+        "romaji": "otosu",
+        "meaning": "ফেলে দেওয়া",
+        "tts": "おとす"
+      }
+    ],
+    "tts": "おちる"
+  },
+  {
+    "id": 2027,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "開",
+    "en": "Open",
+    "bn": "খোলা",
+    "radicals": "門 (Gate) + 井 (Bars)",
+    "story": "দরজার খিল খুলে ফেলাই হলো খোলা (開)।",
+    "words": [
+      {
+        "word": "開く",
+        "kana": "あく",
+        "romaji": "aku",
+        "meaning": "খোলা (অকর্মক)",
+        "tts": "あく"
+      },
+      {
+        "word": "開ける",
+        "kana": "あける",
+        "romaji": "akeru",
+        "meaning": "খোলা (সকর্মক)",
+        "tts": "あける"
+      }
+    ],
+    "tts": "あく"
+  },
+  {
+    "id": 2028,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "皿",
+    "en": "Plate / Dish",
+    "bn": "থালা / প্লেট",
+    "radicals": "Pictograph of shallow dish",
+    "story": "খাবার রাখার চ্যাপ্টা থালা (皿)।",
+    "words": [
+      {
+        "word": "お皿",
+        "kana": "おさら",
+        "romaji": "osara",
+        "meaning": "প্লেট / থালা",
+        "tts": "おさら"
+      }
+    ],
+    "tts": "おさら"
+  },
+  {
+    "id": 2029,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "返",
+    "en": "Return / Reply",
+    "bn": "ফিরিয়ে দেওয়া / উত্তর",
+    "radicals": "⻌ (Road) + 反 (Reverse)",
+    "story": "রাস্তা দিয়ে উল্টো দিকে ফিরিয়ে দেওয়া (返)।",
+    "words": [
+      {
+        "word": "返事",
+        "kana": "へんじ",
+        "romaji": "henji",
+        "meaning": "উত্তর / জবাব",
+        "tts": "へんじ"
+      },
+      {
+        "word": "返す",
+        "kana": "かえす",
+        "romaji": "kaesu",
+        "meaning": "ফেরত দেওয়া",
+        "tts": "かえす"
+      }
+    ],
+    "tts": "へんじ"
+  },
+  {
+    "id": 2030,
+    "part": 1,
+    "lesson": 29,
+    "kanji": "止",
+    "en": "Stop",
+    "bn": "থামা / বন্ধ করা",
+    "radicals": "Pictograph of footprint",
+    "story": "পা থামিয়ে দাঁড়িয়ে যাওয়া (止)।",
+    "words": [
+      {
+        "word": "止まる",
+        "kana": "とまる",
+        "romaji": "tomaru",
+        "meaning": "থামা",
+        "tts": "とまる"
+      },
+      {
+        "word": "中止",
+        "kana": "ちゅうし",
+        "romaji": "chūshi",
+        "meaning": "বাতিল / স্থগিত",
+        "tts": "ちゅうし"
+      }
+    ],
+    "tts": "とまる"
+  },
+  {
+    "id": 2031,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "予",
+    "en": "Beforehand / Advance",
+    "bn": "আগেভাগে / পূর্ব",
+    "radicals": "Curved hook",
+    "story": "আগে থেকেই প্রস্তুত হয়ে থাকা (予)।",
+    "words": [
+      {
+        "word": "予定",
+        "kana": "よてい",
+        "romaji": "yotei",
+        "meaning": "পরিকল্পনা",
+        "tts": "よてい"
+      },
+      {
+        "word": "予約",
+        "kana": "よやく",
+        "romaji": "yoyaku",
+        "meaning": "বুকিং",
+        "tts": "よやく"
+      }
+    ],
+    "tts": "よてい"
+  },
+  {
+    "id": 2032,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "箱",
+    "en": "Box",
+    "bn": "বাক্স",
+    "radicals": "竹 (Bamboo) + 相",
+    "story": "বাঁশের তৈরি মজবুত বাক্স (箱)।",
+    "words": [
+      {
+        "word": "ごみ箱",
+        "kana": "ごみばこ",
+        "romaji": "gomibako",
+        "meaning": "ডাস্টবিন",
+        "tts": "ごみばこ"
+      }
+    ],
+    "tts": "ごみばこ"
+  },
+  {
+    "id": 2033,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "業",
+    "en": "Business / Study / Karma",
+    "bn": "ব্যবসা / কাজ / পাঠ",
+    "radicals": "Detailed wooden rack",
+    "story": "পেশা, কাজ ও পড়াশোনার প্রতীক (業)।",
+    "words": [
+      {
+        "word": "授業",
+        "kana": "じゅぎょう",
+        "romaji": "jugyō",
+        "meaning": "ক্লাস",
+        "tts": "じゅぎょう"
+      },
+      {
+        "word": "卒業",
+        "kana": "そつぎょう",
+        "romaji": "sotsugyō",
+        "meaning": "স্নাতক",
+        "tts": "そつぎょう"
+      }
+    ],
+    "tts": "じゅぎょう"
+  },
+  {
+    "id": 2034,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "決",
+    "en": "Decide",
+    "bn": "সিদ্ধান্ত নেওয়া",
+    "radicals": "氵 (Water) + 夬",
+    "story": "স্রোতের মতো দ্বিধা কেটে সিদ্ধান্ত নেওয়া (決)।",
+    "words": [
+      {
+        "word": "決める",
+        "kana": "きめる",
+        "romaji": "kimeru",
+        "meaning": "সিদ্ধান্ত নেওয়া",
+        "tts": "きめる"
+      },
+      {
+        "word": "決まる",
+        "kana": "きまる",
+        "romaji": "kimaru",
+        "meaning": "স্থির হওয়া",
+        "tts": "きまる"
+      }
+    ],
+    "tts": "きめる"
+  },
+  {
+    "id": 2035,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "定",
+    "en": "Decide / Fix",
+    "bn": "নির্ধারণ করা",
+    "radicals": "宀 (Roof) + 正 (Correct)",
+    "story": "ছাদের নিচে বসে সঠিক সিদ্ধান্ত স্থির করা (定)।",
+    "words": [
+      {
+        "word": "予定",
+        "kana": "よてい",
+        "romaji": "yotei",
+        "meaning": "সময়সূচি",
+        "tts": "よてい"
+      },
+      {
+        "word": "決定",
+        "kana": "けってい",
+        "romaji": "kettei",
+        "meaning": "সিদ্ধান্ত",
+        "tts": "けってい"
+      }
+    ],
+    "tts": "よてい"
+  },
+  {
+    "id": 2036,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "習",
+    "en": "Learn / Practice",
+    "bn": "শেখা / অনুশীলন",
+    "radicals": "羽 (Wings) + 白 (White)",
+    "story": "পাখির ডানা ঝাপটে ওড়া শেখার মতো অনুশীলন (習)।",
+    "words": [
+      {
+        "word": "習う",
+        "kana": "ならう",
+        "romaji": "narau",
+        "meaning": "শেখা",
+        "tts": "ならう"
+      },
+      {
+        "word": "復習",
+        "kana": "ふくしゅう",
+        "romaji": "fukushū",
+        "meaning": "রিভিশন",
+        "tts": "ふくしゅう"
+      }
+    ],
+    "tts": "ならう"
+  },
+  {
+    "id": 2037,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "並",
+    "en": "Line up / Side by side",
+    "bn": "সারিবদ্ধ হওয়া",
+    "radicals": "Two trees standing side by side",
+    "story": "দুটো গাছ পাশাপাশি সারিবদ্ধ হয়ে দাঁড়িয়ে আছে।",
+    "words": [
+      {
+        "word": "並べる",
+        "kana": "ならべる",
+        "romaji": "naraberu",
+        "meaning": "সাজানো",
+        "tts": "ならべる"
+      },
+      {
+        "word": "並ぶ",
+        "kana": "ならぶ",
+        "romaji": "narabu",
+        "meaning": "লাইনে দাঁড়ানো",
+        "tts": "ならぶ"
+      }
+    ],
+    "tts": "ならべる"
+  },
+  {
+    "id": 2038,
+    "part": 1,
+    "lesson": 30,
+    "kanji": "準",
+    "en": "Prepare / Standard",
+    "bn": "প্রস্তুতি / মানদণ্ড",
+    "radicals": "氵 (Water) + 隼 (Falcon) + 十",
+    "story": "পানির স্তরের মতো সমান করে প্রস্তুতি নেওয়া।",
+    "words": [
+      {
+        "word": "準備",
+        "kana": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "প্রস্তুতি",
+        "tts": "じゅんび"
+      },
+      {
+        "word": "基準",
+        "kana": "きじゅん",
+        "romaji": "kijun",
+        "meaning": "মানদণ্ড",
+        "tts": "きじゅん"
+      }
+    ],
+    "tts": "じゅんび"
+  },
+  {
+    "id": 2039,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "始",
+    "en": "Begin / Start",
+    "bn": "শুরু করা",
+    "radicals": "女 (Woman) + 台",
+    "story": "নতুন কিছুর সূচনা বা শুরু (始)।",
+    "words": [
+      {
+        "word": "始まる",
+        "kana": "はじまる",
+        "romaji": "hajimaru",
+        "meaning": "শুরু হওয়া",
+        "tts": "はじまる"
+      },
+      {
+        "word": "始める",
+        "kana": "はじめる",
+        "romaji": "hajimeru",
+        "meaning": "শুরু করা",
+        "tts": "はじめる"
+      }
+    ],
+    "tts": "はじまる"
+  },
+  {
+    "id": 2040,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "続",
+    "en": "Continue",
+    "bn": "চালিয়ে যাওয়া",
+    "radicals": "糸 (Thread) + 売",
+    "story": "সুতো দিয়ে একটার পর একটা জুড়ে চালিয়ে যাওয়া।",
+    "words": [
+      {
+        "word": "続ける",
+        "kana": "つづける",
+        "romaji": "tsuzukeru",
+        "meaning": "চালিয়ে যাওয়া",
+        "tts": "つづける"
+      },
+      {
+        "word": "続く",
+        "kana": "つづく",
+        "romaji": "tsuzuku",
+        "meaning": "চলতে থাকা",
+        "tts": "つづく"
+      }
+    ],
+    "tts": "つづける"
+  },
+  {
+    "id": 2041,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "卒",
+    "en": "Graduate",
+    "bn": "স্নাতক হওয়া",
+    "radicals": "亠 + 从 + 十",
+    "story": "শিক্ষাজীবন সম্পূর্ণ শেষ করে বের হওয়া (卒)।",
+    "words": [
+      {
+        "word": "卒業",
+        "kana": "そつぎょう",
+        "romaji": "sotsugyō",
+        "meaning": "স্নাতক",
+        "tts": "そつぎょう"
+      }
+    ],
+    "tts": "そつぎょう"
+  },
+  {
+    "id": 2042,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "客",
+    "en": "Guest / Customer",
+    "bn": "অতিথি / ক্রেতা",
+    "radicals": "宀 (Roof) + 各 (Each)",
+    "story": "বাড়ির ছাদের নিচে আসা অতিথি (客)।",
+    "words": [
+      {
+        "word": "お客さん",
+        "kana": "おきゃくさん",
+        "romaji": "okyakusan",
+        "meaning": "অতিথি / ক্রেতা",
+        "tts": "おきゃくさん"
+      }
+    ],
+    "tts": "おきゃくさん"
+  },
+  {
+    "id": 2043,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "受",
+    "en": "Receive / Take (exam)",
+    "bn": "গ্রহণ করা / পরীক্ষা দেওয়া",
+    "radicals": "爫 (Hand) + 冖 + 又 (Hand)",
+    "story": "এক হাত থেকে আরেক হাতে গ্রহণ করা (受)।",
+    "words": [
+      {
+        "word": "受ける",
+        "kana": "うける",
+        "romaji": "ukeru",
+        "meaning": "পরীক্ষা দেওয়া",
+        "tts": "うける"
+      },
+      {
+        "word": "受付",
+        "kana": "うけつけ",
+        "romaji": "uketsuke",
+        "meaning": "রিসেপশন",
+        "tts": "うけつけ"
+      }
+    ],
+    "tts": "うける"
+  },
+  {
+    "id": 2044,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "残",
+    "en": "Remain / Left over",
+    "bn": "অবশিষ্ট থাকা",
+    "radicals": "歹 + 戋",
+    "story": "কিছুটা বাকি থেকে যাওয়া (残)।",
+    "words": [
+      {
+        "word": "残る",
+        "kana": "のこる",
+        "romaji": "nokoru",
+        "meaning": "বাকি থাকা",
+        "tts": "のこる"
+      },
+      {
+        "word": "残念",
+        "kana": "ざんねん",
+        "romaji": "zannen",
+        "meaning": "দুঃখজনক",
+        "tts": "ざんねん"
+      }
+    ],
+    "tts": "のこる"
+  },
+  {
+    "id": 2045,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "申",
+    "en": "Say humbly / Apply",
+    "bn": "বিনয়ী বলা / আবেদন",
+    "radicals": "Lightning / Stretch",
+    "story": "বিনয়ের সাথে নিজের কথা জানানো বা আবেদন করা।",
+    "words": [
+      {
+        "word": "申し込む",
+        "kana": "もうしこむ",
+        "romaji": "mōshikomu",
+        "meaning": "আবেদন করা",
+        "tts": "もうしこむ"
+      },
+      {
+        "word": "申す",
+        "kana": "もうす",
+        "romaji": "mōsu",
+        "meaning": "বলা (বিনয়ী)",
+        "tts": "もうす"
+      }
+    ],
+    "tts": "もうしこむ"
+  },
+  {
+    "id": 2046,
+    "part": 1,
+    "lesson": 31,
+    "kanji": "結",
+    "en": "Tie / Marry / Result",
+    "bn": "বাঁধা / বিয়ে / ফল",
+    "radicals": "糸 (Thread) + 吉 (Good luck)",
+    "story": "শুভ সুতোয় বাঁধন মানেই বিয়ে (結婚)।",
+    "words": [
+      {
+        "word": "結婚",
+        "kana": "けっこん",
+        "romaji": "kekkon",
+        "meaning": "বিয়ে",
+        "tts": "けっこん"
+      },
+      {
+        "word": "結果",
+        "kana": "けっか",
+        "romaji": "kekka",
+        "meaning": "ফলাফল",
+        "tts": "けっか"
+      }
+    ],
+    "tts": "けっこん"
+  },
+  {
+    "id": 2047,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "吹",
+    "en": "Blow (wind)",
+    "bn": "বাতাস বওয়া",
+    "radicals": "口 (Mouth) + 欠 (Breath)",
+    "story": "মুখ দিয়ে ফুঁ দেওয়া বা বাতাস বওয়া (吹)।",
+    "words": [
+      {
+        "word": "吹く",
+        "kana": "ふく",
+        "romaji": "fuku",
+        "meaning": "বাতাস বওয়া",
+        "tts": "ふく"
+      }
+    ],
+    "tts": "ふく"
+  },
+  {
+    "id": 2048,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "運",
+    "en": "Carry / Luck / Move",
+    "bn": "বহন / ভাগ্য / নড়াচড়া",
+    "radicals": "⻌ (Road) + 軍 (Chariot)",
+    "story": "রাস্তায় রথ চালিয়ে নিয়ে যাওয়া (運)।",
+    "words": [
+      {
+        "word": "運動",
+        "kana": "うんどう",
+        "romaji": "undō",
+        "meaning": "ব্যায়াম",
+        "tts": "うんどう"
+      },
+      {
+        "word": "運転",
+        "kana": "うんてん",
+        "romaji": "unten",
+        "meaning": "গাড়ি চালানো",
+        "tts": "うんてん"
+      }
+    ],
+    "tts": "うんどう"
+  },
+  {
+    "id": 2049,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "晴",
+    "en": "Clear sky / Sunny",
+    "bn": "রোদ্রোজ্জ্বল",
+    "radicals": "日 (Sun) + 青 (Blue)",
+    "story": "নীল আকাশে সূর্য মানেই রোদ্রোজ্জ্বল দিন (晴)।",
+    "words": [
+      {
+        "word": "晴れる",
+        "kana": "はれる",
+        "romaji": "hareru",
+        "meaning": "আকাশ পরিষ্কার হওয়া",
+        "tts": "はれる"
+      },
+      {
+        "word": "晴れ",
+        "kana": "はれ",
+        "romaji": "hare",
+        "meaning": "রৌদ্রোজ্জ্বল",
+        "tts": "はれ"
+      }
+    ],
+    "tts": "はれる"
+  },
+  {
+    "id": 2050,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "治",
+    "en": "Cure / Heal / Govern",
+    "bn": "সুস্থ হওয়া / শাসন",
+    "radicals": "氵 (Water) + 台",
+    "story": "পানি দিয়ে রোগ বা বন্যা নিয়ন্ত্রণ করা (治)।",
+    "words": [
+      {
+        "word": "治る",
+        "kana": "なおる",
+        "romaji": "naoru",
+        "meaning": "রোগ সেরে যাওয়া",
+        "tts": "なおる"
+      },
+      {
+        "word": "政治",
+        "kana": "せいじ",
+        "romaji": "seiji",
+        "meaning": "রাজনীতি",
+        "tts": "せいじ"
+      }
+    ],
+    "tts": "なおる"
+  },
+  {
+    "id": 2051,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "合",
+    "en": "Fit / Match / Pass",
+    "bn": "মেলা / পাস করা",
+    "radicals": "人 (Roof) + 一 + 口 (Mouth)",
+    "story": "ঢাকনা আর পাত্রের মুখ নিখুঁতভাবে মিলে যাওয়া।",
+    "words": [
+      {
+        "word": "合格",
+        "kana": "ごうかく",
+        "romaji": "gōkaku",
+        "meaning": "পাস করা",
+        "tts": "ごうかく"
+      },
+      {
+        "word": "都合",
+        "kana": "つごう",
+        "romaji": "tsugō",
+        "meaning": "সুবিধা/সময়",
+        "tts": "つごう"
+      }
+    ],
+    "tts": "ごうかく"
+  },
+  {
+    "id": 2052,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "動",
+    "en": "Move",
+    "bn": "নড়া / চলা",
+    "radicals": "重 (Heavy) + 力 (Power)",
+    "story": "ভারী জিনিসে শক্তি প্রয়োগ করলে তা নড়ে (動)।",
+    "words": [
+      {
+        "word": "動く",
+        "kana": "うごく",
+        "romaji": "ugoku",
+        "meaning": "নড়াচড়া করা",
+        "tts": "うごく"
+      },
+      {
+        "word": "動物",
+        "kana": "どうぶつ",
+        "romaji": "dōbutsu",
+        "meaning": "প্রাণী",
+        "tts": "どうぶつ"
+      }
+    ],
+    "tts": "うごく"
+  },
+  {
+    "id": 2053,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "無",
+    "en": "Nothing / Without",
+    "bn": "নেই / ছাড়া",
+    "radicals": "Dance + 灬 (Fire)",
+    "story": "কিছুই অবশিষ্ট না থাকা = শূন্য/ছাড়া (無)।",
+    "words": [
+      {
+        "word": "無理",
+        "kana": "むり",
+        "romaji": "muri",
+        "meaning": "অসম্ভব",
+        "tts": "むり"
+      },
+      {
+        "word": "無料",
+        "kana": "むりょう",
+        "romaji": "muryō",
+        "meaning": "বিনামূল্যে",
+        "tts": "むりょう"
+      }
+    ],
+    "tts": "むり"
+  },
+  {
+    "id": 2054,
+    "part": 1,
+    "lesson": 32,
+    "kanji": "星",
+    "en": "Star",
+    "bn": "তারা / নক্ষত্র",
+    "radicals": "日 (Sun) + 生 (Birth)",
+    "story": "আকাশে আলো জন্ম দেওয়া তারা (星)।",
+    "words": [
+      {
+        "word": "星",
+        "kana": "ほし",
+        "romaji": "hoshi",
+        "meaning": "তারা",
+        "tts": "ほし"
+      }
+    ],
+    "tts": "ほし"
+  },
+  {
+    "id": 2055,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "伝",
+    "en": "Convey / Pass on",
+    "bn": "পৌঁছে দেওয়া / জানানো",
+    "radicals": "亻 (Person) + 云 (Say)",
+    "story": "মানুষের মুখে মুখে খবর পৌঁছে দেওয়া (伝)।",
+    "words": [
+      {
+        "word": "伝える",
+        "kana": "つたえる",
+        "romaji": "tsutaeru",
+        "meaning": "জানানো",
+        "tts": "つたえる"
+      },
+      {
+        "word": "手伝う",
+        "kana": "てつだう",
+        "romaji": "tetsudau",
+        "meaning": "সাহায্য করা",
+        "tts": "てつだう"
+      }
+    ],
+    "tts": "つたえる"
+  },
+  {
+    "id": 2056,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "逃",
+    "en": "Escape / Run away",
+    "bn": "পালানো",
+    "radicals": "⻌ (Road) + 兆 (Omen)",
+    "story": "বিপদের আভাস পেয়ে রাস্তা দিয়ে পালানো (逃)।",
+    "words": [
+      {
+        "word": "逃げる",
+        "kana": "にげる",
+        "romaji": "nigeru",
+        "meaning": "পালিয়ে যাওয়া",
+        "tts": "にげる"
+      }
+    ],
+    "tts": "にげる"
+  },
+  {
+    "id": 2057,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "禁",
+    "en": "Forbid / Prohibit",
+    "bn": "নিষেধ করা",
+    "radicals": "林 (Woods) + 示 (Altar)",
+    "story": "পবিত্র বনে প্রবেশ নিষেধ (禁)।",
+    "words": [
+      {
+        "word": "禁止",
+        "kana": "きんし",
+        "romaji": "kinshi",
+        "meaning": "নিষিদ্ধ",
+        "tts": "きんし"
+      }
+    ],
+    "tts": "きんし"
+  },
+  {
+    "id": 2058,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "注",
+    "en": "Pour / Pay attention",
+    "bn": "ঢালা / মনোযোগ দেওয়া",
+    "radicals": "氵 (Water) + 主 (Master)",
+    "story": "এক জায়গায় পানি ঢালার মতো মনোযোগ দেওয়া (注)।",
+    "words": [
+      {
+        "word": "注意",
+        "kana": "ちゅうい",
+        "romaji": "chūi",
+        "meaning": "সতর্কতা",
+        "tts": "ちゅうい"
+      },
+      {
+        "word": "注文",
+        "kana": "ちゅうもん",
+        "romaji": "chūmon",
+        "meaning": "অর্ডার",
+        "tts": "ちゅうもん"
+      }
+    ],
+    "tts": "ちゅうい"
+  },
+  {
+    "id": 2059,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "守",
+    "en": "Protect / Obey",
+    "bn": "রক্ষা করা / মানা",
+    "radicals": "宀 (Roof) + 寸 (Hand/Rule)",
+    "story": "ঘরের ছাদের নিচে নিয়ম রক্ষা করা (守)।",
+    "words": [
+      {
+        "word": "守る",
+        "kana": "まもる",
+        "romaji": "mamoru",
+        "meaning": "মেনে চলা / রক্ষা করা",
+        "tts": "まもる"
+      },
+      {
+        "word": "留守",
+        "kana": "るす",
+        "romaji": "rusu",
+        "meaning": "অনুপস্থিতি",
+        "tts": "るす"
+      }
+    ],
+    "tts": "まもる"
+  },
+  {
+    "id": 2060,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "規",
+    "en": "Rule / Measure",
+    "bn": "নিয়ম / মাপ",
+    "radicals": "夫 + 見 (See)",
+    "story": "মানদণ্ড দেখে ঠিক করা নিয়ম (規)।",
+    "words": [
+      {
+        "word": "規則",
+        "kana": "きそく",
+        "romaji": "kisoku",
+        "meaning": "নিয়মকানুন",
+        "tts": "きそく"
+      }
+    ],
+    "tts": "きそく"
+  },
+  {
+    "id": 2061,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "席",
+    "en": "Seat",
+    "bn": "আসন / সিট",
+    "radicals": "广 (Roof) + 廿 + 巾 (Cloth)",
+    "story": "ঘরের ভেতর বসার চাদর বিছানো আসন (席)।",
+    "words": [
+      {
+        "word": "席",
+        "kana": "せき",
+        "romaji": "seki",
+        "meaning": "আসন",
+        "tts": "せき"
+      },
+      {
+        "word": "出席",
+        "kana": "しゅっせき",
+        "romaji": "shusseki",
+        "meaning": "উপস্থিতি",
+        "tts": "しゅっせき"
+      }
+    ],
+    "tts": "せき"
+  },
+  {
+    "id": 2062,
+    "part": 1,
+    "lesson": 33,
+    "kanji": "警",
+    "en": "Warn / Guard / Police",
+    "bn": "সতর্ক করা / পুলিশ",
+    "radicals": "敬 + 言 (Words)",
+    "story": "কথায় সতর্ক করা ও পাহারা দেওয়া (警)।",
+    "words": [
+      {
+        "word": "警察",
+        "kana": "けいさつ",
+        "romaji": "keisatsu",
+        "meaning": "পুলিশ",
+        "tts": "けいさつ"
+      },
+      {
+        "word": "警官",
+        "kana": "けいかん",
+        "romaji": "keikan",
+        "meaning": "পুলিশ অফিসার",
+        "tts": "けいかん"
+      }
+    ],
+    "tts": "けいさつ"
+  },
+  {
+    "id": 2063,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "苦",
+    "en": "Bitter / Suffer",
+    "bn": "তেতো / কষ্ট",
+    "radicals": "艹 (Grass) + 古 (Old)",
+    "story": "পুরনো লতাপাতা চিবোলে তেতো (苦) লাগে।",
+    "words": [
+      {
+        "word": "苦い",
+        "kana": "にがい",
+        "romaji": "nigai",
+        "meaning": "তেতো",
+        "tts": "にがい"
+      },
+      {
+        "word": "苦手",
+        "kana": "にがて",
+        "romaji": "nigate",
+        "meaning": "দুর্বল / অপছন্দ",
+        "tts": "にがて"
+      }
+    ],
+    "tts": "にがい"
+  },
+  {
+    "id": 2064,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "図",
+    "en": "Diagram / Map",
+    "bn": "চিত্র / মানচিত্র",
+    "radicals": "囗 (Frame) + ⺄",
+    "story": "ফ্রেমের ভেতর আঁকা নকশা বা মানচিত্র (図)।",
+    "words": [
+      {
+        "word": "地図",
+        "kana": "ちず",
+        "romaji": "chizu",
+        "meaning": "মানচিত্র",
+        "tts": "ちず"
+      },
+      {
+        "word": "図書館",
+        "kana": "としょかん",
+        "romaji": "toshokan",
+        "meaning": "লাইব্রেরি",
+        "tts": "としょかん"
+      }
+    ],
+    "tts": "ちず"
+  },
+  {
+    "id": 2065,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "説",
+    "en": "Explain",
+    "bn": "ব্যাখ্যা করা",
+    "radicals": "言 (Words) + 兑 (Joy)",
+    "story": "কথা দিয়ে সুন্দরভাবে বুঝিয়ে বলা (説)।",
+    "words": [
+      {
+        "word": "説明",
+        "kana": "せつめい",
+        "romaji": "setsumei",
+        "meaning": "ব্যাখ্যা",
+        "tts": "せつめい"
+      },
+      {
+        "word": "小説",
+        "kana": "しょうせつ",
+        "romaji": "shōsetsu",
+        "meaning": "উপন্যাস",
+        "tts": "しょうせつ"
+      }
+    ],
+    "tts": "せつめい"
+  },
+  {
+    "id": 2066,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "料",
+    "en": "Fee / Ingredient",
+    "bn": "ভাড়া / উপকরণ",
+    "radicals": "米 (Rice) + 斗 (Measure)",
+    "story": "চাল মেপে রান্নার উপকরণ বা ফি ঠিক করা (料)।",
+    "words": [
+      {
+        "word": "料理",
+        "kana": "りょうり",
+        "romaji": "ryōri",
+        "meaning": "রান্না",
+        "tts": "りょうり"
+      },
+      {
+        "word": "材料",
+        "kana": "ざいりょう",
+        "romaji": "zairyō",
+        "meaning": "উপকরণ",
+        "tts": "ざいりょう"
+      }
+    ],
+    "tts": "りょうり"
+  },
+  {
+    "id": 2067,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "折",
+    "en": "Fold / Break",
+    "bn": "ভাঁজ করা / ভাঙা",
+    "radicals": "扌 (Hand) + 斤 (Axe)",
+    "story": "হাত দিয়ে ডাল ভেঙে বা ভাঁজ করে ফেলা (折)।",
+    "words": [
+      {
+        "word": "折る",
+        "kana": "おる",
+        "romaji": "oru",
+        "meaning": "ভাঁজ করা",
+        "tts": "おる"
+      },
+      {
+        "word": "折り紙",
+        "kana": "おりがみ",
+        "romaji": "origami",
+        "meaning": "অরিগামি",
+        "tts": "おりがみ"
+      }
+    ],
+    "tts": "おる"
+  },
+  {
+    "id": 2068,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "質",
+    "en": "Quality / Question",
+    "bn": "গুণমান / প্রশ্ন",
+    "radicals": "斤+斤 + 貝 (Money)",
+    "story": "মান যাচাই করতে প্রশ্ন করা (質)।",
+    "words": [
+      {
+        "word": "質問",
+        "kana": "しつもん",
+        "romaji": "shitsumon",
+        "meaning": "প্রশ্ন",
+        "tts": "しつもん"
+      },
+      {
+        "word": "品質",
+        "kana": "ひんしつ",
+        "romaji": "hinshitsu",
+        "meaning": "গুণমান",
+        "tts": "ひんしつ"
+      }
+    ],
+    "tts": "しつもん"
+  },
+  {
+    "id": 2069,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "理",
+    "en": "Reason / Logic",
+    "bn": "যুক্তি / কারণ",
+    "radicals": "王 (Jewel) + 里 (Village)",
+    "story": "পাথরের নিখুঁত শিরার মতো যুক্তি ও নিয়ম (理)।",
+    "words": [
+      {
+        "word": "料理",
+        "kana": "りょうり",
+        "romaji": "ryōri",
+        "meaning": "রান্না",
+        "tts": "りょうり"
+      },
+      {
+        "word": "無理",
+        "kana": "むり",
+        "romaji": "muri",
+        "meaning": "অসম্ভব",
+        "tts": "むり"
+      }
+    ],
+    "tts": "りょうり"
+  },
+  {
+    "id": 2070,
+    "part": 1,
+    "lesson": 34,
+    "kanji": "茶",
+    "en": "Tea",
+    "bn": "চা",
+    "radicals": "艹 (Grass) + 人 + ホ",
+    "story": "পাতা শুকিয়ে মানুষের পান করার চা (茶)।",
+    "words": [
+      {
+        "word": "お茶",
+        "kana": "おちゃ",
+        "romaji": "ocha",
+        "meaning": "চা",
+        "tts": "おちゃ"
+      },
+      {
+        "word": "茶道",
+        "kana": "さどう",
+        "romaji": "sadō",
+        "meaning": "চা উৎসব",
+        "tts": "さどう"
+      }
+    ],
+    "tts": "おちゃ"
+  },
+  {
+    "id": 2071,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "困",
+    "en": "Be in trouble",
+    "bn": "সমস্যায় পড়া",
+    "radicals": "囗 (Box) + 木 (Tree)",
+    "story": "বাক্সের ভেতর গাছ আটকে পড়েছে = সমস্যা (困)!",
+    "words": [
+      {
+        "word": "困る",
+        "kana": "こまる",
+        "romaji": "komaru",
+        "meaning": "সমস্যায় পড়া",
+        "tts": "こまる"
+      }
+    ],
+    "tts": "こまる"
+  },
+  {
+    "id": 2072,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "変",
+    "en": "Change / Strange",
+    "bn": "পরিবর্তন / অদ্ভুত",
+    "radicals": "亦 + 夂",
+    "story": "আগের রূপ বদলে নতুন বা অদ্ভুত রূপ নেওয়া (変)।",
+    "words": [
+      {
+        "word": "変わる",
+        "kana": "かわる",
+        "romaji": "kawaru",
+        "meaning": "বদলে যাওয়া",
+        "tts": "かわる"
+      },
+      {
+        "word": "変",
+        "kana": "へん",
+        "romaji": "hen",
+        "meaning": "অদ্ভুত",
+        "tts": "へん"
+      }
+    ],
+    "tts": "かわる"
+  },
+  {
+    "id": 2073,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "正",
+    "en": "Correct / Right",
+    "bn": "সঠিক",
+    "radicals": "一 (One) + 止 (Stop)",
+    "story": "সঠিক সীমায় এসে থামা মানেই শুদ্ধ (正)।",
+    "words": [
+      {
+        "word": "正しい",
+        "kana": "ただしい",
+        "romaji": "tadashii",
+        "meaning": "সঠিক",
+        "tts": "ただしい"
+      },
+      {
+        "word": "お正月",
+        "kana": "おしょうがつ",
+        "romaji": "oshōgatsu",
+        "meaning": "নববর্ষ",
+        "tts": "おしょうがつ"
+      }
+    ],
+    "tts": "ただしい"
+  },
+  {
+    "id": 2074,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "港",
+    "en": "Harbor / Port",
+    "bn": "বন্দর",
+    "radicals": "氵 (Water) + 巷",
+    "story": "পানির ধারে জাহাজ ভেড়ার বন্দর (港)।",
+    "words": [
+      {
+        "word": "港",
+        "kana": "みなと",
+        "romaji": "minato",
+        "meaning": "বন্দর",
+        "tts": "みなと"
+      },
+      {
+        "word": "空港",
+        "kana": "くうこう",
+        "romaji": "kūkō",
+        "meaning": "বিমানবন্দর",
+        "tts": "くうこう"
+      }
+    ],
+    "tts": "みなと"
+  },
+  {
+    "id": 2075,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "島",
+    "en": "Island",
+    "bn": "দ্বীপ",
+    "radicals": "鳥 (Bird) + 山 (Mountain)",
+    "story": "সাগরের মাঝে পাখি বসার পাহাড়ই দ্বীপ (島)।",
+    "words": [
+      {
+        "word": "島",
+        "kana": "しま",
+        "romaji": "shima",
+        "meaning": "দ্বীপ",
+        "tts": "しま"
+      },
+      {
+        "word": "半島",
+        "kana": "はんとう",
+        "romaji": "hantō",
+        "meaning": "উপদ্বীপ",
+        "tts": "はんとう"
+      }
+    ],
+    "tts": "しま"
+  },
+  {
+    "id": 2076,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "近",
+    "en": "Near / Close",
+    "bn": "কাছে / নিকট",
+    "radicals": "⻌ (Road) + 斤",
+    "story": "রাস্তায় অল্প হাঁটলেই কাছে (近)।",
+    "words": [
+      {
+        "word": "近い",
+        "kana": "ちかい",
+        "romaji": "chikai",
+        "meaning": "কাছে",
+        "tts": "ちかい"
+      },
+      {
+        "word": "近所",
+        "kana": "きんじょ",
+        "romaji": "kinjo",
+        "meaning": "আশপাশ / প্রতিবেশী",
+        "tts": "きんじょ"
+      }
+    ],
+    "tts": "ちかい"
+  },
+  {
+    "id": 2077,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "海",
+    "en": "Sea / Ocean",
+    "bn": "সমুদ্র",
+    "radicals": "氵 (Water) + 毎 (Every)",
+    "story": "যেখানে সব নদীর পানি মেশে = সমুদ্র (海)।",
+    "words": [
+      {
+        "word": "海",
+        "kana": "うみ",
+        "romaji": "umi",
+        "meaning": "সমুদ্র",
+        "tts": "うみ"
+      },
+      {
+        "word": "海外",
+        "kana": "かいがい",
+        "romaji": "kaigai",
+        "meaning": "বিদেশ",
+        "tts": "かいがい"
+      }
+    ],
+    "tts": "うみ"
+  },
+  {
+    "id": 2078,
+    "part": 1,
+    "lesson": 35,
+    "kanji": "屋",
+    "en": "Shop / Roof / Room",
+    "bn": "দোকান / ছাদ",
+    "radicals": "尸 (Roof) + 至",
+    "story": "ছাদের নিচে দোকান বা ঘর (屋)।",
+    "words": [
+      {
+        "word": "屋上",
+        "kana": "おくじょう",
+        "romaji": "okujō",
+        "meaning": "ছাদ",
+        "tts": "おくじょう"
+      },
+      {
+        "word": "本屋",
+        "kana": "ほんや",
+        "romaji": "hon'ya",
+        "meaning": "বইয়ের দোকান",
+        "tts": "ほんや"
+      }
+    ],
+    "tts": "おくじょう"
+  },
+  {
+    "id": 2079,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "工",
+    "en": "Craft / Construction",
+    "bn": "শিল্প / কারিগরি",
+    "radicals": "I-beam shape",
+    "story": "ইঞ্জিনিয়ারিংয়ের I-বিম থেকে কারিগরি কাজ (工)।",
+    "words": [
+      {
+        "word": "工場",
+        "kana": "こうじょう",
+        "romaji": "kōjō",
+        "meaning": "কারখানা",
+        "tts": "こうじょう"
+      },
+      {
+        "word": "工事",
+        "kana": "こうじ",
+        "romaji": "kōji",
+        "meaning": "নির্মাণকাজ",
+        "tts": "こうじ"
+      }
+    ],
+    "tts": "こうじょう"
+  },
+  {
+    "id": 2080,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "届",
+    "en": "Deliver / Reach",
+    "bn": "পৌঁছানো",
+    "radicals": "尸 (Body) + 由 (Reason)",
+    "story": "চিঠি বা পার্সেল নির্দিষ্ট ঠিকানায় পৌঁছানো (届)।",
+    "words": [
+      {
+        "word": "届く",
+        "kana": "とどく",
+        "romaji": "todoku",
+        "meaning": "পৌঁছানো",
+        "tts": "とどく"
+      },
+      {
+        "word": "届ける",
+        "kana": "とどける",
+        "romaji": "todokeru",
+        "meaning": "পৌঁছে দেওয়া",
+        "tts": "とどける"
+      }
+    ],
+    "tts": "とどく"
+  },
+  {
+    "id": 2081,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "慣",
+    "en": "Get used to",
+    "bn": "অভ্যস্ত হওয়া",
+    "radicals": "忄 (Heart) + 貫",
+    "story": "মন দিয়ে করতে করতে অভ্যস্ত (慣) হয়ে যাওয়া।",
+    "words": [
+      {
+        "word": "慣れる",
+        "kana": "なれる",
+        "romaji": "nareru",
+        "meaning": "অভ্যস্ত হওয়া",
+        "tts": "なれる"
+      },
+      {
+        "word": "習慣",
+        "kana": "しゅうかん",
+        "romaji": "shūkan",
+        "meaning": "অভ্যাস",
+        "tts": "しゅうかん"
+      }
+    ],
+    "tts": "なれる"
+  },
+  {
+    "id": 2082,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "健",
+    "en": "Healthy",
+    "bn": "সুস্থ",
+    "radicals": "亻 (Person) + 建 (Build)",
+    "story": "মজবুতভাবে গড়ে ওঠা সুস্থ মানুষ (健)।",
+    "words": [
+      {
+        "word": "健康",
+        "kana": "けんこう",
+        "romaji": "kenkō",
+        "meaning": "স্বাস্থ্য",
+        "tts": "けんこう"
+      }
+    ],
+    "tts": "けんこう"
+  },
+  {
+    "id": 2083,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "過",
+    "en": "Pass / Exceed / Too much",
+    "bn": "অতিক্রম / অতিরিক্ত",
+    "radicals": "⻌ (Road) + 咼",
+    "story": "সীমা ছাড়িয়ে রাস্তায় এগিয়ে যাওয়া (過)।",
+    "words": [
+      {
+        "word": "過ぎる",
+        "kana": "すぎる",
+        "romaji": "sugiru",
+        "meaning": "অতিরিক্ত হওয়া",
+        "tts": "すぎる"
+      },
+      {
+        "word": "過ごす",
+        "kana": "すごす",
+        "romaji": "sugosu",
+        "meaning": "সময় কাটানো",
+        "tts": "すごす"
+      }
+    ],
+    "tts": "すぎる"
+  },
+  {
+    "id": 2084,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "康",
+    "en": "Peace / Health",
+    "bn": "সুস্থতা / শান্তি",
+    "radicals": "广 + 隶",
+    "story": "নীরোগ ও শান্তিময় স্বাস্থ্য (康)।",
+    "words": [
+      {
+        "word": "健康",
+        "kana": "けんこう",
+        "romaji": "kenkō",
+        "meaning": "স্বাস্থ্য",
+        "tts": "けんこう"
+      }
+    ],
+    "tts": "けんこう"
+  },
+  {
+    "id": 2085,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "貯",
+    "en": "Save (money/goods)",
+    "bn": "সঞ্চয় করা",
+    "radicals": "貝 (Money) + 宀 + 丁",
+    "story": "ঘরের সিন্দুকে টাকা জমিয়ে রাখা (貯)।",
+    "words": [
+      {
+        "word": "貯金",
+        "kana": "ちょきん",
+        "romaji": "chokin",
+        "meaning": "সঞ্চয় / টাকা জমানো",
+        "tts": "ちょきん"
+      }
+    ],
+    "tts": "ちょきん"
+  },
+  {
+    "id": 2086,
+    "part": 1,
+    "lesson": 36,
+    "kanji": "太",
+    "en": "Thick / Fat",
+    "bn": "মোটা / পুরু",
+    "radicals": "大 (Big) + 丶 (Dot)",
+    "story": "বড় (大) এর নিচে আরেকটু বিন্দু যোগ হয়ে মোটা (太)।",
+    "words": [
+      {
+        "word": "太る",
+        "kana": "ふとる",
+        "romaji": "futoru",
+        "meaning": "মোটা হওয়া",
+        "tts": "ふとる"
+      },
+      {
+        "word": "太い",
+        "kana": "ふとい",
+        "romaji": "futoi",
+        "meaning": "মোটা",
+        "tts": "ふとい"
+      }
+    ],
+    "tts": "ふとる"
+  },
+  {
+    "id": 2087,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "明",
+    "en": "Bright / Clear",
+    "bn": "উজ্জ্বল / স্পষ্ট",
+    "radicals": "日 (Sun) + 月 (Moon)",
+    "story": "সূর্য আর চাঁদ একসাথে থাকলে সব উজ্জ্বল (明) হয়।",
+    "words": [
+      {
+        "word": "説明",
+        "kana": "せつめい",
+        "romaji": "setsumei",
+        "meaning": "ব্যাখ্যা",
+        "tts": "せつめい"
+      },
+      {
+        "word": "明るい",
+        "kana": "あかるい",
+        "romaji": "akarui",
+        "meaning": "উজ্জ্বল",
+        "tts": "あかるい"
+      }
+    ],
+    "tts": "せつめい"
+  },
+  {
+    "id": 2088,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "発",
+    "en": "Emit / Start / Invent",
+    "bn": "প্রকাশ / শুরু / আবিষ্কার",
+    "radicals": "癶 (Footsteps) + 弓",
+    "story": "ধনুক থেকে তীর ছুড়ে নতুন কিছু শুরু করা (発)।",
+    "words": [
+      {
+        "word": "発明",
+        "kana": "はつめい",
+        "romaji": "hatsumei",
+        "meaning": "আবিষ্কার",
+        "tts": "はつめい"
+      },
+      {
+        "word": "出発",
+        "kana": "しゅっぱつ",
+        "romaji": "shuppatsu",
+        "meaning": "রওনা হওয়া",
+        "tts": "しゅっぱつ"
+      }
+    ],
+    "tts": "はつめい"
+  },
+  {
+    "id": 2089,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "招",
+    "en": "Invite / Beckon",
+    "bn": "আমন্ত্রণ জানানো",
+    "radicals": "扌 (Hand) + 召 (Call)",
+    "story": "হাত নেড়ে কাউকে কাছে ডাকা বা নিমন্ত্রণ করা (招)।",
+    "words": [
+      {
+        "word": "招待",
+        "kana": "しょうたい",
+        "romaji": "shōtai",
+        "meaning": "আমন্ত্রণ",
+        "tts": "しょうたい"
+      }
+    ],
+    "tts": "しょうたい"
+  },
+  {
+    "id": 2090,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "油",
+    "en": "Oil",
+    "bn": "তেল",
+    "radicals": "氵 (Water) + 由",
+    "story": "পানির মতো তরল জ্বালানি বা রান্নার তেল (油)।",
+    "words": [
+      {
+        "word": "石油",
+        "kana": "せきゆ",
+        "romaji": "sekiyu",
+        "meaning": "পেট্রোলিয়াম",
+        "tts": "せきゆ"
+      },
+      {
+        "word": "醤油",
+        "kana": "しょうゆ",
+        "romaji": "shōyu",
+        "meaning": "সয়া সস",
+        "tts": "しょうゆ"
+      }
+    ],
+    "tts": "せきゆ"
+  },
+  {
+    "id": 2091,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "者",
+    "en": "Person (specialist)",
+    "bn": "ব্যক্তি / পেশাজীবী",
+    "radicals": "耂 + 日",
+    "story": "কোনো নির্দিষ্ট পেশায় দক্ষ ব্যক্তি (者)।",
+    "words": [
+      {
+        "word": "医者",
+        "kana": "いしゃ",
+        "romaji": "isha",
+        "meaning": "ডাক্তার",
+        "tts": "いしゃ"
+      },
+      {
+        "word": "科学者",
+        "kana": "かがくしゃ",
+        "romaji": "kagakusha",
+        "meaning": "বিজ্ঞানী",
+        "tts": "かがくしゃ"
+      }
+    ],
+    "tts": "いしゃ"
+  },
+  {
+    "id": 2092,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "頼",
+    "en": "Request / Rely on",
+    "bn": "অনুরোধ / নির্ভর করা",
+    "radicals": "束 (Bundle) + 頁 (Head)",
+    "story": "মাথা নত করে কাউকে অনুরোধ করা (頼)।",
+    "words": [
+      {
+        "word": "頼む",
+        "kana": "たのむ",
+        "romaji": "tanomu",
+        "meaning": "অনুরোধ করা",
+        "tts": "たのむ"
+      }
+    ],
+    "tts": "たのむ"
+  },
+  {
+    "id": 2093,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "米",
+    "en": "Rice / USA",
+    "bn": "চাল / আমেরিকা",
+    "radicals": "Pictograph of rice grains",
+    "story": "চারদিকে ছড়ানো চালের দানা (米)।",
+    "words": [
+      {
+        "word": "米",
+        "kana": "こめ",
+        "romaji": "kome",
+        "meaning": "চাল",
+        "tts": "こめ"
+      },
+      {
+        "word": "米国",
+        "kana": "べいこく",
+        "romaji": "beikoku",
+        "meaning": "যুক্তরাষ্ট্র",
+        "tts": "べいこく"
+      }
+    ],
+    "tts": "こめ"
+  },
+  {
+    "id": 2094,
+    "part": 1,
+    "lesson": 37,
+    "kanji": "輸",
+    "en": "Transport / Export-Import",
+    "bn": "পরিবহন / আমদানি-রপ্তানি",
+    "radicals": "車 (Car) + 兪",
+    "story": "গাড়ি ও জাহাজে করে পণ্য পরিবহন (輸)।",
+    "words": [
+      {
+        "word": "輸出",
+        "kana": "ゆしゅつ",
+        "romaji": "yushutsu",
+        "meaning": "রপ্তানি",
+        "tts": "ゆしゅつ"
+      },
+      {
+        "word": "輸入",
+        "kana": "ゆにゅう",
+        "romaji": "yunyū",
+        "meaning": "আমদানি",
+        "tts": "ゆにゅう"
+      }
+    ],
+    "tts": "ゆしゅつ"
+  },
+  {
+    "id": 2095,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "平",
+    "en": "Flat / Peace / Even",
+    "bn": "সমতল / শান্তি",
+    "radicals": "Balanced scale",
+    "story": "সমান ও শান্তিময় অবস্থা (平)।",
+    "words": [
+      {
+        "word": "平和",
+        "kana": "へいわ",
+        "romaji": "heiwa",
+        "meaning": "শান্তি",
+        "tts": "へいわ"
+      },
+      {
+        "word": "平日",
+        "kana": "へいじつ",
+        "romaji": "heijitsu",
+        "meaning": "কর্মদিবস",
+        "tts": "へいじつ"
+      }
+    ],
+    "tts": "へいわ"
+  },
+  {
+    "id": 2096,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "和",
+    "en": "Harmony / Japanese style",
+    "bn": "শান্তি / জাপানি",
+    "radicals": "禾 (Grain) + 口 (Mouth)",
+    "story": "সবার মুখে খাবার থাকলে শান্তি ও সম্প্রীতি (和)।",
+    "words": [
+      {
+        "word": "平和",
+        "kana": "へいわ",
+        "romaji": "heiwa",
+        "meaning": "শান্তি",
+        "tts": "へいわ"
+      },
+      {
+        "word": "和食",
+        "kana": "わしょく",
+        "romaji": "washoku",
+        "meaning": "জাপানি খাবার",
+        "tts": "わしょく"
+      }
+    ],
+    "tts": "へいわ"
+  },
+  {
+    "id": 2097,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "院",
+    "en": "Institution / Hospital",
+    "bn": "প্রতিষ্ঠান / হাসপাতাল",
+    "radicals": "阝 (Building) + 完 (Complete)",
+    "story": "সম্পূর্ণ চিকিৎসাব্যবস্থা থাকা ভবন (病院)।",
+    "words": [
+      {
+        "word": "入院",
+        "kana": "にゅういん",
+        "romaji": "nyūin",
+        "meaning": "হাসপাতালে ভর্তি",
+        "tts": "にゅういん"
+      },
+      {
+        "word": "退院",
+        "kana": "たいいん",
+        "romaji": "taiin",
+        "meaning": "ছাড়পত্র পাওয়া",
+        "tts": "たいいん"
+      }
+    ],
+    "tts": "にゅういん"
+  },
+  {
+    "id": 2098,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "育",
+    "en": "Raise / Educate",
+    "bn": "লালন-পালন / শিক্ষা",
+    "radicals": "云 (Child) + 月 (Body)",
+    "story": "শিশুর শরীর ও মন বড় করে তোলা (育)।",
+    "words": [
+      {
+        "word": "育てる",
+        "kana": "そだてる",
+        "romaji": "sodateru",
+        "meaning": "লালন-পালন করা",
+        "tts": "そだてる"
+      },
+      {
+        "word": "教育",
+        "kana": "きょういく",
+        "romaji": "kyōiku",
+        "meaning": "শিক্ষা",
+        "tts": "きょういく"
+      }
+    ],
+    "tts": "そだてる"
+  },
+  {
+    "id": 2099,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "赤",
+    "en": "Red",
+    "bn": "লাল",
+    "radicals": "土 (Earth) + 火 (Fire)",
+    "story": "মাটির ওপর জ্বলন্ত আগুনের রং লাল (赤)।",
+    "words": [
+      {
+        "word": "赤ちゃん",
+        "kana": "あかちゃん",
+        "romaji": "akachan",
+        "meaning": "শিশু",
+        "tts": "あかちゃん"
+      },
+      {
+        "word": "赤い",
+        "kana": "あかい",
+        "romaji": "akai",
+        "meaning": "লাল",
+        "tts": "あかい"
+      }
+    ],
+    "tts": "あかちゃん"
+  },
+  {
+    "id": 2100,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "退",
+    "en": "Retreat / Leave",
+    "bn": "পিছিয়ে আসা / ত্যাগ",
+    "radicals": "⻌ (Road) + 艮 (Stop)",
+    "story": "রাস্তা দিয়ে পেছনে ফিরে আসা বা বেরিয়ে আসা (退)।",
+    "words": [
+      {
+        "word": "退院",
+        "kana": "たいいん",
+        "romaji": "taiin",
+        "meaning": "হাসপাতাল থেকে ছাড়া পাওয়া",
+        "tts": "たいいん"
+      }
+    ],
+    "tts": "たいいん"
+  },
+  {
+    "id": 2101,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "戦",
+    "en": "War / Battle",
+    "bn": "যুদ্ধ / লড়াই",
+    "radicals": "単 + 戈 (Spear)",
+    "story": "অস্ত্র নিয়ে লড়াই বা যুদ্ধ (戦)।",
+    "words": [
+      {
+        "word": "戦争",
+        "kana": "せんそう",
+        "romaji": "sensō",
+        "meaning": "যুদ্ধ",
+        "tts": "せんそう"
+      }
+    ],
+    "tts": "せんそう"
+  },
+  {
+    "id": 2102,
+    "part": 1,
+    "lesson": 38,
+    "kanji": "書",
+    "en": "Write / Document",
+    "bn": "লেখা / নথি",
+    "radicals": "聿 (Brush) + 日",
+    "story": "তুলি দিয়ে লেখা কাগজপত্র (書)।",
+    "words": [
+      {
+        "word": "書類",
+        "kana": "しょるい",
+        "romaji": "shorui",
+        "meaning": "কাগজপত্র",
+        "tts": "しょるい"
+      },
+      {
+        "word": "辞書",
+        "kana": "じしょ",
+        "romaji": "jisho",
+        "meaning": "অভিধান",
+        "tts": "じしょ"
+      }
+    ],
+    "tts": "しょるい"
+  },
+  {
+    "id": 2103,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "答",
+    "en": "Answer",
+    "bn": "উত্তর",
+    "radicals": "竹 (Bamboo) + 合 (Fit)",
+    "story": "সঠিক উত্তর বাঁশের কাগজে মিলে যাওয়া (答)।",
+    "words": [
+      {
+        "word": "答える",
+        "kana": "こたえる",
+        "romaji": "kotaeru",
+        "meaning": "উত্তর দেওয়া",
+        "tts": "こたえる"
+      },
+      {
+        "word": "答え",
+        "kana": "こたえ",
+        "romaji": "kotae",
+        "meaning": "উত্তর",
+        "tts": "こたえ"
+      }
+    ],
+    "tts": "こたえる"
+  },
+  {
+    "id": 2104,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "死",
+    "en": "Death / Die",
+    "bn": "মৃত্যু / মারা যাওয়া",
+    "radicals": "歹 (Bones) + ヒ (Person)",
+    "story": "হাড়গোড় হয়ে যাওয়া মানেই মৃত্যু (死)।",
+    "words": [
+      {
+        "word": "死ぬ",
+        "kana": "しぬ",
+        "romaji": "shinu",
+        "meaning": "মারা যাওয়া",
+        "tts": "しぬ"
+      }
+    ],
+    "tts": "しぬ"
+  },
+  {
+    "id": 2105,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "汚",
+    "en": "Dirty",
+    "bn": "নোংরা",
+    "radicals": "氵 (Water) + 亏",
+    "story": "ঘোলা ও ময়লা পানি = নোংরা (汚)।",
+    "words": [
+      {
+        "word": "汚い",
+        "kana": "きたない",
+        "romaji": "kitanai",
+        "meaning": "নোংরা",
+        "tts": "きたない"
+      },
+      {
+        "word": "汚れる",
+        "kana": "よごれる",
+        "romaji": "yogoreru",
+        "meaning": "ময়লা হওয়া",
+        "tts": "よごれる"
+      }
+    ],
+    "tts": "きたない"
+  },
+  {
+    "id": 2106,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "地",
+    "en": "Earth / Ground",
+    "bn": "পৃথিবী / মাটি",
+    "radicals": "土 (Soil) + 也",
+    "story": "বিস্তৃত মাটি ও ভূমি (地)।",
+    "words": [
+      {
+        "word": "地震",
+        "kana": "じしん",
+        "romaji": "jishin",
+        "meaning": "ভূমিকম্প",
+        "tts": "じしん"
+      },
+      {
+        "word": "地下鉄",
+        "kana": "ちかてつ",
+        "romaji": "chikatetsu",
+        "meaning": "পাতাল রেল",
+        "tts": "ちかてつ"
+      }
+    ],
+    "tts": "じしん"
+  },
+  {
+    "id": 2107,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "代",
+    "en": "Era / Fee / Replace",
+    "bn": "যুগ / বিল / বদলি",
+    "radicals": "亻 (Person) + 弋",
+    "story": "একজনের বদলে আরেকজন বা বিনিময় মূল্য (代)।",
+    "words": [
+      {
+        "word": "電話代",
+        "kana": "でんわだい",
+        "romaji": "denwadai",
+        "meaning": "ফোন বিল",
+        "tts": "でんわだい"
+      },
+      {
+        "word": "時代",
+        "kana": "じだい",
+        "romaji": "jidai",
+        "meaning": "যুগ",
+        "tts": "じだい"
+      }
+    ],
+    "tts": "でんわだい"
+  },
+  {
+    "id": 2108,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "欠",
+    "en": "Lack / Absent",
+    "bn": "অভাব / অনুপস্থিত",
+    "radicals": "Person yawning",
+    "story": "হাই তোলার মতো কিছু একটা কম থাকা (欠)।",
+    "words": [
+      {
+        "word": "欠席",
+        "kana": "けっせき",
+        "romaji": "kesseki",
+        "meaning": "অনুপস্থিতি",
+        "tts": "けっせき"
+      }
+    ],
+    "tts": "けっせき"
+  },
+  {
+    "id": 2109,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "悲",
+    "en": "Sad",
+    "bn": "দুঃখিত",
+    "radicals": "非 (Wrong) + 心 (Heart)",
+    "story": "হৃদয়ে কষ্ট বা বিচ্ছেদ = দুঃখ (悲)।",
+    "words": [
+      {
+        "word": "悲しい",
+        "kana": "かなしい",
+        "romaji": "kanashii",
+        "meaning": "দুঃখিত",
+        "tts": "かなしい"
+      }
+    ],
+    "tts": "かなしい"
+  },
+  {
+    "id": 2110,
+    "part": 1,
+    "lesson": 39,
+    "kanji": "事",
+    "en": "Thing / Matter / Affair",
+    "bn": "বিষয় / ঘটনা / কাজ",
+    "radicals": "Hand holding flag/brush",
+    "story": "দৈনন্দিন কাজ ও ঘটনা (事)।",
+    "words": [
+      {
+        "word": "仕事",
+        "kana": "しごと",
+        "romaji": "shigoto",
+        "meaning": "কাজ",
+        "tts": "しごと"
+      },
+      {
+        "word": "事故",
+        "kana": "じこ",
+        "romaji": "jiko",
+        "meaning": "দুর্ঘটনা",
+        "tts": "じこ"
+      }
+    ],
+    "tts": "しごと"
+  },
+  {
+    "id": 2111,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "着",
+    "en": "Arrive / Wear",
+    "bn": "পৌঁছানো / পরা",
+    "radicals": "羊 (Sheep) + 目 (Eye)",
+    "story": "গন্তব্যে পৌঁছে যাওয়া বা পোশাক পরা (着)।",
+    "words": [
+      {
+        "word": "到着",
+        "kana": "とうちゃく",
+        "romaji": "tōchaku",
+        "meaning": "পৌঁছানো",
+        "tts": "とうちゃく"
+      },
+      {
+        "word": "着る",
+        "kana": "きる",
+        "romaji": "kiru",
+        "meaning": "পোশাক পরা",
+        "tts": "きる"
+      }
+    ],
+    "tts": "とうちゃく"
+  },
+  {
+    "id": 2112,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "確",
+    "en": "Certain / Confirm",
+    "bn": "নিশ্চিত / যাচাই",
+    "radicals": "石 (Stone) + 鶴-part",
+    "story": "পাথরের মতো শক্ত ও নিশ্চিত (確)।",
+    "words": [
+      {
+        "word": "確かめる",
+        "kana": "たしかめる",
+        "romaji": "tashikameru",
+        "meaning": "নিশ্চিত করা",
+        "tts": "たしかめる"
+      },
+      {
+        "word": "確か",
+        "kana": "たしか",
+        "romaji": "tashika",
+        "meaning": "নিশ্চিত",
+        "tts": "たしか"
+      }
+    ],
+    "tts": "たしかめる"
+  },
+  {
+    "id": 2113,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "便",
+    "en": "Convenient / Flight / Mail",
+    "bn": "সুবিধাজনক / ফ্লাইট",
+    "radicals": "亻 (Person) + 更",
+    "story": "মানুষের কাজ সহজ করে দেয় (便)।",
+    "words": [
+      {
+        "word": "便利",
+        "kana": "べんり",
+        "romaji": "benri",
+        "meaning": "সুবিধাজনক",
+        "tts": "べんり"
+      },
+      {
+        "word": "郵便局",
+        "kana": "ゆうびんきょく",
+        "romaji": "yūbinkyoku",
+        "meaning": "পোস্ট অফিস",
+        "tts": "ゆうびんきょく"
+      }
+    ],
+    "tts": "べんり"
+  },
+  {
+    "id": 2114,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "危",
+    "en": "Dangerous",
+    "bn": "বিপজ্জনক",
+    "radicals": "⺈ + 厂 (Cliff) + 厄",
+    "story": "পাহাড়ের কিনারায় দাঁড়ানো = বিপদ (危)!",
+    "words": [
+      {
+        "word": "危険",
+        "kana": "きけん",
+        "romaji": "kiken",
+        "meaning": "বিপজ্জনক",
+        "tts": "きけん"
+      },
+      {
+        "word": "危ない",
+        "kana": "あぶない",
+        "romaji": "abunai",
+        "meaning": "বিপজ্জনক",
+        "tts": "あぶない"
+      }
+    ],
+    "tts": "きけん"
+  },
+  {
+    "id": 2115,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "違",
+    "en": "Differ / Mistake",
+    "bn": "ভিন্ন / ভুল",
+    "radicals": "⻌ (Road) + 韋",
+    "story": "সঠিক রাস্তা থেকে ভিন্ন দিকে গেলে ভুল (違) হয়।",
+    "words": [
+      {
+        "word": "間違い",
+        "kana": "まちがい",
+        "romaji": "machigai",
+        "meaning": "ভুল",
+        "tts": "まちがい"
+      },
+      {
+        "word": "違う",
+        "kana": "ちがう",
+        "romaji": "chigau",
+        "meaning": "ভিন্ন / ভুল হওয়া",
+        "tts": "ちがう"
+      }
+    ],
+    "tts": "まちがい"
+  },
+  {
+    "id": 2116,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "重",
+    "en": "Heavy / Important",
+    "bn": "ভারী / গুরুত্বপূর্ণ",
+    "radicals": "Stacked layers",
+    "story": "একটার ওপর আরেকটা বোঝা চাপলে ভারী (重) হয়।",
+    "words": [
+      {
+        "word": "重い",
+        "kana": "おもい",
+        "romaji": "omoi",
+        "meaning": "ভারী",
+        "tts": "おもい"
+      },
+      {
+        "word": "重さ",
+        "kana": "おもさ",
+        "romaji": "omosa",
+        "meaning": "ওজন",
+        "tts": "おもさ"
+      }
+    ],
+    "tts": "おもい"
+  },
+  {
+    "id": 2117,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "数",
+    "en": "Number / Count",
+    "bn": "সংখ্যা / গোনা",
+    "radicals": "米 (Rice) + 女 + 攵",
+    "story": "চালের দানা গুনে সংখ্যা বের করা (数)।",
+    "words": [
+      {
+        "word": "数える",
+        "kana": "かぞえる",
+        "romaji": "kazoeru",
+        "meaning": "গোনা",
+        "tts": "かぞえる"
+      },
+      {
+        "word": "数学",
+        "kana": "すうがく",
+        "romaji": "sūgaku",
+        "meaning": "গণিত",
+        "tts": "すうがく"
+      }
+    ],
+    "tts": "かぞえる"
+  },
+  {
+    "id": 2118,
+    "part": 1,
+    "lesson": 40,
+    "kanji": "号",
+    "en": "Number / Signal",
+    "bn": "নম্বর / সংকেত",
+    "radicals": "口 (Mouth) + 丂",
+    "story": "ডাক বা নির্দিষ্ট নম্বর (号)।",
+    "words": [
+      {
+        "word": "番号",
+        "kana": "ばんごう",
+        "romaji": "bangō",
+        "meaning": "নম্বর",
+        "tts": "ばんごう"
+      },
+      {
+        "word": "信号",
+        "kana": "しんごう",
+        "romaji": "shingō",
+        "meaning": "সিগন্যাল",
+        "tts": "しんごう"
+      }
+    ],
+    "tts": "ばんごう"
+  },
+  {
+    "id": 2119,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "祖",
+    "en": "Ancestor / Grandparent",
+    "bn": "পূর্বপুরুষ / দাদা-দাদি",
+    "radicals": "礻 (Altar) + 且",
+    "story": "পূর্বপুরুষের স্মৃতিস্তম্ভ (祖)।",
+    "words": [
+      {
+        "word": "祖父",
+        "kana": "そふ",
+        "romaji": "sofu",
+        "meaning": "দাদা/নানা",
+        "tts": "そふ"
+      },
+      {
+        "word": "祖母",
+        "kana": "そぼ",
+        "romaji": "sobo",
+        "meaning": "দাদি/নানি",
+        "tts": "そぼ"
+      }
+    ],
+    "tts": "そふ"
+  },
+  {
+    "id": 2120,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "礼",
+    "en": "Bow / Thanks / Courtesy",
+    "bn": "ধন্যবাদ / শিষ্টাচার",
+    "radicals": "礻 (Altar) + 乚 (Bow)",
+    "story": "মাথা নত করে কৃতজ্ঞতা বা ধন্যবাদ জানানো (礼)।",
+    "words": [
+      {
+        "word": "お礼",
+        "kana": "おれい",
+        "romaji": "orei",
+        "meaning": "কৃতজ্ঞতা",
+        "tts": "おれい"
+      },
+      {
+        "word": "失礼",
+        "kana": "しつれい",
+        "romaji": "shitsurei",
+        "meaning": "অভদ্রতা / ক্ষমা",
+        "tts": "しつれい"
+      }
+    ],
+    "tts": "おれい"
+  },
+  {
+    "id": 2121,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "祝",
+    "en": "Celebrate",
+    "bn": "উদযাপন করা",
+    "radicals": "礻 (Altar) + 兄 (Elder)",
+    "story": "মন্দিরের সামনে বড় ভাইয়ের আশীর্বাদ ও উদযাপন।",
+    "words": [
+      {
+        "word": "お祝い",
+        "kana": "おいわい",
+        "romaji": "oiwai",
+        "meaning": "উদযাপন / উপহার",
+        "tts": "おいわい"
+      }
+    ],
+    "tts": "おいわい"
+  },
+  {
+    "id": 2122,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "助",
+    "en": "Help / Save",
+    "bn": "সাহায্য করা / বাঁচানো",
+    "radicals": "且 + 力 (Power)",
+    "story": "শক্তি দিয়ে অন্যকে সাহায্য করা (助)।",
+    "words": [
+      {
+        "word": "助かる",
+        "kana": "たすかる",
+        "romaji": "tasukaru",
+        "meaning": "উপকার হওয়া",
+        "tts": "たすかる"
+      },
+      {
+        "word": "助ける",
+        "kana": "たすける",
+        "romaji": "tasukeru",
+        "meaning": "বাঁচানো",
+        "tts": "たすける"
+      }
+    ],
+    "tts": "たすかる"
+  },
+  {
+    "id": 2123,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "愛",
+    "en": "Love",
+    "bn": "ভালোবাসা",
+    "radicals": "爫 + 冖 + 心 (Heart) + 夂",
+    "story": "হৃদয়ের ভেতর গভীর স্নেহ ও ভালোবাসা (愛)।",
+    "words": [
+      {
+        "word": "可愛い",
+        "kana": "かわいい",
+        "romaji": "kawaii",
+        "meaning": "কিউট",
+        "tts": "かわいい"
+      },
+      {
+        "word": "愛",
+        "kana": "あい",
+        "romaji": "ai",
+        "meaning": "ভালোবাসা",
+        "tts": "あい"
+      }
+    ],
+    "tts": "かわいい"
+  },
+  {
+    "id": 2124,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "親",
+    "en": "Parent / Intimate / Kind",
+    "bn": "মা-বাবা / ঘনিষ্ঠ / সদয়",
+    "radicals": "立 (Stand) + 木 (Tree) + 見 (See)",
+    "story": "গাছের ওপর দাঁড়িয়ে সন্তানের দিকে তাকিয়ে থাকা (親)।",
+    "words": [
+      {
+        "word": "親切",
+        "kana": "しんせつ",
+        "romaji": "shinsetsu",
+        "meaning": "দয়ালু",
+        "tts": "しんせつ"
+      },
+      {
+        "word": "両親",
+        "kana": "りょうしん",
+        "romaji": "ryōshin",
+        "meaning": "মা-বাবা",
+        "tts": "りょうしん"
+      }
+    ],
+    "tts": "しんせつ"
+  },
+  {
+    "id": 2125,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "靴",
+    "en": "Shoes",
+    "bn": "জুতা",
+    "radicals": "革 (Leather) + 化",
+    "story": "চামড়া দিয়ে তৈরি জুতা (靴)।",
+    "words": [
+      {
+        "word": "靴",
+        "kana": "くつ",
+        "romaji": "kutsu",
+        "meaning": "জুতা",
+        "tts": "くつ"
+      },
+      {
+        "word": "靴下",
+        "kana": "くつした",
+        "romaji": "kutsushita",
+        "meaning": "মোজা",
+        "tts": "くつした"
+      }
+    ],
+    "tts": "くつ"
+  },
+  {
+    "id": 2126,
+    "part": 1,
+    "lesson": 41,
+    "kanji": "味",
+    "en": "Taste / Flavor / Interest",
+    "bn": "স্বাদ / আগ্রহ",
+    "radicals": "口 (Mouth) + 未 (Not yet)",
+    "story": "মুখ দিয়ে নতুন কিছুর স্বাদ নেওয়া (味)।",
+    "words": [
+      {
+        "word": "興味",
+        "kana": "きょうみ",
+        "romaji": "kyōmi",
+        "meaning": "আগ্রহ",
+        "tts": "きょうみ"
+      },
+      {
+        "word": "意味",
+        "kana": "いみ",
+        "romaji": "imi",
+        "meaning": "অর্থ",
+        "tts": "いみ"
+      }
+    ],
+    "tts": "きょうみ"
+  },
+  {
+    "id": 2127,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "社",
+    "en": "Company / Society / Shrine",
+    "bn": "কোম্পানি / সমাজ",
+    "radicals": "礻 (Altar) + 土 (Earth)",
+    "story": "একত্রিত মানুষ = সমাজ ও কোম্পানি (社)।",
+    "words": [
+      {
+        "word": "会社",
+        "kana": "かいしゃ",
+        "romaji": "kaisha",
+        "meaning": "কোম্পানি",
+        "tts": "かいしゃ"
+      },
+      {
+        "word": "社会",
+        "kana": "しゃかい",
+        "romaji": "shakai",
+        "meaning": "সমাজ",
+        "tts": "しゃかい"
+      }
+    ],
+    "tts": "かいしゃ"
+  },
+  {
+    "id": 2128,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "済",
+    "en": "Finish / Economy",
+    "bn": "সম্পন্ন / অর্থনীতি",
+    "radicals": "氵 (Water) + 斉",
+    "story": "সম্পদ ও লেনদেন সুষ্ঠুভাবে সম্পন্ন করা (済)।",
+    "words": [
+      {
+        "word": "経済",
+        "kana": "けいざい",
+        "romaji": "keizai",
+        "meaning": "অর্থনীতি",
+        "tts": "けいざい"
+      }
+    ],
+    "tts": "けいざい"
+  },
+  {
+    "id": 2129,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "計",
+    "en": "Measure / Plan / Calculate",
+    "bn": "হিসাব / পরিকল্পনা",
+    "radicals": "言 (Words) + 十 (Ten)",
+    "story": "দশ পর্যন্ত গুনে হিসাব করা (計)।",
+    "words": [
+      {
+        "word": "計算",
+        "kana": "けいさん",
+        "romaji": "keisan",
+        "meaning": "হিসাব",
+        "tts": "けいさん"
+      },
+      {
+        "word": "計画",
+        "kana": "けいかく",
+        "romaji": "keikaku",
+        "meaning": "পরিকল্পনা",
+        "tts": "けいかく"
+      }
+    ],
+    "tts": "けいさん"
+  },
+  {
+    "id": 2130,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "必",
+    "en": "Necessary / Must",
+    "bn": "অবশ্যই / প্রয়োজনীয়",
+    "radicals": "心 (Heart) + 丿 (Line)",
+    "story": "হৃদয়ের মাঝখান দিয়ে দাগ — এটি অবশ্যই প্রয়োজন (必)।",
+    "words": [
+      {
+        "word": "必要",
+        "kana": "ひつよう",
+        "romaji": "hitsuyō",
+        "meaning": "প্রয়োজনীয়",
+        "tts": "ひつよう"
+      },
+      {
+        "word": "必ず",
+        "kana": "かならず",
+        "romaji": "kanarazu",
+        "meaning": "অবশ্যই",
+        "tts": "かならず"
+      }
+    ],
+    "tts": "ひつよう"
+  },
+  {
+    "id": 2131,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "政",
+    "en": "Politics / Government",
+    "bn": "রাজনীতি / সরকার",
+    "radicals": "正 (Correct) + 攵",
+    "story": "সঠিক নিয়মে দেশ পরিচালনা = রাজনীতি (政)।",
+    "words": [
+      {
+        "word": "政治",
+        "kana": "せいじ",
+        "romaji": "seiji",
+        "meaning": "রাজনীতি",
+        "tts": "せいじ"
+      }
+    ],
+    "tts": "せいじ"
+  },
+  {
+    "id": 2132,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "文",
+    "en": "Sentence / Culture",
+    "bn": "বাক্য / সংস্কৃতি",
+    "radicals": "Crossed strokes",
+    "story": "অক্ষরের নকশা থেকে সাহিত্য ও সংস্কৃতি (文)।",
+    "words": [
+      {
+        "word": "文化",
+        "kana": "ぶんか",
+        "romaji": "bunka",
+        "meaning": "সংস্কৃতি",
+        "tts": "ぶんか"
+      },
+      {
+        "word": "作文",
+        "kana": "さくぶん",
+        "romaji": "sakubun",
+        "meaning": "রচনা",
+        "tts": "さくぶん"
+      }
+    ],
+    "tts": "ぶんか"
+  },
+  {
+    "id": 2133,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "的",
+    "en": "Target / -al (suffix)",
+    "bn": "লক্ষ্য / -সম্পর্কিত",
+    "radicals": "白 (White) + 勺",
+    "story": "তীর ছোড়ার সাদা লক্ষ্যবিন্দু (的)।",
+    "words": [
+      {
+        "word": "目的",
+        "kana": "もくてき",
+        "romaji": "mokuteki",
+        "meaning": "উদ্দেশ্য",
+        "tts": "もくてき"
+      },
+      {
+        "word": "世界的",
+        "kana": "せかいてき",
+        "romaji": "sekaiteki",
+        "meaning": "বিশ্বব্যাপী",
+        "tts": "せかいてき"
+      }
+    ],
+    "tts": "もくてき"
+  },
+  {
+    "id": 2134,
+    "part": 1,
+    "lesson": 42,
+    "kanji": "包",
+    "en": "Wrap",
+    "bn": "মোড়ানো",
+    "radicals": "勹 (Wrap) + 巳 (Baby)",
+    "story": "মায়ের গর্ভে শিশুর মতো সুরক্ষিত করে মোড়ানো (包)।",
+    "words": [
+      {
+        "word": "包む",
+        "kana": "つつむ",
+        "romaji": "tsutsumu",
+        "meaning": "মোড়ানো",
+        "tts": "つつむ"
+      }
+    ],
+    "tts": "つつむ"
+  },
+  {
+    "id": 2135,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "冷",
+    "en": "Cold / Chill",
+    "bn": "ঠান্ডা",
+    "radicals": "冫 (Ice) + 令",
+    "story": "বরফের মতো ঠান্ডা (冷)।",
+    "words": [
+      {
+        "word": "冷たい",
+        "kana": "つめたい",
+        "romaji": "tsumetai",
+        "meaning": "ঠান্ডা",
+        "tts": "つめたい"
+      },
+      {
+        "word": "冷房",
+        "kana": "れいぼう",
+        "romaji": "reibō",
+        "meaning": "এসি",
+        "tts": "れいぼう"
+      }
+    ],
+    "tts": "つめたい"
+  },
+  {
+    "id": 2136,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "減",
+    "en": "Decrease",
+    "bn": "কমে যাওয়া",
+    "radicals": "氵 (Water) + 咸",
+    "story": "পানির স্তর ধীরে ধীরে কমে যাওয়া (減)।",
+    "words": [
+      {
+        "word": "減る",
+        "kana": "へる",
+        "romaji": "heru",
+        "meaning": "কমে যাওয়া",
+        "tts": "へる"
+      }
+    ],
+    "tts": "へる"
+  },
+  {
+    "id": 2137,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "幸",
+    "en": "Happiness / Good luck",
+    "bn": "সুখ / সৌভাগ্য",
+    "radicals": "土 + 羊-part",
+    "story": "সুখ ও সৌভাগ্যের প্রতীক (幸)।",
+    "words": [
+      {
+        "word": "幸せ",
+        "kana": "しあわせ",
+        "romaji": "shiawase",
+        "meaning": "সুখী",
+        "tts": "しあわせ"
+      }
+    ],
+    "tts": "しあわせ"
+  },
+  {
+    "id": 2138,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "急",
+    "en": "Hurry / Sudden",
+    "bn": "তাড়াতাড়ি / হঠাৎ",
+    "radicals": "ク + ヨ + 心 (Heart)",
+    "story": "হৃদয়ের মধ্যে তাড়া অনুভব করা (急)।",
+    "words": [
+      {
+        "word": "急ぐ",
+        "kana": "いそぐ",
+        "romaji": "isogu",
+        "meaning": "তাড়াতাড়ি করা",
+        "tts": "いそぐ"
+      },
+      {
+        "word": "特急",
+        "kana": "とっきゅう",
+        "romaji": "tokkyū",
+        "meaning": "লিমিটেড এক্সপ্রেস",
+        "tts": "とっきゅう"
+      }
+    ],
+    "tts": "いそぐ"
+  },
+  {
+    "id": 2139,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "増",
+    "en": "Increase",
+    "bn": "বৃদ্ধি পাওয়া",
+    "radicals": "土 (Earth) + 曽 (Layer)",
+    "story": "মাটির স্তর জমে জমে বেড়ে যাওয়া (増)।",
+    "words": [
+      {
+        "word": "増える",
+        "kana": "ふえる",
+        "romaji": "fueru",
+        "meaning": "বেড়ে যাওয়া",
+        "tts": "ふえる"
+      }
+    ],
+    "tts": "ふえる"
+  },
+  {
+    "id": 2140,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "物",
+    "en": "Thing / Object",
+    "bn": "জিনিস / বস্তু",
+    "radicals": "牛 (Cow) + 勿",
+    "story": "বিভিন্ন জিনিস বা দ্রব্য (物)।",
+    "words": [
+      {
+        "word": "物価",
+        "kana": "ぶっか",
+        "romaji": "bukka",
+        "meaning": "দ্রব্যমূল্য",
+        "tts": "ぶっか"
+      },
+      {
+        "word": "動物",
+        "kana": "どうぶつ",
+        "romaji": "dōbutsu",
+        "meaning": "প্রাণী",
+        "tts": "どうぶつ"
+      }
+    ],
+    "tts": "ぶっか"
+  },
+  {
+    "id": 2141,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "暖",
+    "en": "Warm",
+    "bn": "উষ্ণ / গরম",
+    "radicals": "日 (Sun) + 爰",
+    "story": "সূর্যের আলোয় আরামদায়ক উষ্ণতা (暖)।",
+    "words": [
+      {
+        "word": "暖かい",
+        "kana": "あたたかい",
+        "romaji": "atatakai",
+        "meaning": "উষ্ণ",
+        "tts": "あたたかい"
+      },
+      {
+        "word": "暖房",
+        "kana": "だんぼう",
+        "romaji": "danbō",
+        "meaning": "হিটার",
+        "tts": "だんぼう"
+      }
+    ],
+    "tts": "あたたかい"
+  },
+  {
+    "id": 2142,
+    "part": 1,
+    "lesson": 43,
+    "kanji": "温",
+    "en": "Warm / Temperature",
+    "bn": "উষ্ণ / তাপমাত্রা",
+    "radicals": "氵 (Water) + 日 + 皿",
+    "story": "রোদে গরম হওয়া পানি = উষ্ণ (温)।",
+    "words": [
+      {
+        "word": "気温",
+        "kana": "きおん",
+        "romaji": "kion",
+        "meaning": "তাপমাত্রা",
+        "tts": "きおん"
+      },
+      {
+        "word": "温泉",
+        "kana": "おんせん",
+        "romaji": "onsen",
+        "meaning": "গরম ঝরনা",
+        "tts": "おんせん"
+      }
+    ],
+    "tts": "きおん"
+  },
+  {
+    "id": 2143,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "全",
+    "en": "All / Whole / Safe",
+    "bn": "সব / সম্পূর্ণ / নিরাপদ",
+    "radicals": "人 (Roof) + 王 (King)",
+    "story": "রাজার ছত্রছায়ায় সবকিছু সম্পূর্ণ ও নিরাপদ (全)।",
+    "words": [
+      {
+        "word": "安全",
+        "kana": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "নিরাপদ",
+        "tts": "あんぜん"
+      },
+      {
+        "word": "全部",
+        "kana": "ぜんぶ",
+        "romaji": "zenbu",
+        "meaning": "সব",
+        "tts": "ぜんぶ"
+      }
+    ],
+    "tts": "あんぜん"
+  },
+  {
+    "id": 2144,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "泣",
+    "en": "Cry / Weep",
+    "bn": "কাঁদা",
+    "radicals": "氵 (Water) + 立 (Stand)",
+    "story": "দাঁড়িয়ে দাঁড়িয়ে চোখের পানি ফেলাই কান্না (泣)।",
+    "words": [
+      {
+        "word": "泣く",
+        "kana": "なく",
+        "romaji": "naku",
+        "meaning": "কাঁদা",
+        "tts": "なく"
+      }
+    ],
+    "tts": "なく"
+  },
+  {
+    "id": 2145,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "倍",
+    "en": "Double / Times",
+    "bn": "গুণ / দ্বিগুণ",
+    "radicals": "亻 (Person) + 立 + 口",
+    "story": "পরিমাণ দ্বিগুণ বা কয়েক গুণ হওয়া (倍)।",
+    "words": [
+      {
+        "word": "二倍",
+        "kana": "にばい",
+        "romaji": "nibai",
+        "meaning": "দ্বিগুণ",
+        "tts": "にばい"
+      }
+    ],
+    "tts": "にばい"
+  },
+  {
+    "id": 2146,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "笑",
+    "en": "Laugh / Smile",
+    "bn": "হাসা",
+    "radicals": "竹 (Bamboo) + 夭 (Bend)",
+    "story": "বাঁশপাতা বাতাসে দুলে ওঠার মতো হেসে ওঠা (笑)।",
+    "words": [
+      {
+        "word": "笑う",
+        "kana": "わらう",
+        "romaji": "warau",
+        "meaning": "হাসা",
+        "tts": "わらう"
+      }
+    ],
+    "tts": "わらう"
+  },
+  {
+    "id": 2147,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "洋",
+    "en": "Ocean / Western style",
+    "bn": "মহাসাগর / পশ্চিমা",
+    "radicals": "氵 (Water) + 羊",
+    "story": "বিশাল সাগর পারের পশ্চিমা সংস্কৃতি (洋)।",
+    "words": [
+      {
+        "word": "洋食",
+        "kana": "ようしょく",
+        "romaji": "yōshoku",
+        "meaning": "পশ্চিমা খাবার",
+        "tts": "ようしょく"
+      },
+      {
+        "word": "洋服",
+        "kana": "ようふく",
+        "romaji": "yōfuku",
+        "meaning": "পশ্চিমা পোশাক",
+        "tts": "ようふく"
+      }
+    ],
+    "tts": "ようしょく"
+  },
+  {
+    "id": 2148,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "濃",
+    "en": "Thick / Strong (flavor)",
+    "bn": "গাঢ় / কড়া",
+    "radicals": "氵 (Water) + 農",
+    "story": "ঘন ও কড়া স্বাদ বা রং (濃)।",
+    "words": [
+      {
+        "word": "濃い",
+        "kana": "こい",
+        "romaji": "koi",
+        "meaning": "গাঢ় / কড়া",
+        "tts": "こい"
+      }
+    ],
+    "tts": "こい"
+  },
+  {
+    "id": 2149,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "薄",
+    "en": "Thin / Weak (flavor)",
+    "bn": "পাতলা / হালকা",
+    "radicals": "艹 + 氵 + 尃",
+    "story": "পানির মতো হালকা বা পাতলা (薄)।",
+    "words": [
+      {
+        "word": "薄い",
+        "kana": "うすい",
+        "romaji": "usui",
+        "meaning": "পাতলা / হালকা",
+        "tts": "うすい"
+      }
+    ],
+    "tts": "うすい"
+  },
+  {
+    "id": 2150,
+    "part": 1,
+    "lesson": 44,
+    "kanji": "起",
+    "en": "Wake up / Happen",
+    "bn": "জেগে ওঠা / ঘটা",
+    "radicals": "走 (Run) + 己 (Self)",
+    "story": "নিজে উঠে দাঁড়ানো বা কোনো ঘটনা ঘটা (起)।",
+    "words": [
+      {
+        "word": "起きる",
+        "kana": "おきる",
+        "romaji": "okiru",
+        "meaning": "ঘটা / ঘুম থেকে ওঠা",
+        "tts": "おきる"
+      }
+    ],
+    "tts": "おきる"
+  },
+  {
+    "id": 2151,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "謝",
+    "en": "Apologize / Thank",
+    "bn": "ক্ষমা চাওয়া",
+    "radicals": "言 (Words) + 射 (Shoot)",
+    "story": "তীরের মতো নম্র কথায় ক্ষমা চাওয়া (謝)।",
+    "words": [
+      {
+        "word": "謝る",
+        "kana": "あやまる",
+        "romaji": "ayamaru",
+        "meaning": "ক্ষমা চাওয়া",
+        "tts": "あやまる"
+      }
+    ],
+    "tts": "あやまる"
+  },
+  {
+    "id": 2152,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "信",
+    "en": "Believe / Trust",
+    "bn": "বিশ্বাস করা",
+    "radicals": "亻 (Person) + 言 (Words)",
+    "story": "মানুষের কথায় আস্থা রাখাই বিশ্বাস (信)।",
+    "words": [
+      {
+        "word": "信じる",
+        "kana": "しんじる",
+        "romaji": "shinjiru",
+        "meaning": "বিশ্বাস করা",
+        "tts": "しんじる"
+      },
+      {
+        "word": "信号",
+        "kana": "しんごう",
+        "romaji": "shingō",
+        "meaning": "ট্রাফিক সিগন্যাল",
+        "tts": "しんごう"
+      }
+    ],
+    "tts": "しんじる"
+  },
+  {
+    "id": 2153,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "楽",
+    "en": "Fun / Easy / Music",
+    "bn": "আনন্দ / সহজ / সংগীত",
+    "radicals": "白 + 幺 + 木 (Drum on wood)",
+    "story": "কাঠের ওপর ড্রাম বাজিয়ে আনন্দ (楽) করা।",
+    "words": [
+      {
+        "word": "楽しみ",
+        "kana": "たのしみ",
+        "romaji": "tanoshimi",
+        "meaning": "আনন্দ",
+        "tts": "たのしみ"
+      },
+      {
+        "word": "音楽",
+        "kana": "おんがく",
+        "romaji": "ongaku",
+        "meaning": "সংগীত",
+        "tts": "おんがく"
+      }
+    ],
+    "tts": "たのしみ"
+  },
+  {
+    "id": 2154,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "係",
+    "en": "Person in charge / Relation",
+    "bn": "দায়িত্বপ্রাপ্ত / সম্পর্ক",
+    "radicals": "亻 (Person) + 系 (Thread)",
+    "story": "কাজের সুতোয় যুক্ত দায়িত্বপ্রাপ্ত ব্যক্তি (係)।",
+    "words": [
+      {
+        "word": "係",
+        "kana": "かかり",
+        "romaji": "kakari",
+        "meaning": "দায়িত্বপ্রাপ্ত",
+        "tts": "かかり"
+      },
+      {
+        "word": "関係",
+        "kana": "かんけい",
+        "romaji": "kankei",
+        "meaning": "সম্পর্ক",
+        "tts": "かんけい"
+      }
+    ],
+    "tts": "かかり"
+  },
+  {
+    "id": 2155,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "点",
+    "en": "Point / Score / Dot",
+    "bn": "পয়েন্ট / নম্বর / বিন্দু",
+    "radicals": "占 + 灬 (Fire)",
+    "story": "ছোট বিন্দু বা পরীক্ষার নম্বর (点)।",
+    "words": [
+      {
+        "word": "点",
+        "kana": "てん",
+        "romaji": "ten",
+        "meaning": "নম্বর / পয়েন্ট",
+        "tts": "てん"
+      },
+      {
+        "word": "満点",
+        "kana": "まんてん",
+        "romaji": "manten",
+        "meaning": "পূর্ণ নম্বর",
+        "tts": "まんてん"
+      }
+    ],
+    "tts": "てん"
+  },
+  {
+    "id": 2156,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "故",
+    "en": "Reason / Accident / Old",
+    "bn": "দুর্ঘটনা / কারণ",
+    "radicals": "古 (Old) + 攵",
+    "story": "অপ্রত্যাশিত যান্ত্রিক ত্রুটি বা দুর্ঘটনা (故)।",
+    "words": [
+      {
+        "word": "故障",
+        "kana": "こしょう",
+        "romaji": "koshō",
+        "meaning": "নষ্ট / বিকল",
+        "tts": "こしょう"
+      },
+      {
+        "word": "事故",
+        "kana": "じこ",
+        "romaji": "jiko",
+        "meaning": "দুর্ঘটনা",
+        "tts": "じこ"
+      }
+    ],
+    "tts": "こしょう"
+  },
+  {
+    "id": 2157,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "泊",
+    "en": "Stay overnight",
+    "bn": "রাত কাটানো",
+    "radicals": "氵 (Water) + 白 (White)",
+    "story": "ভোর (সাদা আলো) হওয়া পর্যন্ত রাত কাটানো (泊)।",
+    "words": [
+      {
+        "word": "泊まる",
+        "kana": "とまる",
+        "romaji": "tomaru",
+        "meaning": "রাত কাটানো",
+        "tts": "とまる"
+      }
+    ],
+    "tts": "とまる"
+  },
+  {
+    "id": 2158,
+    "part": 1,
+    "lesson": 45,
+    "kanji": "用",
+    "en": "Use / Business",
+    "bn": "ব্যবহার / কাজ",
+    "radicals": "Grid of a wooden bucket",
+    "story": "দৈনন্দিন কাজে ব্যবহারের পাত্র (用)।",
+    "words": [
+      {
+        "word": "用意",
+        "kana": "ようい",
+        "romaji": "yōi",
+        "meaning": "প্রস্তুতি",
+        "tts": "ようい"
+      },
+      {
+        "word": "利用",
+        "kana": "りよう",
+        "romaji": "riyō",
+        "meaning": "ব্যবহার",
+        "tts": "りよう"
+      }
+    ],
+    "tts": "ようい"
+  },
+  {
+    "id": 2159,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "焼",
+    "en": "Bake / Burn / Grill",
+    "bn": "পোড়ানো / ভাজা",
+    "radicals": "火 (Fire) + 尭",
+    "story": "আগুনে সেঁকে বা ভেজে রান্না করা (焼)।",
+    "words": [
+      {
+        "word": "焼く",
+        "kana": "やく",
+        "romaji": "yaku",
+        "meaning": "বেক/গ্রিল করা",
+        "tts": "やく"
+      },
+      {
+        "word": "焼肉",
+        "kana": "やきにく",
+        "romaji": "yakiniku",
+        "meaning": "ইয়াকিনিকু",
+        "tts": "やきにく"
+      }
+    ],
+    "tts": "やく"
+  },
+  {
+    "id": 2160,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "因",
+    "en": "Cause",
+    "bn": "কারণ",
+    "radicals": "囗 (Box) + 大 (Big)",
+    "story": "ভেতরে থাকা বড় কারণ (因)।",
+    "words": [
+      {
+        "word": "原因",
+        "kana": "げんいん",
+        "romaji": "gen'in",
+        "meaning": "কারণ",
+        "tts": "げんいん"
+      }
+    ],
+    "tts": "げんいん"
+  },
+  {
+    "id": 2161,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "階",
+    "en": "Floor / Story",
+    "bn": "তলা (ভবনের)",
+    "radicals": "阝 (Steps) + 皆",
+    "story": "সিঁড়ি বেয়ে ওঠা ভবনের তলা (階)।",
+    "words": [
+      {
+        "word": "階段",
+        "kana": "かいだん",
+        "romaji": "kaidan",
+        "meaning": "সিঁড়ি",
+        "tts": "かいだん"
+      },
+      {
+        "word": "二階",
+        "kana": "にかい",
+        "romaji": "nikai",
+        "meaning": "দোতলা",
+        "tts": "にかい"
+      }
+    ],
+    "tts": "かいだん"
+  },
+  {
+    "id": 2162,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "渡",
+    "en": "Hand over / Cross",
+    "bn": "হাতে দেওয়া / পার হওয়া",
+    "radicals": "氵 (Water) + 度 (Measure)",
+    "story": "নদী পার হয়ে ওপারে পৌঁছে দেওয়া (渡)।",
+    "words": [
+      {
+        "word": "渡す",
+        "kana": "わたす",
+        "romaji": "watasu",
+        "meaning": "হাতে তুলে দেওয়া",
+        "tts": "わたす"
+      },
+      {
+        "word": "渡る",
+        "kana": "わたる",
+        "romaji": "wataru",
+        "meaning": "পার হওয়া",
+        "tts": "わたる"
+      }
+    ],
+    "tts": "わたす"
+  },
+  {
+    "id": 2163,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "原",
+    "en": "Origin / Field",
+    "bn": "উৎস / মাঠ",
+    "radicals": "厂 (Cliff) + 白 + 小 (Spring)",
+    "story": "পাহাড়ের নিচ থেকে ঝরনার মূল উৎস (原)।",
+    "words": [
+      {
+        "word": "原因",
+        "kana": "げんいん",
+        "romaji": "gen'in",
+        "meaning": "কারণ",
+        "tts": "げんいん"
+      }
+    ],
+    "tts": "げんいん"
+  },
+  {
+    "id": 2164,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "画",
+    "en": "Picture / Plan / Screen",
+    "bn": "ছবি / পরিকল্পনা / পর্দা",
+    "radicals": "一 + 田 + 凵",
+    "story": "ফ্রেমের ভেতর আঁকা ছবি বা স্ক্রিন (画)।",
+    "words": [
+      {
+        "word": "画面",
+        "kana": "がめん",
+        "romaji": "gamen",
+        "meaning": "স্ক্রিন",
+        "tts": "がめん"
+      },
+      {
+        "word": "映画",
+        "kana": "えいが",
+        "romaji": "eiga",
+        "meaning": "সিনেমা",
+        "tts": "えいが"
+      }
+    ],
+    "tts": "がめん"
+  },
+  {
+    "id": 2165,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "験",
+    "en": "Test / Experience",
+    "bn": "পরীক্ষা / অভিজ্ঞতা",
+    "radicals": "馬 (Horse) + 僉",
+    "story": "ঘোড়া চালিয়ে যাচাই করা = পরীক্ষা ও অভিজ্ঞতা (験)।",
+    "words": [
+      {
+        "word": "試験",
+        "kana": "しけん",
+        "romaji": "shiken",
+        "meaning": "পরীক্ষা",
+        "tts": "しけん"
+      },
+      {
+        "word": "経験",
+        "kana": "けいけん",
+        "romaji": "keiken",
+        "meaning": "অভিজ্ঞতা",
+        "tts": "けいけん"
+      }
+    ],
+    "tts": "しけん"
+  },
+  {
+    "id": 2166,
+    "part": 1,
+    "lesson": 46,
+    "kanji": "試",
+    "en": "Try / Test / Exam",
+    "bn": "পরীক্ষা / চেষ্টা",
+    "radicals": "言 (Words) + 式 (Style)",
+    "story": "কথা ও নিয়ম দিয়ে পরীক্ষা (試) নেওয়া।",
+    "words": [
+      {
+        "word": "試験",
+        "kana": "しけん",
+        "romaji": "shiken",
+        "meaning": "পরীক্ষা",
+        "tts": "しけん"
+      },
+      {
+        "word": "試合",
+        "kana": "しあい",
+        "romaji": "shiai",
+        "meaning": "ম্যাচ / খেলা",
+        "tts": "しあい"
+      }
+    ],
+    "tts": "しけん"
+  },
+  {
+    "id": 2167,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "比",
+    "en": "Compare",
+    "bn": "তুলনা করা",
+    "radicals": "匕 + 匕 (Two people)",
+    "story": "দুজন মানুষ পাশাপাশি দাঁড়িয়ে তুলনা (比) করছে।",
+    "words": [
+      {
+        "word": "比べる",
+        "kana": "くらべる",
+        "romaji": "kuraberu",
+        "meaning": "তুলনা করা",
+        "tts": "くらべる"
+      }
+    ],
+    "tts": "くらべる"
+  },
+  {
+    "id": 2168,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "科",
+    "en": "Department / Science",
+    "bn": "বিভাগ / বিজ্ঞান",
+    "radicals": "禾 (Grain) + 斗 (Measure)",
+    "story": "শস্য মেপে ভাগ করার মতো জ্ঞানের শাখা (科)।",
+    "words": [
+      {
+        "word": "科学",
+        "kana": "かがく",
+        "romaji": "kagaku",
+        "meaning": "বিজ্ঞান",
+        "tts": "かがく"
+      },
+      {
+        "word": "教科書",
+        "kana": "きょうかしょ",
+        "romaji": "kyōkasho",
+        "meaning": "পাঠ্যবই",
+        "tts": "きょうかしょ"
+      }
+    ],
+    "tts": "かがく"
+  },
+  {
+    "id": 2169,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "集",
+    "en": "Gather / Collect",
+    "bn": "জমায়েত হওয়া / সংগ্রহ",
+    "radicals": "隹 (Birds) + 木 (Tree)",
+    "story": "একটি গাছে অনেক পাখি এসে জমায়েত হয়েছে (集)।",
+    "words": [
+      {
+        "word": "集まる",
+        "kana": "あつまる",
+        "romaji": "atsumaru",
+        "meaning": "জমায়েত হওয়া",
+        "tts": "あつまる"
+      },
+      {
+        "word": "集める",
+        "kana": "あつめる",
+        "romaji": "atsumeru",
+        "meaning": "সংগ্রহ করা",
+        "tts": "あつめる"
+      }
+    ],
+    "tts": "あつまる"
+  },
+  {
+    "id": 2170,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "男",
+    "en": "Man / Male",
+    "bn": "পুরুষ",
+    "radicals": "田 (Field) + 力 (Power)",
+    "story": "মাঠে শক্তি দিয়ে কাজ করা পুরুষ (男)।",
+    "words": [
+      {
+        "word": "男性",
+        "kana": "だんせい",
+        "romaji": "dansei",
+        "meaning": "পুরুষ",
+        "tts": "だんせい"
+      }
+    ],
+    "tts": "だんせい"
+  },
+  {
+    "id": 2171,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "別",
+    "en": "Separate / Different",
+    "bn": "আলাদা / ভিন্ন",
+    "radicals": "另 + 刂 (Knife)",
+    "story": "ছুরি দিয়ে কেটে আলাদা করে দেওয়া (別)।",
+    "words": [
+      {
+        "word": "別れる",
+        "kana": "わかれる",
+        "romaji": "wakareru",
+        "meaning": "আলাদা হওয়া",
+        "tts": "わかれる"
+      },
+      {
+        "word": "特別",
+        "kana": "とくべつ",
+        "romaji": "tokubetsu",
+        "meaning": "বিশেষ",
+        "tts": "とくべつ"
+      }
+    ],
+    "tts": "わかれる"
+  },
+  {
+    "id": 2172,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "音",
+    "en": "Sound",
+    "bn": "শব্দ",
+    "radicals": "立 (Stand) + 日",
+    "story": "কণ্ঠ থেকে বের হওয়া সুর বা শব্দ (音)।",
+    "words": [
+      {
+        "word": "音",
+        "kana": "おと",
+        "romaji": "oto",
+        "meaning": "শব্দ",
+        "tts": "おと"
+      },
+      {
+        "word": "音楽",
+        "kana": "おんがく",
+        "romaji": "ongaku",
+        "meaning": "সংগীত",
+        "tts": "おんがく"
+      }
+    ],
+    "tts": "おと"
+  },
+  {
+    "id": 2173,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "表",
+    "en": "Surface / Express / Chart",
+    "bn": "প্রকাশ / তালিকা",
+    "radicals": "主 + 衣 (Clothes)",
+    "story": "পোশাকের বাইরের অংশে স্পষ্ট প্রকাশ (表)।",
+    "words": [
+      {
+        "word": "発表",
+        "kana": "はっぴょう",
+        "romaji": "happyō",
+        "meaning": "উপস্থাপনা / ঘোষণা",
+        "tts": "はっぴょう"
+      }
+    ],
+    "tts": "はっぴょう"
+  },
+  {
+    "id": 2174,
+    "part": 1,
+    "lesson": 47,
+    "kanji": "女",
+    "en": "Woman / Female",
+    "bn": "নারী / মহিলা",
+    "radicals": "Pictograph of woman",
+    "story": "নারীর মূর্তি থেকে নারী (女)।",
+    "words": [
+      {
+        "word": "女性",
+        "kana": "じょせい",
+        "romaji": "josei",
+        "meaning": "নারী",
+        "tts": "じょせい"
+      },
+      {
+        "word": "彼女",
+        "kana": "かのじょ",
+        "romaji": "kanojo",
+        "meaning": "সে (মেয়ে)",
+        "tts": "かのじょ"
+      }
+    ],
+    "tts": "じょせい"
+  },
+  {
+    "id": 2175,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "夢",
+    "en": "Dream",
+    "bn": "স্বপ্ন",
+    "radicals": "艹 + 罒 + 冖 + 夕 (Evening)",
+    "story": "রাতে চোখ বুজে দেখা স্বপ্ন (夢)।",
+    "words": [
+      {
+        "word": "夢",
+        "kana": "ゆめ",
+        "romaji": "yume",
+        "meaning": "স্বপ্ন",
+        "tts": "ゆめ"
+      }
+    ],
+    "tts": "ゆめ"
+  },
+  {
+    "id": 2176,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "英",
+    "en": "England / English / Hero",
+    "bn": "ইংরেজি / শ্রেষ্ঠ",
+    "radicals": "艹 + 央",
+    "story": "ফুলের মতো উজ্জ্বল — ইংরেজি (英語)।",
+    "words": [
+      {
+        "word": "英語",
+        "kana": "えいご",
+        "romaji": "eigo",
+        "meaning": "ইংরেজি",
+        "tts": "えいご"
+      },
+      {
+        "word": "英会話",
+        "kana": "えいかいわ",
+        "romaji": "eikaiwa",
+        "meaning": "ইংরেজি কথোপকথন",
+        "tts": "えいかいわ"
+      }
+    ],
+    "tts": "えいご"
+  },
+  {
+    "id": 2177,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "降",
+    "en": "Get off / Fall (rain)",
+    "bn": "নামা / ঝরা",
+    "radicals": "阝 (Hill) + 夂",
+    "story": "পাহাড় থেকে নিচে নেমে আসা (降)।",
+    "words": [
+      {
+        "word": "降ろす",
+        "kana": "おろす",
+        "romaji": "orosu",
+        "meaning": "নামিয়ে দেওয়া",
+        "tts": "おろす"
+      },
+      {
+        "word": "降りる",
+        "kana": "おりる",
+        "romaji": "oriru",
+        "meaning": "নামা",
+        "tts": "おりる"
+      }
+    ],
+    "tts": "おろす"
+  },
+  {
+    "id": 2178,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "由",
+    "en": "Reason / Freedom",
+    "bn": "কারণ / স্বাধীনতা",
+    "radicals": "Sprout rising from field",
+    "story": "মাটি থেকে অঙ্কুর বের হওয়ার মূল কারণ (由)।",
+    "words": [
+      {
+        "word": "理由",
+        "kana": "りゆう",
+        "romaji": "riyū",
+        "meaning": "কারণ",
+        "tts": "りゆう"
+      },
+      {
+        "word": "自由",
+        "kana": "じゆう",
+        "romaji": "jiyū",
+        "meaning": "স্বাধীনতা",
+        "tts": "じゆう"
+      }
+    ],
+    "tts": "りゆう"
+  },
+  {
+    "id": 2179,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "自",
+    "en": "Self",
+    "bn": "নিজ",
+    "radicals": "Pictograph of nose",
+    "story": "জাপানিরা নিজেকে দেখাতে নাকে আঙুল দেয় — নিজ (自)।",
+    "words": [
+      {
+        "word": "自由",
+        "kana": "じゆう",
+        "romaji": "jiyū",
+        "meaning": "স্বাধীনতা",
+        "tts": "じゆう"
+      },
+      {
+        "word": "自分",
+        "kana": "じぶん",
+        "romaji": "jibun",
+        "meaning": "নিজে",
+        "tts": "じぶん"
+      }
+    ],
+    "tts": "じゆう"
+  },
+  {
+    "id": 2180,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "泳",
+    "en": "Swim",
+    "bn": "সাঁতার কাটা",
+    "radicals": "氵 (Water) + 永 (Long)",
+    "story": "পানিতে দীর্ঘ সময় ধরে সাঁতার কাটা (泳)।",
+    "words": [
+      {
+        "word": "泳ぐ",
+        "kana": "およぐ",
+        "romaji": "oyogu",
+        "meaning": "সাঁতার কাটা",
+        "tts": "およぐ"
+      },
+      {
+        "word": "水泳",
+        "kana": "すいえい",
+        "romaji": "suiei",
+        "meaning": "সাঁতার",
+        "tts": "すいえい"
+      }
+    ],
+    "tts": "およぐ"
+  },
+  {
+    "id": 2181,
+    "part": 1,
+    "lesson": 48,
+    "kanji": "世",
+    "en": "World / Generation",
+    "bn": "পৃথিবী / প্রজন্ম",
+    "radicals": "Three tens (30 years)",
+    "story": "৩০ বছরে এক প্রজন্ম ও পুরো পৃথিবী (世)।",
+    "words": [
+      {
+        "word": "世話",
+        "kana": "せわ",
+        "romaji": "sewa",
+        "meaning": "যত্ন",
+        "tts": "せわ"
+      },
+      {
+        "word": "世界",
+        "kana": "せかい",
+        "romaji": "sekai",
+        "meaning": "পৃথিবী",
+        "tts": "せかい"
+      }
+    ],
+    "tts": "せわ"
+  },
+  {
+    "id": 2182,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "存",
+    "en": "Exist / Know (polite)",
+    "bn": "থাকা / জানা (ভদ্র)",
+    "radicals": "扌 + 子 (Child)",
+    "story": "সন্তানের প্রতি যত্ন ও অস্তিত্ব জানা (存)।",
+    "words": [
+      {
+        "word": "ご存じ",
+        "kana": "ごぞんじ",
+        "romaji": "gozonji",
+        "meaning": "জানা (সম্মানসূচক)",
+        "tts": "ごぞんじ"
+      }
+    ],
+    "tts": "ごぞんじ"
+  },
+  {
+    "id": 2183,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "作",
+    "en": "Make / Create / Work",
+    "bn": "তৈরি করা / সৃষ্টিকর্ম",
+    "radicals": "亻 (Person) + 乍",
+    "story": "মানুষের হাতে গড়া সৃষ্টিকর্ম (作)।",
+    "words": [
+      {
+        "word": "作る",
+        "kana": "つくる",
+        "romaji": "tsukuru",
+        "meaning": "তৈরি করা",
+        "tts": "つくる"
+      },
+      {
+        "word": "作品",
+        "kana": "さくひん",
+        "romaji": "sakuhin",
+        "meaning": "সৃষ্টিকর্ম",
+        "tts": "さくひん"
+      }
+    ],
+    "tts": "つくる"
+  },
+  {
+    "id": 2184,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "様",
+    "en": "Mr./Ms. / Manner",
+    "bn": "মহোদয় / ধরন",
+    "radicals": "木 (Tree) + 羊 + 永",
+    "story": "সম্মানীয় ব্যক্তির নামের শেষে 様 বসে।",
+    "words": [
+      {
+        "word": "お客様",
+        "kana": "おきゃくさま",
+        "romaji": "okyakusama",
+        "meaning": "সম্মানিত অতিথি",
+        "tts": "おきゃくさま"
+      },
+      {
+        "word": "奥様",
+        "kana": "おくさま",
+        "romaji": "okusama",
+        "meaning": "স্ত্রী (ভদ্র)",
+        "tts": "おくさま"
+      }
+    ],
+    "tts": "おきゃくさま"
+  },
+  {
+    "id": 2185,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "利",
+    "en": "Profit / Benefit / Use",
+    "bn": "লাভ / সুবিধা",
+    "radicals": "禾 (Grain) + 刂 (Knife)",
+    "story": "কাস্তে দিয়ে ফসল কেটে লাভ (利) তোলা।",
+    "words": [
+      {
+        "word": "利用",
+        "kana": "りよう",
+        "romaji": "riyō",
+        "meaning": "ব্যবহার",
+        "tts": "りよう"
+      },
+      {
+        "word": "便利",
+        "kana": "べんり",
+        "romaji": "benri",
+        "meaning": "সুবিধাজনক",
+        "tts": "べんり"
+      }
+    ],
+    "tts": "りよう"
+  },
+  {
+    "id": 2186,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "召",
+    "en": "Summon / Eat (honorific)",
+    "bn": "ডাকা / খাওয়া (সম্মান)",
+    "radicals": "刀 (Knife) + 口 (Mouth)",
+    "story": "সম্মানের সাথে ডাকা বা খাবার পরিবেশন (召)।",
+    "words": [
+      {
+        "word": "召し上がる",
+        "kana": "めしあがる",
+        "romaji": "meshiagaru",
+        "meaning": "খাওয়া (সম্মানসূচক)",
+        "tts": "めしあがる"
+      }
+    ],
+    "tts": "めしあがる"
+  },
+  {
+    "id": 2187,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "旅",
+    "en": "Travel / Trip",
+    "bn": "ভ্রমণ",
+    "radicals": "方 (Flag) + 𠂉 + 氏",
+    "story": "পতাকা নিয়ে দল বেঁধে ভ্রমণ (旅)।",
+    "words": [
+      {
+        "word": "旅行",
+        "kana": "りょこう",
+        "romaji": "ryokō",
+        "meaning": "ভ্রমণ",
+        "tts": "りょこう"
+      },
+      {
+        "word": "旅館",
+        "kana": "りょかん",
+        "romaji": "ryokan",
+        "meaning": "জাপানি হোটেল",
+        "tts": "りょかん"
+      }
+    ],
+    "tts": "りょこう"
+  },
+  {
+    "id": 2188,
+    "part": 1,
+    "lesson": 49,
+    "kanji": "勤",
+    "en": "Work / Service",
+    "bn": "চাকরি / দায়িত্ব পালন",
+    "radicals": "菫 + 力 (Power)",
+    "story": "শক্তি দিয়ে নিয়মিত অফিসে কাজ করা (勤)।",
+    "words": [
+      {
+        "word": "勤める",
+        "kana": "つとめる",
+        "romaji": "tsutomeru",
+        "meaning": "চাকরি করা",
+        "tts": "つとめる"
+      }
+    ],
+    "tts": "つとめる"
+  },
+  {
+    "id": 2189,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "進",
+    "en": "Advance / Proceed",
+    "bn": "এগিয়ে যাওয়া",
+    "radicals": "⻌ (Road) + 隹 (Bird)",
+    "story": "পাখির মতো সামনের পথে এগিয়ে যাওয়া (進)।",
+    "words": [
+      {
+        "word": "進む",
+        "kana": "すすむ",
+        "romaji": "susumu",
+        "meaning": "এগিয়ে যাওয়া",
+        "tts": "すすむ"
+      }
+    ],
+    "tts": "すすむ"
+  },
+  {
+    "id": 2190,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "感",
+    "en": "Feel / Emotion",
+    "bn": "অনুভূতি / কৃতজ্ঞতা",
+    "radicals": "咸 + 心 (Heart)",
+    "story": "হৃদয়ে জাগা গভীর অনুভূতি (感)।",
+    "words": [
+      {
+        "word": "感謝",
+        "kana": "かんしゃ",
+        "romaji": "kansha",
+        "meaning": "কৃতজ্ঞতা",
+        "tts": "かんしゃ"
+      },
+      {
+        "word": "感じ",
+        "kana": "かんじ",
+        "romaji": "kanji",
+        "meaning": "অনুভূতি",
+        "tts": "かんじ"
+      }
+    ],
+    "tts": "かんしゃ"
+  },
+  {
+    "id": 2191,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "参",
+    "en": "Go/Come (humble) / Join",
+    "bn": "যাওয়া/আসা (বিনয়ী)",
+    "radicals": "ム + 大 + 彡",
+    "story": "বিনয়ের সাথে উপস্থিত হওয়া বা অংশগ্রহণ (参)।",
+    "words": [
+      {
+        "word": "参る",
+        "kana": "まいる",
+        "romaji": "mairu",
+        "meaning": "যাওয়া/আসা (বিনয়ী)",
+        "tts": "まいる"
+      },
+      {
+        "word": "参加",
+        "kana": "さんか",
+        "romaji": "sanka",
+        "meaning": "অংশগ্রহণ",
+        "tts": "さんか"
+      }
+    ],
+    "tts": "まいる"
+  },
+  {
+    "id": 2192,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "宅",
+    "en": "Home / Residence (polite)",
+    "bn": "বাসা / নিবাস",
+    "radicals": "宀 (Roof) + 乇",
+    "story": "অন্যের বাড়ির ভদ্র নাম お宅 (ওতাকু)।",
+    "words": [
+      {
+        "word": "お宅",
+        "kana": "おたく",
+        "romaji": "otaku",
+        "meaning": "আপনার বাসা",
+        "tts": "おたく"
+      },
+      {
+        "word": "宅配便",
+        "kana": "たくはいびん",
+        "romaji": "takuhaibin",
+        "meaning": "হোম ডেলিভারি",
+        "tts": "たくはいびん"
+      }
+    ],
+    "tts": "おたく"
+  },
+  {
+    "id": 2193,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "経",
+    "en": "Pass through / Experience",
+    "bn": "অভিজ্ঞতা / অতিক্রম",
+    "radicals": "糸 (Thread) + 圣",
+    "story": "সময়ের সুতোয় গাঁথা অভিজ্ঞতা (経)।",
+    "words": [
+      {
+        "word": "経験",
+        "kana": "けいけん",
+        "romaji": "keiken",
+        "meaning": "অভিজ্ঞতা",
+        "tts": "けいけん"
+      },
+      {
+        "word": "経済",
+        "kana": "けいざい",
+        "romaji": "keizai",
+        "meaning": "অর্থনীতি",
+        "tts": "けいざい"
+      }
+    ],
+    "tts": "けいけん"
+  },
+  {
+    "id": 2194,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "伺",
+    "en": "Visit / Ask (humble)",
+    "bn": "জিজ্ঞেস করা / যাওয়া (বিনয়ী)",
+    "radicals": "亻 (Person) + 司 (Office)",
+    "story": "বিনয়ের সাথে অফিসে গিয়ে জিজ্ঞেস করা (伺)।",
+    "words": [
+      {
+        "word": "伺う",
+        "kana": "うかがう",
+        "romaji": "ukagau",
+        "meaning": "জিজ্ঞেস করা / যাওয়া (বিনয়ী)",
+        "tts": "うかがう"
+      }
+    ],
+    "tts": "うかがう"
+  },
+  {
+    "id": 2195,
+    "part": 1,
+    "lesson": 50,
+    "kanji": "拝",
+    "en": "Worship / Look humbly",
+    "bn": "প্রণাম / দেখা (বিনয়ী)",
+    "radicals": "扌 (Hand) + 丰",
+    "story": "দুই হাত জোড় করে বিনীতভাবে দেখা (拝)।",
+    "words": [
+      {
+        "word": "拝見",
+        "kana": "はいけん",
+        "romaji": "haiken",
+        "meaning": "দেখা (বিনয়ী)",
+        "tts": "はいけん"
+      }
+    ],
+    "tts": "はいけん"
+  }
+]
