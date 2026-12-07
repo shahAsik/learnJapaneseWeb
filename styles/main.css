@@ -547,6 +547,83 @@ body.dark .h-master-btn { color: #7ec4b7; }
 
 @media (max-width: 760px) {
   .hide-sm { display: none; }
-  header { margin: 8px 10px; padding: 12px 14px; }
   .sakura-fg-layer { display: none; }
+
+  header {
+    margin: 6px 8px 8px;
+    padding: 10px 12px 12px;
+    border-radius: 14px;
+  }
+  .level-switcher {
+    display: flex;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto 8px;
+  }
+  .level-btn {
+    flex: 1;
+    padding: 6px 8px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+  header h1 {
+    font-size: 1.05rem;
+    line-height: 1.32;
+    margin-bottom: 3px;
+  }
+  header p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+  .main-tabs {
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .main-tab {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+    flex: 1 1 auto;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .progress-wrap {
+    margin-top: 8px;
+    gap: 6px;
+    font-size: 0.74rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .progress-bar {
+    min-width: 110px;
+  }
+  .controls {
+    position: static;
+    margin: 0 8px 8px;
+    border-radius: 12px;
+    padding: 8px 10px;
+  }
+  .controls-row {
+    gap: 6px;
+  }
+  .ctrl-search-wrap {
+    flex: 1 1 100%;
+  }
+  .ctrl-group {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #voiceSelect {
+    flex: 1 1 130px;
+    max-width: 185px;
+    min-width: 110px;
+  }
+  .opacity-ctrl {
+    display: none;
+  }
+  .lesson-pills {
+    padding: 4px 8px;
+    gap: 5px;
+  }
 }
