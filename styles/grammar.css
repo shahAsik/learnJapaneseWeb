@@ -70,6 +70,52 @@ table.g-table td {
 }
 .grammar-card hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
 
+.g-essay-card {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--accent);
+}
+.g-essay-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.g-essay-title {
+  margin: 0;
+  font-size: 1.04rem;
+  color: var(--accent);
+  font-weight: 800;
+}
+.g-essay-jp {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  margin: 8px 0;
+  color: var(--text);
+  font-weight: 500;
+}
+.g-essay-romaji {
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--romaji);
+  font-style: italic;
+  margin: 6px 0 10px;
+}
+.g-essay-bn {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+  margin: 0;
+}
+
 @media (max-width: 760px) {
   .grammar-card { padding: 14px; }
+  .g-essay-card { padding: 12px; }
 }
