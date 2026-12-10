@@ -559,6 +559,9 @@ body.dark .h-master-btn { color: #7ec4b7; }
     position: sticky;
     top: 0;
     z-index: 40;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     margin: 0;
     padding: 8px 10px;
     border-radius: 0;
@@ -566,9 +569,10 @@ body.dark .h-master-btn { color: #7ec4b7; }
     border-right: none;
     border-top: none;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
+    gap: 6px 8px;
     text-align: left;
   }
   header h1,
@@ -580,32 +584,43 @@ body.dark .h-master-btn { color: #7ec4b7; }
   }
   .level-switcher {
     display: inline-flex;
+    flex: 1 1 auto;
+    min-width: 0;
     margin: 0;
     padding: 3px;
-    flex-shrink: 0;
+    max-width: calc(100% - 46px);
   }
   .level-btn {
-    padding: 5px 9px;
-    font-size: 0.74rem;
-    white-space: nowrap;
-  }
-  .progress-wrap {
-    margin: 0;
     flex: 1;
     min-width: 0;
-    gap: 6px;
+    padding: 5px 6px;
     font-size: 0.72rem;
-    justify-content: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .progress-wrap {
+    order: 3;
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    gap: 8px;
+    font-size: 0.72rem;
+    justify-content: space-between;
   }
   .progress-bar {
+    flex: 1;
     height: 6px;
-    min-width: 48px;
+    min-width: 0;
   }
   #progressText {
     white-space: nowrap;
     font-weight: 700;
+    flex-shrink: 0;
   }
   .mobile-audio-toggle {
+    order: 2;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -655,7 +670,14 @@ body.dark .h-master-btn { color: #7ec4b7; }
     min-width: 100px;
   }
   .opacity-ctrl {
-    display: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+  .opacity-ctrl input[type="range"] {
+    flex: 1;
   }
 
   /* Single-Row Scrollable Lesson Pills */

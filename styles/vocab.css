@@ -105,7 +105,9 @@ table.v-table tbody tr.learned-row { background: var(--learned); }
     align-items: center;
     column-gap: 8px;
     row-gap: 3px;
-    background: var(--surface);
+    background: var(--surface-glass, var(--surface));
+    backdrop-filter: blur(calc(var(--card-alpha, 1) * 8px));
+    -webkit-backdrop-filter: blur(calc(var(--card-alpha, 1) * 8px));
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 10px 10px;
