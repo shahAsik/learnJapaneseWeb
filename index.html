@@ -28,6 +28,7 @@
     <button class="level-btn active" id="lvlN5">🇯🇵 JLPT N5 (L1–25)</button>
     <button class="level-btn" id="lvlN4">🌸 JLPT N4 (L26–50)</button>
   </div>
+  <button id="mobileAudioToggle" class="mobile-audio-toggle" type="button" title="অডিও ও সেটিংস">🎛️</button>
   <h1 id="headerTitle">🇯🇵 JLPT N5 Bangla Study Hub — All-in-One Interactive Course</h1>
   <p id="headerSubtitle">Minna no Nihongo Lessons 1–25 • ১,০৫০টি ভোকাবুলারি + ২৫টি গ্রামার পাঠ + ২৫৮টি কানজি + ৭ ধরনের আনলিমিটেড টেস্ট ও মক এক্সাম</p>
   <div class="main-tabs">
@@ -464,6 +465,14 @@
     <div id="testSpecialRunner" class="t-runner" style="display:none;"></div>
   </section>
 </main>
+
+<nav id="mobileBottomNav" class="mobile-bottom-nav" aria-label="Mobile Navigation">
+  <button type="button" class="m-nav-btn active" data-tab="vocab"><span class="m-nav-ic">📚</span><span>Vocab</span></button>
+  <button type="button" class="m-nav-btn" data-tab="grammar"><span class="m-nav-ic">📖</span><span>Gram</span></button>
+  <button type="button" class="m-nav-btn" data-tab="kanji"><span class="m-nav-ic">🈶</span><span>Kanji</span></button>
+  <button type="button" class="m-nav-btn" data-tab="hard"><span class="m-nav-ic">⭐</span><span>Hard<span id="mHardCount"></span></span></button>
+  <button type="button" class="m-nav-btn" data-tab="tests"><span class="m-nav-ic">📝</span><span>Tests</span></button>
+</nav>
 
 <script type="module" src="./src/main.js"></script>
 </body>

@@ -67,6 +67,8 @@ function updateHardBadge() {
   const totalHard = store.hardVocabSet.size + store.hardKanjiSet.size;
   const tab = document.getElementById("tabHard");
   if (tab) tab.textContent = `⭐ Hard (${totalHard})`;
+  const mBadge = document.getElementById("mHardCount");
+  if (mBadge) mBadge.textContent = totalHard ? ` (${totalHard})` : "";
 }
 
 const vocabFeature = createVocabFeature({
@@ -195,6 +197,9 @@ function switchTab(tab) {
   document.getElementById("tabKanji").classList.toggle("active", tab === "kanji");
   document.getElementById("tabHard").classList.toggle("active", tab === "hard");
   document.getElementById("tabTests").classList.toggle("active", tab === "tests");
+  document.querySelectorAll("#mobileBottomNav .m-nav-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.tab === tab);
+  });
 
   document.getElementById("vocabSection").style.display = tab === "vocab" ? "block" : "none";
   document.getElementById("grammarSection").style.display = tab === "grammar" ? "block" : "none";
@@ -406,6 +411,21 @@ function bindGlobalControls() {
       }
     };
   }
+
+  const mToggle = document.getElementById("mobileAudioToggle");
+  const ctrlEl = document.querySelector(".controls");
+  if (mToggle && ctrlEl) {
+    mToggle.onclick = () => {
+      const open = ctrlEl.classList.toggle("mobile-open");
+      mToggle.classList.toggle("active", open);
+    };
+  }
+  document.querySelectorAll("#mobileBottomNav .m-nav-btn").forEach(btn => {
+    btn.onclick = () => {
+      switchTab(btn.dataset.tab);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  });
 
   window.addEventListener("resize", syncStickyOffset);
 }

@@ -545,85 +545,174 @@ body.dark .h-master-btn { color: #7ec4b7; }
   font-family: inherit;
 }
 
+/* Mobile-only Native App Chrome (hidden on desktop) */
+.mobile-audio-toggle { display: none; }
+.mobile-bottom-nav { display: none; }
+
 @media (max-width: 760px) {
   .hide-sm { display: none; }
   .sakura-fg-layer { display: none; }
+  body { padding-bottom: 72px; }
 
+  /* Slim Native-App Top Bar */
   header {
-    margin: 6px 8px 8px;
-    padding: 10px 12px 12px;
-    border-radius: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    text-align: left;
+  }
+  header h1,
+  header p,
+  .main-tabs,
+  #dbStatusBadge,
+  #progressLabel {
+    display: none !important;
   }
   .level-switcher {
-    display: flex;
-    width: 100%;
-    max-width: 340px;
-    margin: 0 auto 8px;
+    display: inline-flex;
+    margin: 0;
+    padding: 3px;
+    flex-shrink: 0;
   }
   .level-btn {
-    flex: 1;
-    padding: 6px 8px;
-    font-size: 0.78rem;
-    white-space: nowrap;
-  }
-  header h1 {
-    font-size: 1.05rem;
-    line-height: 1.32;
-    margin-bottom: 3px;
-  }
-  header p {
-    font-size: 0.75rem;
-    line-height: 1.4;
-  }
-  .main-tabs {
-    gap: 6px;
-    margin-top: 10px;
-  }
-  .main-tab {
-    padding: 6px 10px;
-    font-size: 0.76rem;
-    flex: 1 1 auto;
-    text-align: center;
+    padding: 5px 9px;
+    font-size: 0.74rem;
     white-space: nowrap;
   }
   .progress-wrap {
-    margin-top: 8px;
+    margin: 0;
+    flex: 1;
+    min-width: 0;
     gap: 6px;
-    font-size: 0.74rem;
-    flex-wrap: wrap;
+    font-size: 0.72rem;
     justify-content: center;
   }
   .progress-bar {
-    min-width: 110px;
+    height: 6px;
+    min-width: 48px;
   }
+  #progressText {
+    white-space: nowrap;
+    font-weight: 700;
+  }
+  .mobile-audio-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .mobile-audio-toggle.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-fg);
+  }
+
+  /* Compact Search + Collapsible Audio/Settings Drawer */
   .controls {
     position: static;
-    margin: 0 8px 8px;
+    margin: 8px 10px 6px;
     border-radius: 12px;
     padding: 8px 10px;
   }
   .controls-row {
-    gap: 6px;
+    gap: 8px;
   }
   .ctrl-search-wrap {
     flex: 1 1 100%;
   }
-  .ctrl-group {
+  .controls .ctrl-group {
+    display: none;
     width: 100%;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 6px;
+    padding-top: 6px;
+    border-top: 1px dashed var(--border);
+  }
+  .controls.mobile-open .ctrl-group {
+    display: flex;
   }
   #voiceSelect {
-    flex: 1 1 130px;
-    max-width: 185px;
-    min-width: 110px;
+    flex: 1 1 120px;
+    max-width: 175px;
+    min-width: 100px;
   }
   .opacity-ctrl {
     display: none;
   }
+
+  /* Single-Row Scrollable Lesson Pills */
   .lesson-pills {
-    padding: 4px 8px;
-    gap: 5px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start;
+    padding: 4px 10px 6px;
+    gap: 6px;
+    scrollbar-width: none;
+  }
+  .lesson-pills::-webkit-scrollbar { display: none; }
+  .lesson-pills .pill {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  main {
+    padding: 6px 10px 20px;
+  }
+
+  /* Fixed Native Bottom Navigation Bar */
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.08);
+  }
+  .m-nav-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 4px 2px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+  .m-nav-ic {
+    font-size: 1.1rem;
+    line-height: 1.1;
+  }
+  .m-nav-btn.active {
+    color: var(--accent);
+    background: var(--surface-2);
+    font-weight: 800;
   }
 }
