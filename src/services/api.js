@@ -81,6 +81,14 @@ export const api = {
 
   fetchInteractiveTests: async (level = "N5") => loadStaticJson(`./data/${lvlDir(level)}/passages.json`),
 
+  fetchStories: async (level = "N5") => {
+    try {
+      return await loadStaticJson(`./data/${lvlDir(level)}/stories.json`);
+    } catch {
+      return [];
+    }
+  },
+
   fetchProgress: async (level = "N5") =>
     readLocal(progressKey(level), {
       vocabLearned: [],

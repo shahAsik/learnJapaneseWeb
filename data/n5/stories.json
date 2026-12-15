@@ -1,0 +1,227 @@
+[
+  {
+    "lesson": 1,
+    "title_jp": "あたらしい クラスメート",
+    "title_bn": "নতুন সহপাঠী",
+    "keywords": ["わたし (আমি)", "がくせい (ছাত্র)", "せんせい (শিক্ষক)", "かいしゃいん (কর্মী)", "いしゃ (ডাক্তার)", "びょういん (হাসপাতাল)"],
+    "jp": "みなさん、こんにちは。わたしは ラヒムです。さくらだいがくの がくせいです。あのかたは ワットせんせいです。イギリスじんです。ミラーさんは かいしゃいんです。ワンさんは こうべびょういんの いしゃです。わたしたちは みんな ともだちです。",
+    "romaji": "Minasan, konnichiwa. Watashi wa Rahimu desu. Sakura Daigaku no gakusei desu. Ano kata wa Watto-sensei desu. Igirisu-jin desu. Mirā-san wa kaishain desu. Wan-san wa Kōbe Byōin no isha desu. Watashitachi wa minna tomodachi desu.",
+    "bn": "সবাইকে হ্যালো। আমি রহিম। আমি সাকুরা বিশ্ববিদ্যালয়ের ছাত্র। ওই ভদ্রলোক ওয়াট স্যার, তিনি ব্রিটিশ। মিলার সাহেব কোম্পানি চাকরিজীবী। ওয়াং সাহেব কোবে হাসপাতালের ডাক্তার। আমরা সবাই বন্ধু।"
+  },
+  {
+    "lesson": 2,
+    "title_jp": "きょうしつの わすれもの",
+    "title_bn": "শ্রেণিকক্ষে ফেলে যাওয়া জিনিস",
+    "keywords": ["ほん (বই)", "じしょ (অভিধান)", "かばん (ব্যাগ)", "かぎ (চাবি)", "かさ (ছাতা)", "とけい (ঘড়ি)"],
+    "jp": "きょうしつの つくえの うえに ほんと じしょが あります。「これは あなたの じしょですか」「いいえ、それは ミラーさんの じしょです」。その かばんと かぎは わたしの です。あれは さとうさんの かさです。この とけいは せんせいの です。",
+    "romaji": "Kyōshitsu no tsukue no ue ni hon to jisho ga arimasu. 'Kore wa anata no jisho desu ka.' 'Īe, sore wa Mirā-san no jisho desu.' Sono kaban to kagi wa watashi no desu. Are wa Satō-san no kasa desu. Kono tokei wa sensei no desu.",
+    "bn": "শ্রেণিকক্ষের টেবিলের ওপর একটি বই ও ডিকশনারি আছে। 'এটি কি তোমার ডিকশনারি?' 'না, ওটি মিলার সাহেবের ডিকশনারি।' ওই ব্যাগ ও চাবি আমার। ওইটি সাতো আপার ছাতা। এই ঘড়িটি শিক্ষকের।"
+  },
+  {
+    "lesson": 3,
+    "title_jp": "デパートの たんけん",
+    "title_bn": "ডিপার্টমেন্ট স্টোরে ঘোরাঘুরি",
+    "keywords": ["ここ (এখানে)", "うけつけ (রিসেপশন)", "ちか (বেসমেন্ট)", "くつ (জুতা)", "ネクタイ (টাই)", "いくら (কত)"],
+    "jp": "きょうは おおきい デパートへ きました。ここは １かいの うけつけです。しょくどうは ちか１かいです。くつと ネクタイの うりばは ３かいです。「すみません、この ネクタイは いくらですか」「２,４００えんです」。とても いい ネクタイですね。",
+    "romaji": "Kyō wa ōkii depāto e kimashita. Koko wa ikkai no uketsuke desu. Shokudō wa chika ikkai desu. Kutsu to nekutai no uriba wa sangai desu. 'Sumimasen, kono nekutai wa ikura desu ka.' 'Nisen yonhyaku-en desu.' Totemo ii nekutai desu ne.",
+    "bn": "আজ বড় ডিপার্টমেন্ট স্টোরে এসেছি। এটি প্রথম তলার রিসেপশন। খাবার ক্যান্টিন বেসমেন্ট ১-এ। জুতা ও টাইয়ের বিভাগ তিন তলায়। 'মাফ করবেন, এই টাইটির দাম কত?' '২,৪০০ ইয়েন।' খুব সুন্দর টাই!"
+  },
+  {
+    "lesson": 4,
+    "title_jp": "いそがしい げつようび",
+    "title_bn": "ব্যস্ত সোমবার",
+    "keywords": ["おきます (ওঠা)", "はたらきます (কাজ করা)", "ぎんこう (ব্যাংক)", "ゆうびんきょく (ডাকঘর)", "べんきょうします (পড়া)", "ねます (ঘুমানো)"],
+    "jp": "げつようびの あさ、６じに おきます。ぎんこうは ９じから ３じまで はたらきます。ゆうびんきょくは ５じに おわります。わたしは ばん ８じから １０じまで にほんごを べんきょうします。どようびと にちようびは やすみます。１１じはんに ねます。",
+    "romaji": "Getsuyōbi no asa, roku-ji ni okimasu. Ginkō wa ku-ji kara san-ji made hatarakimasu. Yūbinkyoku wa go-ji ni owarimasu. Watashi wa ban hachi-ji kara jū-ji made Nihongo o benkyō shimasu. Doyōbi to nichiyōbi wa yasumimasu. Jūichi-ji han ni nemasu.",
+    "bn": "সোমবার সকালে ৬টায় উঠি। ব্যাংক সকাল ৯টা থেকে বিকাল ৩টা পর্যন্ত চলে। পোস্ট অফিস ৫টায় বন্ধ হয়। আমি রাতে ৮টা থেকে ১০টা পর্যন্ত জাপানি পড়ি। শনিবার ও রবিবার ছুটি থাকে। ১১:৩০-এ ঘুমাই।"
+  },
+  {
+    "lesson": 5,
+    "title_jp": "ともだちとの たび",
+    "title_bn": "বন্ধুর সাথে ভ্রমণ",
+    "keywords": ["いきます (যাওয়া)", "えき (স্টেশন)", "でんしゃ (ট্রেন)", "ひこうき (বিমান)", "スーパー (সুপারমার্কেট)", "かえります (ফেরা)"],
+    "jp": "せんしゅう、ともだちと でんしゃで きょうとへ いきました。えきまで じてんしゃで いきました。スーパーで おべんとうを かいました。らいねんは ひこうきで ほっかいどうへ いきます。よる ８じに うちへ かえりました。とても たのしかったです。",
+    "romaji": "Senshū, tomodachi to densha de Kyōto e ikimashita. Eki made jitensha de ikimashita. Sūpā de obentō o kaimashita. Rainen wa hikōki de Hokkaidō e ikimasu. Yoru hachi-ji ni uchi e kaerimashita. Totemo tanoshikatta desu.",
+    "bn": "গত সপ্তাহে বন্ধুর সাথে ট্রেনে কিয়োতো গিয়েছিলাম। স্টেশন পর্যন্ত সাইকেলে গেলাম। সুপারমার্কেট থেকে লাঞ্চ বক্স কিনলাম। আগামী বছর বিমানে হোক্কাইদো যাবো। রাত ৮টায় বাসায় ফিরলাম। দারুণ মজা হয়েছে।"
+  },
+  {
+    "lesson": 6,
+    "title_jp": "どようびの ごご",
+    "title_bn": "শনিবারের বিকাল",
+    "keywords": ["たべます (খাওয়া)", "のみます (পান করা)", "みます (দেখা)", "よみます (পড়া)", "かいます (কেনা)", "しゃしん (ছবি)"],
+    "jp": "どようびの あさ、パンを たべて コーヒーを のみました。ごご デパートで あたらしい シャツを かいました。それから、こうえんで しゃしんを とって、ほんを よみました。ばんは ともだちと おもしろい えいがを みました。",
+    "romaji": "Doyōbi no asa, pan o tabete kōhī o nomimashita. Gogo depāto de atarashii shatsu o kaimashita. Sorekara, kōen de shashin o totte, hon o yomimashita. Ban wa tomodachi to omoshiroi eiga o mimashita.",
+    "bn": "শনিবার সকালে রুটি খেয়ে কফি পান করলাম। বিকালে ডিপার্টমেন্ট স্টোর থেকে নতুন শার্ট কিনলাম। তারপর পার্কে ছবি তুলে বই পড়লাম। রাতে বন্ধুর সাথে মজার সিনেমা দেখলাম।"
+  },
+  {
+    "lesson": 7,
+    "title_jp": "にほんごの べんきょうかい",
+    "title_bn": "জাপানি শেখার আসর",
+    "keywords": ["おしえます (শেখানো)", "ならいます (শেখা)", "かします (ধার দেওয়া)", "かります (ধার নেওয়া)", "あげます (দেওয়া)", "もらいます (পাওয়া)"],
+    "jp": "きょう さとうさんに にほんごを ならいました。さとうさんは やさしく おしえて くれました。わたしは じしょを わすれましたから、さとうさんに じしょを かりました。おれいに バングラデシュの おちゃを あげました。さとうさんから かわいい はがきを もらいました。",
+    "romaji": "Kyō Satō-san ni Nihongo o naraimashita. Satō-san wa yasashiku oshiete kuremashita. Watashi wa jisho o wasuremashita kara, Satō-san ni jisho o karimashita. Orei ni Banguradeshu no ocha o agemashita. Satō-san kara kawaii hagaki o moraimashita.",
+    "bn": "আজ সাতো আপার কাছে জাপানি শিখলাম। তিনি খুব যত্ন করে শেখালেন। আমি ডিকশনারি ভুলে এসেছিলাম বলে তাঁর কাছ থেকে ধার নিলাম। কৃতজ্ঞতা হিসেবে তাঁকে বাংলাদেশি চা দিলাম, আর তাঁর কাছ থেকে সুন্দর পোস্টকার্ড পেলাম।"
+  },
+  {
+    "lesson": 8,
+    "title_jp": "しずかな むらと にぎやかな まち",
+    "title_bn": "শান্ত গ্রাম আর প্রাণবন্ত শহর",
+    "keywords": ["きれい (সুন্দর)", "しずか (শান্ত)", "にぎやか (প্রাণবন্ত)", "ゆうめい (বিখ্যাত)", "しんせつ (দয়ালু)", "おいしい (সুস্বাদু)"],
+    "jp": "わたしの ふるさとは しずかで きれいな むらです。でも、ダッカは とても にぎやかな まちです。ダッカに ゆうめいな レストランが あります。そこの カレーは からいですが、とても おいしいです。ひとも みんな しんせつで げんきです。",
+    "romaji": "Watashi no furusato wa shizuka de kirei na mura desu. Demo, Dakka wa totemo nigiyaka na machi desu. Dakka ni yūmei na resutoran ga arimasu. Soko no karē wa karai desu ga, totemo oishii desu. Hito mo minna shinsetsu de genki desu.",
+    "bn": "আমার গ্রামের বাড়ি শান্ত ও সুন্দর। কিন্তু ঢাকা খুব কোলাহলপূর্ণ ও প্রাণবন্ত শহর। ঢাকায় বিখ্যাত রেস্তোরাঁ আছে। সেখানকার কারি ঝাল হলেও দারুণ সুস্বাদু। মানুষজনও সবাই দয়ালু ও প্রাণবন্ত।"
+  },
+  {
+    "lesson": 9,
+    "title_jp": "りょうりと おんがく",
+    "title_bn": "রান্না আর সংগীত",
+    "keywords": ["すき (পছন্দ)", "じょうず (দক্ষ)", "りょうり (রান্না)", "のみもの (পানীয়)", "わかります (বোঝা)", "やくそく (কথা দেওয়া)"],
+    "jp": "あねは りょうりが とても じょうずです。とくべつな ひに おいしい ビリヤニを つくります。わたしは あまい のみものと おんがくが すきです。にほんの うたも すこし わかります。こんしゅうまつ、ともだちと いっしょに うたう やくそくが あります。",
+    "romaji": "Ane wa ryōri ga totemo jōzu desu. Tokubetsu na hi ni oishii biriyani o tsukurimasu. Watashi wa amai nomimono to ongaku ga suki desu. Nihon no uta mo sukoshi wakarimasu. Konshūmatsu, tomodachi to issho ni utau yakusoku ga arimasu.",
+    "bn": "আমার বড় বোন রান্নায় খুব দক্ষ। বিশেষ দিনে তিনি সুস্বাদু বিরিয়ানি রান্না করেন। আমি মিষ্টি পানীয় ও গান ভালোবাসি। জাপানি গানও কিছুটা বুঝি। এই ছুটির দিনে বন্ধুর সাথে গান গাওয়ার কথা আছে।"
+  },
+  {
+    "lesson": 10,
+    "title_jp": "こうえんの あさ",
+    "title_bn": "পার্কের সকাল",
+    "keywords": ["います (আছে - প্রাণী)", "あります (আছে - বস্তু)", "いぬ (কুকুর)", "ねこ (বিড়াল)", "おとこのこ (ছেলে)", "おんなのこ (মেয়ে)"],
+    "jp": "あさの こうえんに いろいろな ひとが います。ベンチの うえに ちいさい ねこが います。きの したに おとこのこと おんなのこが います。しろい いぬも いっしょに あそんで います。こうえんの まえに あたらしい ほんやと きっさてんが あります。",
+    "romaji": "Asa no kōen ni iroiro na hito ga imasu. Benchi no ue ni chiisai neko ga imasu. Ki no shita ni otoko no ko to onna no ko ga imasu. Shiroi inu mo issho ni asonde imasu. Kōen no mae ni atarashii hon'ya to kissaten ga arimasu.",
+    "bn": "সকালের পার্কে নানা রকমের মানুষ আছে। বেঞ্চের ওপর একটি ছোট বিড়াল বসে আছে। গাছের নিচে একটি ছেলে ও একটি মেয়ে আছে, সাথে একটি সাদা কুকুর খেলছে। পার্কের সামনে নতুন বইয়ের দোকান ও ক্যাফে আছে।"
+  },
+  {
+    "lesson": 11,
+    "title_jp": "くだものやでの かいもの",
+    "title_bn": "ফলের দোকানে কেনাকাটা",
+    "keywords": ["ひとつ (১টি)", "ふたつ (২টি)", "みっつ (৩টি)", "よっつ (৪টি)", "かかります (সময়/খরচ লাগা)", "やすみます (ছুটি নেওয়া)"],
+    "jp": "きょうは かいしゃを やすみました。ちかくの みせで りんごを みっつと みかんを よっつ かいました。マンゴーも ふたつ かいました。うちから みせまで あるいて １０ぷん かかります。かぞく ４にんで おいしく たべました。",
+    "romaji": "Kyō wa kaisha o yasumimashita. Chikaku no mise de ringo o mittsu to mikan o yottsu kaimashita. Mangō mo futatsu kaimashita. Uchi kara mise made aruite juppun kakarimasu. Kazoku yonin de oishiku tabemashita.",
+    "bn": "আজ অফিস থেকে ছুটি নিয়েছি। কাছের দোকান থেকে ৩টি আপেল, ৪টি কমলা ও ২টি আম কিনলাম। বাসা থেকে দোকানে হেঁটে যেতে ১০ মিনিট লাগে। পরিবারের ৪ জন মিলে মজা করে খেলাম।"
+  },
+  {
+    "lesson": 12,
+    "title_jp": "はるの おまつり",
+    "title_bn": "বসন্ত উৎসব",
+    "keywords": ["あたたかい (উষ্ণ)", "おおい (অনেক)", "ちかい (কাছে)", "はやい (দ্রুত)", "かんたん (সহজ)", "まつり (উৎসব)"],
+    "jp": "きのう まちで おおきい おまつりが ありました。てんきは あたたかくて、ひとが とても おおかったです。かいじょうは えきから ちかかったですから、あるいて はやく つきました。たべものの ちゅうもんは かんたんでした。ことしの まつりは きょねんより たのしかったです。",
+    "romaji": "Kinō machi de ōkii omatsuri ga arimashita. Tenki wa atatakakute, hito ga totemo ōkatta desu. Kaijō wa eki kara chikakatta desu kara, aruite hayaku tsukimashita. Tabemono no chūmon wa kantan deshita. Kotoshi no matsuri wa kyonen yori tanoshikatta desu.",
+    "bn": "গতকাল শহরে বড় উৎসব ছিল। আবহাওয়া ছিল উষ্ণ আর প্রচুর মানুষের ভিড় ছিল। উৎসবস্থল স্টেশনের কাছে হওয়ায় হেঁটেই দ্রুত পৌঁছে গেলাম। খাবার অর্ডার করা সহজ ছিল। গত বছরের চেয়ে এবারের উৎসব বেশি মজার ছিল।"
+  },
+  {
+    "lesson": 13,
+    "title_jp": "うみへの ひがえり りょこう",
+    "title_bn": "সমুদ্রে এক দিনের ভ্রমণ",
+    "keywords": ["あそびます (খেলা/ঘোরা)", "およぎます (সাঁতার কাটা)", "つかれます (ক্লান্ত হওয়া)", "きっさてん (ক্যাফে)", "てがみ (চিঠি)", "むかえます (এগিয়ে আনা)"],
+    "jp": "にちようび、ともだちを えきまで むかえに いきました。それから、うみへ およぎに いきました。みんなで たのしく あそびましたが、すこし つかれました。かえりに しずかな きっさてんに はいって、つめたい ジュースを のみました。ゆうびんきょくで ははに てがみを だしました。",
+    "romaji": "Nichiyōbi, tomodachi o eki made mukae ni ikimashita. Sorekara, umi e oyogi ni ikimashita. Minna de tanoshiku asobimashita ga, sukoshi tsukaremashita. Kaeri ni shizuka na kissaten ni haitte, tsumetai jūsu o nomimashita. Yūbinkyoku de haha ni tegami o dashimashita.",
+    "bn": "রবিবার বন্ধুকে স্টেশন থেকে আনতে গেলাম। তারপর সমুদ্রে সাঁতার কাটতে গেলাম। সবাই মিলে খুব আনন্দ করলাম কিন্তু একটু ক্লান্ত হয়ে পড়লাম। ফেরার পথে শান্ত ক্যাফেতে ঢুকে ঠান্ডা জুস খেলাম এবং পোস্ট অফিস থেকে মাকে চিঠি পাঠালাম।"
+  },
+  {
+    "lesson": 14,
+    "title_jp": "タクシーでの できごと",
+    "title_bn": "ট্যাক্সির ঘটনা",
+    "keywords": ["いそぎます (তাড়া করা)", "まちます (অপেক্ষা করা)", "まがります (ঘোরা)", "とめます (থামানো)", "あけます (খোলা)", "けします (নেভানো)"],
+    "jp": "あさ ねぼうしましたから、とても いそぎました。へやの でんきを けして、タクシーを まちました。「うんてんしゅさん、つぎの かどを みぎへ まがって ください。あの ぎんこうの まえで とめて ください」。ドアを あけて おりました。なんとか まに あいました！",
+    "romaji": "Asa nebō shimashita kara, totemo isogimashita. Heya no denki o keshite, takushī o machimashita. 'Untenshu-san, tsugi no kado o migi e magatte kudasai. Ano ginkō no mae de tomete kudasai.' Doa o akete orimashita. Nantoka ma ni aimashita!",
+    "bn": "সকালে দেরি করে ঘুম থেকে ওঠায় খুব তাড়াহুড়ো করলাম। ঘরের লাইট বন্ধ করে ট্যাক্সির জন্য অপেক্ষা করলাম। 'ড্রাইভার সাহেব, পরের মোড়ে ডানে ঘুরুন এবং ওই ব্যাংকের সামনে থামান।' দরজা খুলে নেমে পড়লাম—কোনোমতে সময়মতো পৌঁছাতে পারলাম!"
+  },
+  {
+    "lesson": 15,
+    "title_jp": "あたらしい パンやさん",
+    "title_bn": "নতুন বেকারি দোকান",
+    "keywords": ["つくります (তৈরি করা)", "うります (বিক্রি করা)", "すみます (বাস করা)", "つかいます (ব্যবহার করা)", "すわります (বসা)", "しります (জানা)"],
+    "jp": "えきの ちかくに すんでいる ひとが あたらしい パンやさんを ひらきました。まいあさ やきたての パンを つくって うって います。よい こむぎこを つかって いますから、とても おいしいです。みせの なかに すわる せきも あります。みんな その みせを しって います。",
+    "romaji": "Eki no chikaku ni sunde iru hito ga atarashii pan'ya-san o hirakimashita. Maiasa yakitate no pan o tsukutte utte imasu. Yoi komugiko o tsukatte imasu kara, totemo oishii desu. Mise no naka ni suwaru seki mo arimasu. Minna sono mise o shitte imasu.",
+    "bn": "স্টেশনের কাছে থাকা একজন নতুন বেকারি খুলেছেন। প্রতিদিন সকালে তাজা রুটি বানিয়ে বিক্রি করেন। ভালো আটা ব্যবহার করেন বলে দারুণ সুস্বাদু। দোকানের ভেতরে বসার আসনও আছে। সবাই ওই দোকানটি চেনে।"
+  },
+  {
+    "lesson": 16,
+    "title_jp": "だいがくへの つうがく",
+    "title_bn": "বিশ্ববিদ্যালয়ে যাতায়াত",
+    "keywords": ["あびます (গোসল করা)", "のります (চড়া)", "のりかえます (গাড়ি বদলানো)", "おります (নামা)", "いれます (ঢোকানো)", "だします (বের করা)"],
+    "jp": "あさ シャワーを あびてから、うちを でます。まず バスに のって、ちゅうおうえきで でんしゃに のりかえます。だいがくまえで おります。ぎんこうの ATMに カードを いれて、おかねを だしました。きょうも げんきに だいがくへ はいります。",
+    "romaji": "Asa shawā o abite kara, uchi o demasu. Mazu basu ni notte, Chūō Eki de densha ni norikaemasu. Daigakumae de orimasu. Ginkō no ATM ni kādo o irete, okane o dashimashita. Kyō mo genki ni daigaku e hairimasu.",
+    "bn": "সকালে গোসল করে বাসা থেকে বের হই। প্রথমে বাসে চড়ে সেন্ট্রাল স্টেশনে ট্রেন বদলাই এবং ইউনিভার্সিটি গেটে নামি। ব্যাংকের এটিএমে কার্ড ঢুকিয়ে টাকা তুললাম। আজও উদ্যম নিয়ে বিশ্ববিদ্যালয়ে ঢুকছি।"
+  },
+  {
+    "lesson": 17,
+    "title_jp": "レポートの ていしゅつ",
+    "title_bn": "অ্যাসাইনমেন্ট জমা দেওয়া",
+    "keywords": ["おぼえます (মুখস্থ করা)", "わすれます (ভুলে যাওয়া)", "だします (জমা দেওয়া)", "かえします (ফেরত দেওয়া)", "はらいます (পরিশোধ করা)", "ぬぎます (খোলা)"],
+    "jp": "あしたまでに レポートを ださなければ なりません。としょかんの ほんも かえさなければ なりません。きょうは たいせつな たんごを ２０こ おぼえました。パスポートを なくさないで、くつを ぬいで へやへ はいりました。でんきだいも はらいましたから、あんしんです。",
+    "romaji": "Ashita made ni repōto o dasanakereba narimasen. Toshokan no hon mo kaesanakereba narimasen. Kyō wa taisetsu na tango o nijukko oboemashita. Pasupōto o nakusanaide, kutsu o nuide heya e hairimashita. Denkidai mo haraimashita kara, anshin desu.",
+    "bn": "আগামীকালের মধ্যে রিপোর্ট জমা দিতে হবে এবং লাইব্রেরির বইও ফেরত দিতে হবে। আজ ২০টি গুরুত্বপূর্ণ শব্দ মুখস্থ করেছি। পাসপোর্ট না হারিয়ে, জুতা খুলে ঘরে ঢুকলাম। বিদ্যুৎ বিলও পরিশোধ করে ফেলেছি, তাই নিশ্চিন্ত!"
+  },
+  {
+    "lesson": 18,
+    "title_jp": "わたしの とくぎ",
+    "title_bn": "আমার বিশেষ দক্ষতা",
+    "keywords": ["できます (পারা)", "ひきます (বাজানো)", "うたいます (গান গাওয়া)", "あつめます (সংগ্রহ করা)", "うんてんします (চালানো)", "あらいます (ধোয়া)"],
+    "jp": "わたしの いもうとは ピアノを ひく ことが できます。きれいな こえで うたう ことも できます。わたしは くるまを うんてんする ことが できます。しゅみは せかいの きってを あつめる ことです。よる ごはんの あと、いつも さらを あらいます。",
+    "romaji": "Watashi no imōto wa piano o hiku koto ga dekimasu. Kirei na koe de utau koto mo dekimasu. Watashi wa kuruma o unten suru koto ga dekimasu. Shumi wa sekai no kitte o atsumeru koto desu. Yoru gohan no ato, itsumo sara o araimasu.",
+    "bn": "আমার ছোট বোন পিয়ানো বাজাতে এবং সুন্দর গলায় গান গাইতে পারে। আমি গাড়ি চালাতে পারি। আমার শখ হলো পৃথিবীর ডাকটিকিট সংগ্রহ করা। রাতের খাবারের পর আমি সবসময় থালা-বাসন ধুয়ে দিই।"
+  },
+  {
+    "lesson": 19,
+    "title_jp": "やまのぼりの きおく",
+    "title_bn": "পাহাড়ে ওঠার স্মৃতি",
+    "keywords": ["のぼります (আরোহণ করা)", "とまります (থাকা/রাত কাটানো)", "そうじします (পরিষ্কার করা)", "せんたくします (কাপড় ধোয়া)", "れんしゅうします (চর্চা করা)", "ねむい (ঘুম-ঘুম)"],
+    "jp": "きょねん ともだちと たかい やまに のぼった ことが あります。やまの ちかくの ホテルに とまりました。かえってから、くつを そうじしたり、ふくを せんたくしたり しました。まいにち はしる れんしゅうを しますから、あしが つよく なりました。きょうは すこし ねむいです。",
+    "romaji": "Kyonen tomodachi to takai yama ni nobotta koto ga arimasu. Yama no chikaku no hoteru ni tomarimashita. Kaette kara, kutsu o sōji shitari, fuku o sentaku shitari shimashita. Mainichi hashiru renshū o shimasu kara, ashi ga tsuyoku narimashita. Kyō wa sukoshi nemui desu.",
+    "bn": "গত বছর বন্ধুর সাথে উঁচু পাহাড়ে উঠেছিলাম এবং কাছের একটি হোটেলে রাত কাটিয়েছিলাম। ফিরে এসে জুতা পরিষ্কার ও কাপড় ধোয়া ইত্যাদি করলাম। প্রতিদিন দৌড়ানোর চর্চা করি বলে পা শক্তিশালী হয়েছে। আজ একটু ঘুম পাচ্ছে।"
+  },
+  {
+    "lesson": 20,
+    "title_jp": "パソコンの しゅうり",
+    "title_bn": "কম্পিউটার মেরামত",
+    "keywords": ["しらべます (খোঁজা)", "なおします (সঠিক করা)", "しゅうりします (মেরামত করা)", "でんわします (ফোন করা)", "いります (প্রয়োজন হওয়া)", "ぼく (আমি)"],
+    "jp": "きのう ぼくの パソコンが こわれたんだ。ネットで しゅうりの みせを しらべたよ。すぐ みせに でんわして、もって いったんだ。みせの ひとが じょうずに なおして くれたよ。らいげつ にほんへ いくから、ビザも いるんだ。",
+    "romaji": "Kinō boku no pasokon ga kowareta n da. Netto de shūri no mise o shirabeta yo. Sugu mise ni denwa shite, motte itta n da. Mise no hito ga jōzu ni naoshite kureta yo. Raigetsu Nihon e iku kara, biza mo iru n da.",
+    "bn": "গতকাল আমার কম্পিউটারটা নষ্ট হয়ে গিয়েছিল। ইন্টারনেটে মেরামতের দোকান খুঁজলাম। সাথে সাথে ফোন করে নিয়ে গেলাম, আর দোকানের লোকটা দারুণভাবে ঠিক করে দিল। আগামী মাসে জাপান যাবো বলে ভিসাও লাগবে।"
+  },
+  {
+    "lesson": 21,
+    "title_jp": "クリケットの しあい",
+    "title_bn": "ক্রিকেট ম্যাচ",
+    "keywords": ["おもいます (মনে করা)", "かちます (জেতা)", "まけます (হারা)", "やくにたちます (কাজে লাগা)", "むだ (অপচয়)", "おまつり (উৎসব)"],
+    "jp": "きのう スタジアムで クリケットの しあいが ありました。わたしたちの チームが かちました！みんな「すばらしい しあいだった」と いいました。まいにちの れんしゅうは けっして むだでは ないと おもいます。じかんを たいせつに すれば、かならず やくに たちます。",
+    "romaji": "Kinō sutajiamu de kuriketto no shiai ga arimashita. Watashitachi no chīmu ga kachimashita! Minna 'Subarashii shiai datta' to iimashita. Mainichi no renshū wa kesshite muda dewa nai to omoimasu. Jikan o taisetsu ni sureba, kanarazu yaku ni tachimasu.",
+    "bn": "গতকাল স্টেডিয়ামে ক্রিকেট খেলা ছিল। আমাদের দল জিতেছে! সবাই বলল 'অসাধারণ খেলা হয়েছে।' আমার মনে হয় প্রতিদিনের চর্চা কখনো বৃথা যায় না। সময়কে মূল্য দিলে তা অবশ্যই কাজে লাগে।"
+  },
+  {
+    "lesson": 22,
+    "title_jp": "ふゆの ファッション",
+    "title_bn": "শীতের পোশাক",
+    "keywords": ["きます (পরা - জামা)", "はきます (পরা - জুতা/প্যান্ট)", "かぶります (পরা - টুপি)", "かけます (পরা - চশমা)", "コート (কোট)", "セーター (সোয়েটার)"],
+    "jp": "さむい あさ、あたたかい セーターと コートを きました。くろい くつを はいて、ぼうしを かぶりました。めがねを かけて いる ひとが わたしの おじです。おじは ５０ねん まえに この まちで うまれました。とても やさしい ひとです。",
+    "romaji": "Samui asa, atatakai sētā to kōto o kimashita. Kuroi kutsu o haite, bōshi o kaburimashita. Megane o kakete iru hito ga watashi no oji desu. Oji wa gojū-nen mae ni kono machi de umaremashita. Totemo yasashii hito desu.",
+    "bn": "ঠান্ডা সকালে গরম সোয়েটার ও কোট পরলাম। কালো জুতা পরে মাথায় টুপি দিলাম। চশমা পরা ভদ্রলোক আমার চাচা। তিনি ৫০ বছর আগে এই শহরে জন্মেছিলেন। তিনি খুব দয়ালু মানুষ।"
+  },
+  {
+    "lesson": 23,
+    "title_jp": "じどうはんばいきの つかいかた",
+    "title_bn": "ভেন্ডিং মেশিনের ব্যবহার",
+    "keywords": ["ききます (জিজ্ঞাসা করা)", "さわります (স্পর্শ করা)", "でます (বের হওয়া)", "うごきます (চলা)", "あるきます (হাঁটা)", "おつり (ভাঙতি)"],
+    "jp": "えきまで みちを あるいて いる とき、のどが かわきました。じどうはんばいきに おかねを いれて ボタンを おすと、つめたい おちゃと おつりが でました。きかいが うごかない ときは、えきいんに ききます。こわれた ドアに さわっては いけません。",
+    "romaji": "Eki made michi o aruite iru toki, nodo ga kawakimashita. Jidōhanbaiki ni okane o irete botan o osu to, tsumetai ocha to otsuri ga demashita. Kikai ga ugokanai toki wa, ekiin ni kikimasu. Kowareta doa ni sawatte wa ikemasen.",
+    "bn": "স্টেশনের পথে হাঁটার সময় খুব পিপাসা পেল। ভেন্ডিং মেশিনে টাকা দিয়ে বাটন চাপতেই ঠান্ডা চা ও ভাঙতি টাকা বেরিয়ে এল। মেশিন না চললে স্টেশন কর্মীকে জিজ্ঞাসা করি। ভাঙা দরজায় হাত দেওয়া নিষেধ।"
+  },
+  {
+    "lesson": 24,
+    "title_jp": "ダッカの まちあんない",
+    "title_bn": "ঢাকা শহর ঘুরিয়ে দেখানো",
+    "keywords": ["あんないします (ঘুরিয়ে দেখানো)", "しょうかいします (পরিচয় করানো)", "せつめいします (ব্যাখ্যা করা)", "つれていきます (নিয়ে যাওয়া)", "おくります (পৌঁছে দেওয়া)", "いれます (চা/কফি বানানো)"],
+    "jp": "にほんの ともだちが ダッカへ きました。わたしは ともだちを ふるい おしろへ つれて いって、れきしを せつめいして あげました。かぞくを しょうかいしたら、ははが おいしい チャイを いれて くれました。よる ホテルまで くるまで おくって あげました。",
+    "romaji": "Nihon no tomodachi ga Dakka e kimashita. Watashi wa tomodachi o furui oshiro e tsurete itte, rekishi o setsumei shite agemashita. Kazoku o shōkai shitara, haha ga oishii chai o irete kuremashita. Yoru hoteru made kuruma de okutte agemashita.",
+    "bn": "জাপানি বন্ধু ঢাকায় এসেছে। আমি তাকে লালবাগ কেল্লায় নিয়ে গিয়ে ইতিহাস বুঝিয়ে দিলাম। পরিবারের সাথে পরিচয় করিয়ে দিতেই মা সুস্বাদু চা বানিয়ে দিলেন। রাতে তাকে গাড়িতে করে হোটেলে পৌঁছে দিলাম।"
+  },
+  {
+    "lesson": 25,
+    "title_jp": "あたらしい チャンス",
+    "title_bn": "নতুন সুযোগ",
+    "keywords": ["かんがえます (চিন্তা করা)", "つきます (পৌঁছানো)", "りゅうがくします (বিদেশে পড়া)", "いなか (গ্রাম)", "グループ (দল)", "チャンス (সুযোগ)"],
+    "jp": "しょうらいの ことを よく かんがえて います。もし いい チャンスが あったら、にほんへ りゅうがくしたいです。グループで いっしょに べんきょうしたら、むずかしい ことも たのしく なります。えきに ついたら れんらくします。としを とっても、しずかな いなかで ほんを よみながら くらしたいです。",
+    "romaji": "Shōrai no koto o yoku kangaete imasu. Moshi ii chansu ga attara, Nihon e ryūgaku shitai desu. Gurūpu de issho ni benkyō shitara, muzukashii koto mo tanoshiku narimasu. Eki ni tsuitara renraku shimasu. Toshi o totte mo, shizuka na inaka de hon o yominagara kurashitai desu.",
+    "bn": "ভবিষ্যৎ নিয়ে অনেক ভাবছি। ভালো সুযোগ পেলে জাপানে উচ্চশিক্ষার জন্য যেতে চাই। দলবেঁধে একসাথে পড়লে কঠিন বিষয়ও মজার হয়ে ওঠে। স্টেশনে পৌঁছালেই জানাবো। বয়স হলেও শান্ত গ্রামে বই পড়তে পড়তে জীবন কাটাতে চাই।"
+  }
+]

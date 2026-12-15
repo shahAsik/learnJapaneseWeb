@@ -13,6 +13,7 @@ const data = {
   kanji: [],
   grammar: {},
   grammarTests: [],
+  stories: [],
   interactive: { passages: [], cloze: [], scrambles: [] }
 };
 
@@ -73,6 +74,7 @@ function updateHardBadge() {
 
 const vocabFeature = createVocabFeature({
   getVocab: () => data.vocab,
+  getStories: () => data.stories,
   getState,
   onProgressChange: updateProgress,
   onHardChange: updateHardBadge
@@ -237,17 +239,19 @@ async function loadLevel(level) {
   vocabFeature.resetFlashcardIndex();
   kanjiFeature.resetFlashcardIndex();
 
-  const [vocab, kanji, grammar, grammarTests, interactive] = await Promise.all([
+  const [vocab, kanji, grammar, grammarTests, interactive, stories] = await Promise.all([
     api.fetchVocab(level),
     api.fetchKanji(level),
     api.fetchGrammar(level),
     api.fetchGrammarTests(level),
-    api.fetchInteractiveTests(level)
+    api.fetchInteractiveTests(level),
+    api.fetchStories(level)
   ]);
   data.vocab = vocab;
   data.kanji = kanji;
   data.grammar = grammar;
   data.grammarTests = grammarTests;
+  data.stories = stories;
   data.interactive = interactive;
 
   await hydrateProgressFromServer(level);

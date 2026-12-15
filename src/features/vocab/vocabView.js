@@ -2,7 +2,7 @@ import { escapeHtml } from "../../utils/helpers.js";
 import { speakText, cancelSpeech } from "../../services/speech.js";
 import { store, saveVocabLearned, saveVocabHard } from "../../services/storage.js";
 
-export function createVocabFeature({ getVocab, getState, onProgressChange, onHardChange }) {
+export function createVocabFeature({ getVocab, getStories, getState, onProgressChange, onHardChange }) {
   let fcIndex = 0;
   let autoPlaying = false;
   let autoIdx = 0;
@@ -184,6 +184,47 @@ export function createVocabFeature({ getVocab, getState, onProgressChange, onHar
       frag.appendChild(tr);
     });
     tbody.appendChild(frag);
+    renderChapterStory(currentLesson);
+  }
+
+  function renderChapterStory(currentLesson) {
+    const box = document.getElementById("vocabStoryBox");
+    if (!box) return;
+    if (!currentLesson || currentLesson === 0) {
+      box.innerHTML = `<div class="v-story-hint">📖 যেকোনো একটি Lesson সিলেক্ট করলে সেই অধ্যায়ের ভোকাবুলারি দিয়ে তৈরি জাপানি গল্প (Romaji ও বাংলা অর্থসহ) নিচে দেখা যাবে।</div>`;
+      return;
+    }
+    const stories = typeof getStories === "function" ? getStories() : [];
+    const story = stories.find(s => Number(s.lesson) === Number(currentLesson));
+    if (!story) {
+      box.innerHTML = "";
+      return;
+    }
+    const chips = (story.keywords || [])
+      .map(k => `<span class="v-story-chip">${escapeHtml(k)}</span>`)
+      .join("");
+    box.innerHTML = `
+      <div class="v-story-card">
+        <div class="v-story-head">
+          <div>
+            <div class="v-story-badge">📖 Lesson ${story.lesson} — Vocabulary Story</div>
+            <h3 class="v-story-title">${escapeHtml(story.title_jp)} <span class="v-story-title-bn">(${escapeHtml(story.title_bn)})</span></h3>
+          </div>
+          <button type="button" class="primary v-story-play" id="vocabStoryPlayBtn">🔊 গল্প শুনুন</button>
+        </div>
+        ${chips ? `<div class="v-story-chips">${chips}</div>` : ""}
+        <p class="v-story-jp">${escapeHtml(story.jp)}</p>
+        <p class="v-story-romaji">${escapeHtml(story.romaji)}</p>
+        <p class="v-story-bn"><strong>বাংলা অর্থ:</strong> ${escapeHtml(story.bn)}</p>
+      </div>
+    `;
+    const playBtn = document.getElementById("vocabStoryPlayBtn");
+    if (playBtn) {
+      playBtn.onclick = () => {
+        stopAutoPlay();
+        speakText(story.jp);
+      };
+    }
   }
 
   function bindEvents() {
