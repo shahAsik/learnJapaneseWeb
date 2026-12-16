@@ -199,31 +199,72 @@ table.v-table tbody tr.learned-row { background: var(--learned); }
   color: var(--text);
   font-weight: 600;
 }
-.v-story-jp {
-  font-family: 'Yu Gothic', 'Meiryo', sans-serif;
-  font-size: 1.05rem;
-  line-height: 1.85;
-  margin: 8px 0;
-  color: var(--text);
-  font-weight: 500;
+.v-story-cols-wrap {
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background: var(--surface);
 }
-.v-story-romaji {
+.v-story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(190px, 1fr));
+  min-width: 570px;
+}
+.v-story-grid-head {
+  background: var(--thead-bg, var(--accent));
+  color: var(--thead-fg, #fff);
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+.v-story-grid-head > div {
+  padding: 9px 12px;
+  border-right: 1px solid rgba(255, 255, 255, 0.22);
+}
+.v-story-grid-head > div:last-child { border-right: none; }
+.v-story-grid-row {
+  border-top: 1px solid var(--border);
+}
+.v-story-grid-row:nth-child(even) {
+  background: var(--surface-soft, var(--surface-2));
+}
+.v-story-grid-row > div {
+  padding: 10px 12px;
+  border-right: 1px solid var(--border);
+  line-height: 1.75;
+  vertical-align: top;
+}
+.v-story-grid-row > div:last-child { border-right: none; }
+.v-story-col-jp {
+  font-family: 'Yu Gothic', 'Meiryo', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.v-story-col-jp[data-sent-tts] {
+  cursor: pointer;
+}
+.v-story-col-jp[data-sent-tts]:hover {
+  color: var(--accent);
+}
+.v-story-col-ro {
   font-size: 0.86rem;
-  line-height: 1.65;
   color: var(--romaji);
   font-style: italic;
-  margin: 6px 0 10px;
 }
-.v-story-bn {
-  font-size: 0.92rem;
-  line-height: 1.7;
-  padding: 10px 12px;
-  border-radius: 10px;
-  background: var(--surface-2);
+.v-story-col-bn {
+  font-size: 0.9rem;
   color: var(--text);
-  margin: 0;
 }
 @media (max-width: 760px) {
-  .v-story-card { padding: 12px 13px; }
-  .v-story-jp { font-size: 0.98rem; }
+  .v-story-card { padding: 12px 10px; }
+  .v-story-grid {
+    grid-template-columns: repeat(3, minmax(150px, 1fr));
+    min-width: 450px;
+  }
+  .v-story-grid-row > div { padding: 8px 9px; line-height: 1.65; }
+  .v-story-col-jp { font-size: 0.88rem; }
+  .v-story-col-ro { font-size: 0.78rem; }
+  .v-story-col-bn { font-size: 0.82rem; }
 }

@@ -187,6 +187,10 @@ export function createVocabFeature({ getVocab, getStories, getState, onProgressC
     renderChapterStory(currentLesson);
   }
 
+  function splitStorySentences(text, regex) {
+    return (String(text || "").match(regex) || []).map(s => s.trim()).filter(Boolean);
+  }
+
   function renderChapterStory(currentLesson) {
     const box = document.getElementById("vocabStoryBox");
     if (!box) return;
@@ -203,6 +207,48 @@ export function createVocabFeature({ getVocab, getStories, getState, onProgressC
     const chips = (story.keywords || [])
       .map(k => `<span class="v-story-chip">${escapeHtml(k)}</span>`)
       .join("");
+
+    const jpList = splitStorySentences(story.jp, /[^。！？]+(?:[。！？]+[」』”]?|$)/g);
+    const roList = splitStorySentences(story.romaji, /[^.!?]+(?:[.!?]+['"”’]?|$)/g);
+    const bnList = splitStorySentences(story.bn, /[^।!?]+(?:[।!?]+['"”’]?|$)/g);
+
+    const isExactMatch = jpList.length > 0 && jpList.length === roList.length && roList.length === bnList.length;
+    let bodyHtml = "";
+
+    if (isExactMatch) {
+      bodyHtml = `
+        <div class="v-story-cols-wrap">
+          <div class="v-story-grid v-story-grid-head">
+            <div>🇯🇵 Japanese</div>
+            <div>🔤 Romaji</div>
+            <div>🇧🇩 বাংলা অর্থ</div>
+          </div>
+          ${jpList.map((jpLine, idx) => `
+            <div class="v-story-grid v-story-grid-row">
+              <div class="v-story-col-jp" data-sent-tts="${escapeHtml(jpLine)}" title="এই বাক্যটি শুনুন">${escapeHtml(jpLine)}</div>
+              <div class="v-story-col-ro">${escapeHtml(roList[idx])}</div>
+              <div class="v-story-col-bn">${escapeHtml(bnList[idx])}</div>
+            </div>
+          `).join("")}
+        </div>
+      `;
+    } else {
+      bodyHtml = `
+        <div class="v-story-cols-wrap">
+          <div class="v-story-grid v-story-grid-head">
+            <div>🇯🇵 Japanese</div>
+            <div>🔤 Romaji</div>
+            <div>🇧🇩 বাংলা অর্থ</div>
+          </div>
+          <div class="v-story-grid v-story-grid-row v-story-grid-full">
+            <div class="v-story-col-jp">${escapeHtml(story.jp)}</div>
+            <div class="v-story-col-ro">${escapeHtml(story.romaji)}</div>
+            <div class="v-story-col-bn">${escapeHtml(story.bn)}</div>
+          </div>
+        </div>
+      `;
+    }
+
     box.innerHTML = `
       <div class="v-story-card">
         <div class="v-story-head">
@@ -213,9 +259,7 @@ export function createVocabFeature({ getVocab, getStories, getState, onProgressC
           <button type="button" class="primary v-story-play" id="vocabStoryPlayBtn">🔊 গল্প শুনুন</button>
         </div>
         ${chips ? `<div class="v-story-chips">${chips}</div>` : ""}
-        <p class="v-story-jp">${escapeHtml(story.jp)}</p>
-        <p class="v-story-romaji">${escapeHtml(story.romaji)}</p>
-        <p class="v-story-bn"><strong>বাংলা অর্থ:</strong> ${escapeHtml(story.bn)}</p>
+        ${bodyHtml}
       </div>
     `;
     const playBtn = document.getElementById("vocabStoryPlayBtn");
@@ -225,6 +269,12 @@ export function createVocabFeature({ getVocab, getStories, getState, onProgressC
         speakText(story.jp);
       };
     }
+    box.querySelectorAll("[data-sent-tts]").forEach(el => {
+      el.onclick = () => {
+        stopAutoPlay();
+        speakText(el.getAttribute("data-sent-tts"));
+      };
+    });
   }
 
   function bindEvents() {
