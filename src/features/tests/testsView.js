@@ -41,13 +41,14 @@ export function createTestsFeature({ getData, getActiveTab, onStopAutoPlay }) {
     const isN3 = level === "N3";
     const isN4 = level === "N4";
     const start = isN3 ? 51 : isN4 ? 26 : 1;
-    const end = isN3 ? 62 : isN4 ? 50 : 25;
+    const end = isN3 ? 74 : isN4 ? 50 : 25;
     const groups = isN3
       ? [
-          ["all", "সব পাঠ (Lessons 51–62)"],
-          ["51-54", "Lessons 51–54 (～について, ～ことにする, ～おかげで/せいで)"],
-          ["55-58", "Lessons 55–58 (～ほど, ～としたら, ～らしい/にちがいない, ～わりに)"],
-          ["59-62", "Lessons 59–62 (～最中に/たとたん, ～にとって, 使役受身, Advanced Keigo)"]
+          ["all", "সব পাঠ (Lessons 51–74)"],
+          ["51-56", "Lessons 51–56 (Chukyu I Part 1)"],
+          ["57-62", "Lessons 57–62 (Chukyu I Part 2)"],
+          ["63-68", "Lessons 63–68 (Chukyu II Part 1)"],
+          ["69-74", "Lessons 69–74 (Chukyu II Part 2)"]
         ]
       : isN4
       ? [
