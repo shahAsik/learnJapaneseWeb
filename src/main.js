@@ -17,8 +17,9 @@ const data = {
   interactive: { passages: [], cloze: [], scrambles: [] }
 };
 
+const savedLvl = localStorage.getItem("jlpt_active_level");
 const state = {
-  level: localStorage.getItem("jlpt_active_level") === "N4" ? "N4" : "N5",
+  level: savedLvl === "N3" ? "N3" : savedLvl === "N4" ? "N4" : "N5",
   activeTab: "vocab",
   currentLesson: 1,
   currentGrammarKey: "1",
@@ -47,20 +48,28 @@ function updateProgress() {
 }
 
 function updateLevelHeaderUI() {
+  const isN3 = state.level === "N3";
   const isN4 = state.level === "N4";
-  document.getElementById("lvlN5").classList.toggle("active", !isN4);
+  document.getElementById("lvlN5").classList.toggle("active", !isN4 && !isN3);
   document.getElementById("lvlN4").classList.toggle("active", isN4);
+  const lvlN3El = document.getElementById("lvlN3");
+  if (lvlN3El) lvlN3El.classList.toggle("active", isN3);
   document.getElementById("appHeader").classList.toggle("level-n4", isN4);
+  document.getElementById("appHeader").classList.toggle("level-n3", isN3);
 
-  document.getElementById("headerTitle").textContent = isN4
+  document.getElementById("headerTitle").textContent = isN3
+    ? "🍁 JLPT N3 Bangla Study Hub — Minna no Nihongo Chukyu I"
+    : isN4
     ? "🌸 JLPT N4 Bangla Study Hub — Minna no Nihongo II"
     : "🇯🇵 JLPT N5 Bangla Study Hub — Minna no Nihongo I";
-  document.getElementById("headerSubtitle").textContent = isN4
+  document.getElementById("headerSubtitle").textContent = isN3
+    ? `Minna no Nihongo Chukyu I (Lessons 51–62) • ${data.vocab.length}টি N3 ভোকাবুলারি + ১২টি গ্রামার পাঠ + ${data.kanji.length}টি N3 কানজি + ${data.grammarTests.length}টি গ্রামার টেস্ট ও গল্প`
+    : isN4
     ? `Minna no Nihongo II (Lessons 26–50) • ${data.vocab.length}টি N4 ভোকাবুলারি + ২৫টি গ্রামার পাঠ + ${data.kanji.length}টি N4 কানজি + ${data.grammarTests.length}টি গ্রামার টেস্ট ও মক এক্সাম`
     : `Minna no Nihongo I (Lessons 1–25) • ${data.vocab.length}টি N5 ভোকাবুলারি + ২৫টি গ্রামার পাঠ + ${data.kanji.length}টি N5 কানজি + ${data.grammarTests.length}টি গ্রামার টেস্ট ও মক এক্সাম`;
 
   document.getElementById("tabVocab").textContent = `📚 Vocabulary (${data.vocab.length})`;
-  document.getElementById("tabGrammar").textContent = isN4 ? "📖 Grammar (পাঠ ২৬–৫০)" : "📖 Grammar (পাঠ ১–২৫)";
+  document.getElementById("tabGrammar").textContent = isN3 ? "📖 Grammar (পাঠ ৫১–৬২)" : isN4 ? "📖 Grammar (পাঠ ২৬–৫০)" : "📖 Grammar (পাঠ ১–২৫)";
   document.getElementById("tabKanji").textContent = `🈶 Kanji (${data.kanji.length})`;
 }
 
@@ -125,8 +134,8 @@ const grammarFeature = createGrammarFeature({
 function buildLessonPills() {
   const box = document.getElementById("lessonPills");
   box.innerHTML = "";
-  const start = state.level === "N4" ? 26 : 1;
-  const end = state.level === "N4" ? 50 : 25;
+  const start = state.level === "N3" ? 51 : state.level === "N4" ? 26 : 1;
+  const end = state.level === "N3" ? 62 : state.level === "N4" ? 50 : 25;
 
   if (state.activeTab === "vocab") {
     const makePill = (label, val) => {
@@ -230,7 +239,7 @@ async function loadLevel(level) {
   state.level = level;
   localStorage.setItem("jlpt_active_level", level);
 
-  const firstLesson = level === "N4" ? 26 : 1;
+  const firstLesson = level === "N3" ? 51 : level === "N4" ? 26 : 1;
   state.currentLesson = firstLesson;
   state.currentGrammarKey = String(firstLesson);
   state.currentKanjiFilter = "all";
@@ -276,6 +285,12 @@ function bindGlobalControls() {
   document.getElementById("lvlN4").onclick = () => {
     if (state.level !== "N4") loadLevel("N4");
   };
+  const lvlN3Btn = document.getElementById("lvlN3");
+  if (lvlN3Btn) {
+    lvlN3Btn.onclick = () => {
+      if (state.level !== "N3") loadLevel("N3");
+    };
+  }
 
   document.getElementById("tabVocab").onclick = () => switchTab("vocab");
   document.getElementById("tabGrammar").onclick = () => switchTab("grammar");
@@ -380,7 +395,7 @@ function bindGlobalControls() {
   if (openAdd && addBox && saveAdd) {
     openAdd.onclick = () => {
       addBox.style.display = addBox.style.display === "none" ? "block" : "none";
-      document.getElementById("awLesson").value = state.currentLesson || (state.level === "N4" ? 26 : 1);
+      document.getElementById("awLesson").value = state.currentLesson || (state.level === "N3" ? 51 : state.level === "N4" ? 26 : 1);
       document.getElementById("awStatus").textContent = "";
     };
     closeAdd.onclick = () => { addBox.style.display = "none"; };
@@ -388,7 +403,7 @@ function bindGlobalControls() {
       const status = document.getElementById("awStatus");
       const payload = {
         level: state.level,
-        lesson: parseInt(document.getElementById("awLesson").value, 10) || (state.level === "N4" ? 26 : 1),
+        lesson: parseInt(document.getElementById("awLesson").value, 10) || (state.level === "N3" ? 51 : state.level === "N4" ? 26 : 1),
         jp: document.getElementById("awJp").value.trim(),
         romaji: document.getElementById("awRomaji").value.trim(),
         bn_pron: document.getElementById("awBnPron").value.trim(),

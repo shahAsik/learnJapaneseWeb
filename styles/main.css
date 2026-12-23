@@ -183,6 +183,24 @@ header.level-n4 .main-tab.active {
   border-color: #8e3b77;
   color: #ffffff;
 }
+header.level-n3 {
+  border-color: #c7d2fe;
+}
+header.level-n3 .level-btn.active,
+header.level-n3 .main-tab.active {
+  background: #3730a3;
+  border-color: #3730a3;
+  color: #ffffff;
+}
+body.dark header.level-n3 {
+  border-color: #6366f1;
+}
+body.dark header.level-n3 .level-btn.active,
+body.dark header.level-n3 .main-tab.active {
+  background: #818cf8;
+  border-color: #818cf8;
+  color: #0f172a;
+}
 .level-switcher {
   display: inline-flex;
   background: var(--surface-2);

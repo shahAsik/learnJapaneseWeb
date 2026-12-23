@@ -3,7 +3,7 @@ import { api } from "./api.js";
 let activeLevel = "N5";
 
 function keysFor(level) {
-  const p = level === "N4" ? "n4" : "n5";
+  const p = level === "N3" ? "n3" : level === "N4" ? "n4" : "n5";
   return {
     vocab: `${p}_vocab_learned_v1`,
     kanji: `${p}_kanji_learned_v1`,

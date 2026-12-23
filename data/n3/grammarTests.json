@@ -1,0 +1,614 @@
+[
+  {
+    "id": 3001,
+    "lesson": 51,
+    "cat": "grammar",
+    "q_jp": "日本の 文化（　）調べています。",
+    "q_romaji": "Nihon no bunka ( ) shirabete imasu.",
+    "q_bn": "আমি জাপানের সংস্কৃতি সম্পর্কে গবেষণা করছি।",
+    "options": [
+      "について (ni tsuite)",
+      "によって (ni yotte)",
+      "に対して (ni taishite)",
+      "にとって (ni totte)"
+    ],
+    "ans": 0,
+    "exp": "কোনো বিষয় সম্পর্কে (about) গবেষণা বা আলোচনা বোঝাতে ～について বসে।",
+    "tts": "日本の文化について調べています"
+  },
+  {
+    "id": 3002,
+    "lesson": 51,
+    "cat": "grammar",
+    "q_jp": "国（　）食事の マナーが 違います。",
+    "q_romaji": "Kuni ( ) shokuji no manā ga chigaimasu.",
+    "q_bn": "দেশভেদে খাবারের আদবকেতা ভিন্ন হয়।",
+    "options": [
+      "について (ni tsuite)",
+      "によって (ni yotte)",
+      "として (to shite)",
+      "おかげで (okage de)"
+    ],
+    "ans": 1,
+    "exp": "ব্যক্তি, দেশ বা পরিস্থিতিভেদে ভিন্নতা বোঝাতে Noun + によって 違います বসে।",
+    "tts": "国によって食事のマナーが違います"
+  },
+  {
+    "id": 3003,
+    "lesson": 51,
+    "cat": "grammar",
+    "q_jp": "店員は お客様（　）丁寧に 話しました。",
+    "q_romaji": "Ten'in wa okyakusama ( ) teinei ni hanashimashita.",
+    "q_bn": "দোকানদার গ্রাহকের প্রতি বিনয়ের সাথে কথা বললেন।",
+    "options": [
+      "について (ni tsuite)",
+      "によって (ni yotte)",
+      "に対して (ni taishite)",
+      "を通じて (o tsūjite)"
+    ],
+    "ans": 2,
+    "exp": "কারো প্রতি মনোভাব বা আচরণ বোঝাতে Noun + に対して বসে।",
+    "tts": "店員はお客様に対して丁寧に話しました"
+  },
+  {
+    "id": 3004,
+    "lesson": 52,
+    "cat": "grammar",
+    "q_jp": "健康の ために 毎朝 走る（　）しました。",
+    "q_romaji": "Kenkō no tame ni maiasa hashiru ( ) shimashita.",
+    "q_bn": "স্বাস্থ্যের জন্য প্রতিদিন সকালে দৌড়ানোর সিদ্ধান্ত নিয়েছি।",
+    "options": [
+      "ことに (koto ni)",
+      "ように (yō ni)",
+      "ものに (mono ni)",
+      "わけに (wake ni)"
+    ],
+    "ans": 0,
+    "exp": "নিজের ইচ্ছায় কোনো সিদ্ধান্ত নেওয়া বোঝাতে V Dict + ことにする বসে।",
+    "tts": "健康のために毎朝走ることにしました"
+  },
+  {
+    "id": 3005,
+    "lesson": 52,
+    "cat": "grammar",
+    "q_jp": "来月から 大阪で 働く（　）なりました。",
+    "q_romaji": "Raigetsu kara Ōsaka de hataraku ( ) narimashita.",
+    "q_bn": "আগামী মাস থেকে ওসাকায় কাজ করা ঠিক হয়েছে (কোম্পানির সিদ্ধান্ত)।",
+    "options": [
+      "ように (yō ni)",
+      "ことに (koto ni)",
+      "ほどに (hodo ni)",
+      "ために (tame ni)"
+    ],
+    "ans": 1,
+    "exp": "কোম্পানি বা বাইরের সিদ্ধান্তে কিছু নির্ধারিত হলে V Dict + ことになる বসে।",
+    "tts": "来月から大阪で働くことになりました"
+  },
+  {
+    "id": 3006,
+    "lesson": 52,
+    "cat": "grammar",
+    "q_jp": "すみませんが、この 漢字の 読み方を 教えて（　）。",
+    "q_romaji": "Sumimasen ga, kono kanji no yomikata o oshiete ( ).",
+    "q_bn": "ক্ষমা করবেন, এই কানজির পড়াটা একটু বলে দেবেন কি?",
+    "options": [
+      "いただけませんか (itadakemasen ka)",
+      "あげませんか (agemasen ka)",
+      "おきませんか (okimasen ka)",
+      "しまいませんか (shimaimasen ka)"
+    ],
+    "ans": 0,
+    "exp": "অতিবিনয়ী অনুরোধ জানাতে V て-form + いただけませんか ব্যবহৃত হয়।",
+    "tts": "すみませんが、この漢字の読み方を教えていただけませんか"
+  },
+  {
+    "id": 3007,
+    "lesson": 53,
+    "cat": "grammar",
+    "q_jp": "先生の（　）試験に 合格できました。",
+    "q_romaji": "Sensei no ( ) shiken ni gōkaku dekimashita.",
+    "q_bn": "শিক্ষকের বদৌলতে পরীক্ষায় পাস করতে পেরেছি।",
+    "options": [
+      "せいで (sei de)",
+      "わりに (wari ni)",
+      "おかげで (okage de)",
+      "ついでに (tsuide ni)"
+    ],
+    "ans": 2,
+    "exp": "ইতিবাচক ফলাফলের কারণ বা কৃতজ্ঞতা বোঝাতে Noun の + おかげで বসে।",
+    "tts": "先生のおかげで試験に合格できました"
+  },
+  {
+    "id": 3008,
+    "lesson": 53,
+    "cat": "grammar",
+    "q_jp": "寝不足の（　）頭が 痛いです。",
+    "q_romaji": "Nebusoku no ( ) atama ga itai desu.",
+    "q_bn": "ঘুমের অভাবের কারণে মাথা ব্যথা করছে।",
+    "options": [
+      "おかげで (okage de)",
+      "せいで (sei de)",
+      "ために (tame ni)",
+      "うちに (uchi ni)"
+    ],
+    "ans": 1,
+    "exp": "খারাপ বা অনাকাঙ্ক্ষিত ফলের কারণ বোঝাতে Noun の + せいで বসে।",
+    "tts": "寝不足のせいで頭が痛いです"
+  },
+  {
+    "id": 3009,
+    "lesson": 53,
+    "cat": "grammar",
+    "q_jp": "甘い 物が 嫌いな（　）が、今は 食べたくない。",
+    "q_romaji": "Amai mono ga kirai na ( ) ga, ima wa tabetakunai.",
+    "q_bn": "মিষ্টি যে অপছন্দ করি তা নয়, তবে এখন খেতে চাইছি না।",
+    "options": [
+      "わけではない (wake de wa nai)",
+      "わけにはいかない (wake ni wa ikanai)",
+      "にちがいない (ni chigai nai)",
+      "はずがない (hazu ga nai)"
+    ],
+    "ans": 0,
+    "exp": "'এমনটা নয় যে...' (আংশিক অস্বীকার) বোঝাতে ～わけではない বসে।",
+    "tts": "甘い物が嫌いなわけではないが、今は食べたくない"
+  },
+  {
+    "id": 3010,
+    "lesson": 54,
+    "cat": "grammar",
+    "q_jp": "最近、日本語が 少しずつ わかるように なって（　）。",
+    "q_romaji": "Saikin, Nihongo ga sukoshizutsu wakaru yō ni natte ( ).",
+    "q_bn": "ইদানীং জাপানি একটু একটু করে বুঝতে শুরু করেছি।",
+    "options": [
+      "いきました (ikimashita)",
+      "きました (kimashita)",
+      "おきました (okimashita)",
+      "ありました (arimashita)"
+    ],
+    "ans": 1,
+    "exp": "অতীত থেকে বর্তমান পর্যন্ত ক্রমশ পরিবর্তন বোঝাতে ～てくる (きました) বসে।",
+    "tts": "最近、日本語が少しずつわかるようになってきました"
+  },
+  {
+    "id": 3011,
+    "lesson": 54,
+    "cat": "grammar",
+    "q_jp": "弟は 勉強しないで ゲームをして（　）いる。",
+    "q_romaji": "Otōto wa benkyō shinaide gēmu o shite ( ) iru.",
+    "q_bn": "ছোট ভাই পড়াশোনা না করে শুধু গেম খেলেই যাচ্ছে।",
+    "options": [
+      "ほど (hodo)",
+      "くらい (kurai)",
+      "ばかり (bakari)",
+      "うちに (uchi ni)"
+    ],
+    "ans": 2,
+    "exp": "একই কাজ বারবার বা শুধুই করা বোঝাতে V て-form + ばかりいる বসে।",
+    "tts": "弟は勉強しないでゲームをしてばかりいる"
+  },
+  {
+    "id": 3012,
+    "lesson": 54,
+    "cat": "grammar",
+    "q_jp": "料理が 温かい（　）食べてください。",
+    "q_romaji": "Ryōri ga atatakai ( ) tabete kudasai.",
+    "q_bn": "খাবার গরম থাকতে থাকতেই খেয়ে নিন।",
+    "options": [
+      "うちに (uchi ni)",
+      "とたんに (totan ni)",
+      "ついでに (tsuide ni)",
+      "最中に (saichū ni)"
+    ],
+    "ans": 0,
+    "exp": "কোনো অবস্থা বদলে যাওয়ার আগেই কাজ করা বোঝাতে Adj + うちに বসে।",
+    "tts": "料理が温かいうちに食べてください"
+  },
+  {
+    "id": 3013,
+    "lesson": 55,
+    "cat": "grammar",
+    "q_jp": "涙が 出る（　）嬉しかったです。",
+    "q_romaji": "Namida ga deru ( ) ureshikatta desu.",
+    "q_bn": "চোখে পানি আসার মতো (এতটাই) আনন্দিত হয়েছিলাম।",
+    "options": [
+      "わりに (wari ni)",
+      "ほど (hodo)",
+      "せいで (sei de)",
+      "ばかり (bakari)"
+    ],
+    "ans": 1,
+    "exp": "অনুভূতির চরম মাত্রা ('এতটাই যে...') বোঝাতে V Dict + ほど বসে।",
+    "tts": "涙が出るほど嬉しかったです"
+  },
+  {
+    "id": 3014,
+    "lesson": 55,
+    "cat": "grammar",
+    "q_jp": "去年に（　）、今年は 雨が 多かったです。",
+    "q_romaji": "Kyonen ni ( ), kotoshi wa ame ga ōkatta desu.",
+    "q_bn": "গত বছরের তুলনায় এ বছর বৃষ্টি বেশি হয়েছে।",
+    "options": [
+      "ついて (tsuite)",
+      "とって (totte)",
+      "比べて (kurabete)",
+      "よって (yotte)"
+    ],
+    "ans": 2,
+    "exp": "দুটি বিষয়ের মধ্যে তুলনা ('তুলনায়') করতে Noun + に比べて বসে।",
+    "tts": "去年に比べて、今年は雨が多かったです"
+  },
+  {
+    "id": 3015,
+    "lesson": 55,
+    "cat": "grammar",
+    "q_jp": "忙しくても、電話（　）かけてください。",
+    "q_romaji": "Isogashikutemo, denwa ( ) kakete kudasai.",
+    "q_bn": "ব্যস্ত থাকলেও অন্তত একটা ফোন তো করবেন।",
+    "options": [
+      "くらい (kurai)",
+      "しか (shika)",
+      "ばかり (bakari)",
+      "ほど (hodo)"
+    ],
+    "ans": 0,
+    "exp": "ন্যূনতম প্রত্যাশা ('অন্তত এটুকু তো') বোঝাতে Noun + くらい বসে।",
+    "tts": "忙しくても、電話くらいかけてください"
+  },
+  {
+    "id": 3016,
+    "lesson": 56,
+    "cat": "grammar",
+    "q_jp": "もし 一億円 当たった（　）、何を 買いますか。",
+    "q_romaji": "Moshi ichioku-en atatta ( ), nani o kaimasu ka.",
+    "q_bn": "যদি ধরে নিই ১০ কোটি ইয়েন জিতলেন, কী কিনবেন?",
+    "options": [
+      "としたら (to shitara)",
+      "とたんに (totan ni)",
+      "ついでに (tsuide ni)",
+      "わりに (wari ni)"
+    ],
+    "ans": 0,
+    "exp": "কাল্পনিক পরিস্থিতি ধরে নিতে Plain Form + としたら বসে।",
+    "tts": "もし一億円当たったとしたら、何を買いますか"
+  },
+  {
+    "id": 3017,
+    "lesson": 56,
+    "cat": "grammar",
+    "q_jp": "健康（　）あれば、何でも できます。",
+    "q_romaji": "Kenkō ( ) areba, nan demo dekimasu.",
+    "q_bn": "শুধু স্বাস্থ্য ভালো থাকলেই সব কিছু করা সম্ভব।",
+    "options": [
+      "しか (shika)",
+      "さえ (sae)",
+      "ほど (hodo)",
+      "ばかり (bakari)"
+    ],
+    "ans": 1,
+    "exp": "একমাত্র ন্যূনতম শর্ত ('শুধু যদি... হয় তবেই') বোঝাতে ～さえ～ば বসে।",
+    "tts": "健康さえあれば、何でもできます"
+  },
+  {
+    "id": 3018,
+    "lesson": 56,
+    "cat": "grammar",
+    "q_jp": "病気に なって（　）、健康の 大切さが わかった。",
+    "q_romaji": "Byōki ni natte ( ), kenkō no taisetsusa ga wakatta.",
+    "q_bn": "অসুস্থ হওয়ার পরই প্রথমবার স্বাস্থ্যের গুরুত্ব বুঝলাম।",
+    "options": [
+      "ばかり (bakari)",
+      "うちに (uchi ni)",
+      "はじめて (hajimete)",
+      "ついでに (tsuide ni)"
+    ],
+    "ans": 2,
+    "exp": "কোনো অভিজ্ঞতার পর প্রথমবার উপলব্ধি করা বোঝাতে V て-form + はじめて বসে।",
+    "tts": "病気になってはじめて、健康の大切さがわかった"
+  },
+  {
+    "id": 3019,
+    "lesson": 57,
+    "cat": "grammar",
+    "q_jp": "今日は 暖かくて、本当に 春（　）天気ですね。",
+    "q_romaji": "Kyō wa atatakakute, hontō ni haru ( ) tenki desu ne.",
+    "q_bn": "আজ উষ্ণ এবং সত্যিই বসন্তের মতো আবহাওয়া।",
+    "options": [
+      "らしい (rashii)",
+      "はずの (hazu no)",
+      "わけの (wake no)",
+      "せいの (sei no)"
+    ],
+    "ans": 0,
+    "exp": "কোনো কিছুর প্রকৃত বৈশিষ্ট্যসুলভ রূপ বোঝাতে Noun + らしい বসে।",
+    "tts": "今日は暖かくて、本当に春らしい天気ですね"
+  },
+  {
+    "id": 3020,
+    "lesson": 57,
+    "cat": "grammar",
+    "q_jp": "彼は 毎日 勉強しているから、合格する（　）。",
+    "q_romaji": "Kare wa mainichi benkyō shite iru kara, gōkaku suru ( ).",
+    "q_bn": "সে প্রতিদিন পড়াশোনা করে, তাই নিশ্চয়ই পাস করবে।",
+    "options": [
+      "はずがない (hazu ga nai)",
+      "わけではない (wake de wa nai)",
+      "にちがいない (ni chigai nai)",
+      "わけにはいかない (wake ni wa ikanai)"
+    ],
+    "ans": 2,
+    "exp": "দৃঢ় বিশ্বাস বা নিশ্চয়তা ('নিশ্চয়ই') বোঝাতে Plain Form + にちがいない বসে।",
+    "tts": "彼は毎日勉強しているから、合格するにちがいない"
+  },
+  {
+    "id": 3021,
+    "lesson": 57,
+    "cat": "grammar",
+    "q_jp": "真面目な 彼が 嘘を つく（　）。",
+    "q_romaji": "Majime na kare ga uso o tsuku ( ).",
+    "q_bn": "তার মতো সৎ মানুষের মিথ্যা বলার কোনো কথাই নেই।",
+    "options": [
+      "にちがいない (ni chigai nai)",
+      "はずがない (hazu ga nai)",
+      "みたいだ (mitai da)",
+      "らしい (rashii)"
+    ],
+    "ans": 1,
+    "exp": "কোনো কিছুর অসম্ভবতা ('হওয়ার কথাই নেই') বোঝাতে Plain Form + はずがない বসে।",
+    "tts": "真面目な彼が嘘をつくはずがない"
+  },
+  {
+    "id": 3022,
+    "lesson": 58,
+    "cat": "grammar",
+    "q_jp": "強い 雨が 降っている（　）、試合は 行われた。",
+    "q_romaji": "Tsuyoi ame ga futte iru ( ), shiai wa okonawareta.",
+    "q_bn": "প্রবল বৃষ্টি সত্ত্বেও খেলাটি অনুষ্ঠিত হয়েছে।",
+    "options": [
+      "にもかかわらず (ni mo kakawarazu)",
+      "おかげで (okage de)",
+      "ついでに (tsuide ni)",
+      "とたんに (totan ni)"
+    ],
+    "ans": 0,
+    "exp": "আনুষ্ঠানিকভাবে 'সত্ত্বেও' বোঝাতে ～にもかかわらず ব্যবহৃত হয়।",
+    "tts": "強い雨が降っているにもかかわらず、試合は行われた"
+  },
+  {
+    "id": 3023,
+    "lesson": 58,
+    "cat": "grammar",
+    "q_jp": "この 店は 安い（　）、料理が とても 美味しい。",
+    "q_romaji": "Kono mise wa yasui ( ), ryōri ga totemo oishii.",
+    "q_bn": "এই দোকানটা সস্তা হওয়ার তুলনায় খাবার অনেক সুস্বাদু।",
+    "options": [
+      "せいで (sei de)",
+      "わりに (wari ni)",
+      "うちに (uchi ni)",
+      "最中に (saichū ni)"
+    ],
+    "ans": 1,
+    "exp": "কোনো মানদণ্ডের তুলনায় অপ্রত্যাশিত ফল ('তুলনায় বেশ') বোঝাতে ～わりに বসে।",
+    "tts": "この店は安いわりに、料理がとても美味しい"
+  },
+  {
+    "id": 3024,
+    "lesson": 58,
+    "cat": "grammar",
+    "q_jp": "スマホは 便利な（　）、目が 疲れやすいという 問題も ある。",
+    "q_romaji": "Sumaho wa benri na ( ), me ga tsukareyasui to iu mondai mo aru.",
+    "q_bn": "স্মার্টফোন একদিকে সুবিধাজনক, অন্যদিকে চোখ সহজেই ক্লান্ত হওয়ার সমস্যাও আছে।",
+    "options": [
+      "おかげで (okage de)",
+      "とたんに (totan ni)",
+      "一方で (ippō de)",
+      "ついでに (tsuide ni)"
+    ],
+    "ans": 2,
+    "exp": "কোনো বিষয়ের দুটি ভিন্ন বা বিপরীত দিক বোঝাতে ～一方で বসে।",
+    "tts": "スマホは便利な一方で、目が疲れやすいという問題もある"
+  },
+  {
+    "id": 3025,
+    "lesson": 59,
+    "cat": "grammar",
+    "q_jp": "会議の（　）電話が 鳴ってしまった。",
+    "q_romaji": "Kaigi no ( ) denwa ga natte shimatta.",
+    "q_bn": "মিটিংয়ের ঠিক মাঝখানে ফোন বেজে উঠল।",
+    "options": [
+      "最中に (saichū ni)",
+      "ついでに (tsuide ni)",
+      "わりに (wari ni)",
+      "おかげで (okage de)"
+    ],
+    "ans": 0,
+    "exp": "কোনো কাজ চলাকালীন ঠিক মাঝখানে হঠাৎ কিছু ঘটলে Noun の + 最中に বসে।",
+    "tts": "会議の最中に電話が鳴ってしまった"
+  },
+  {
+    "id": 3026,
+    "lesson": 59,
+    "cat": "grammar",
+    "q_jp": "銀行へ 行く（　）、郵便局にも 寄ります。",
+    "q_romaji": "Ginkō e iku ( ), yūbinkyoku ni mo yorimasu.",
+    "q_bn": "ব্যাংকে যাওয়ার ফাঁকে পোস্ট অফিসেও ঢুঁ মারব।",
+    "options": [
+      "最中に (saichū ni)",
+      "とたんに (totan ni)",
+      "ついでに (tsuide ni)",
+      "ほど (hodo)"
+    ],
+    "ans": 2,
+    "exp": "এক কাজের সুযোগে আরেক কাজ সেরে ফেলা বোঝাতে V Dict + ついでに বসে।",
+    "tts": "銀行へ行くついでに、郵便局にも寄ります"
+  },
+  {
+    "id": 3027,
+    "lesson": 59,
+    "cat": "grammar",
+    "q_jp": "家を 出た（　）、雨が 降り出した。",
+    "q_romaji": "Ie o deta ( ), ame ga furidashita.",
+    "q_bn": "বাসা থেকে বের হওয়ার সাথে সাথেই বৃষ্টি নামল।",
+    "options": [
+      "うちに (uchi ni)",
+      "とたんに (totan ni)",
+      "ついでに (tsuide ni)",
+      "わりに (wari ni)"
+    ],
+    "ans": 1,
+    "exp": "কোনো কাজের ঠিক পরমুহূর্তেই আকস্মিক ঘটনা ঘটলে V た-form + とたんに বসে।",
+    "tts": "家を出たとたんに、雨が降り出した"
+  },
+  {
+    "id": 3028,
+    "lesson": 60,
+    "cat": "grammar",
+    "q_jp": "私（　）、家族が 一番 大切です。",
+    "q_romaji": "Watashi ( ), kazoku ga ichiban taisetsu desu.",
+    "q_bn": "আমার কাছে পরিবারই সবচেয়ে গুরুত্বপূর্ণ।",
+    "options": [
+      "にとって (ni totte)",
+      "について (ni tsuite)",
+      "として (to shite)",
+      "を通じて (o tsūjite)"
+    ],
+    "ans": 0,
+    "exp": "কারো অবস্থান বা দৃষ্টিভঙ্গি থেকে মূল্যায়ন বোঝাতে Noun + にとって বসে।",
+    "tts": "私にとって、家族が一番大切です"
+  },
+  {
+    "id": 3029,
+    "lesson": 60,
+    "cat": "grammar",
+    "q_jp": "彼は エンジニア（　）日本で 働いています。",
+    "q_romaji": "Kare wa enjinia ( ) Nihon de hataraite imasu.",
+    "q_bn": "তিনি একজন ইঞ্জিনিয়ার হিসেবে জাপানে কাজ করছেন।",
+    "options": [
+      "にとって (ni totte)",
+      "について (ni tsuite)",
+      "として (to shite)",
+      "に対して (ni taishite)"
+    ],
+    "ans": 2,
+    "exp": "পদবি, ভূমিকা বা পরিচয় ('হিসেবে') বোঝাতে Noun + として বসে।",
+    "tts": "彼はエンジニアとして日本で働いています"
+  },
+  {
+    "id": 3030,
+    "lesson": 60,
+    "cat": "grammar",
+    "q_jp": "スポーツ（　）、たくさんの 友達が できました。",
+    "q_romaji": "Supōtsu ( ), takusan no tomodachi ga dekimashita.",
+    "q_bn": "খেলাধুলার মাধ্যমে অনেক বন্ধু হয়েছে।",
+    "options": [
+      "にとって (ni totte)",
+      "を通じて (o tsūjite)",
+      "として (to shite)",
+      "わりに (wari ni)"
+    ],
+    "ans": 1,
+    "exp": "কোনো মাধ্যম বা অভিজ্ঞতার মধ্য দিয়ে কিছু ঘটা বোঝাতে Noun + を通じて বসে।",
+    "tts": "スポーツを通じて、たくさんの友達ができました"
+  },
+  {
+    "id": 3031,
+    "lesson": 61,
+    "cat": "grammar",
+    "q_jp": "病院で 二時間も（　）。",
+    "q_romaji": "Byōin de ni-jikan mo ( ).",
+    "q_bn": "হাসপাতালে আমাকে দুই ঘণ্টা ধরে অপেক্ষা করানো হয়েছে।",
+    "options": [
+      "待たされました (matasaremashita)",
+      "待たせました (matasemashita)",
+      "待ちました (machimashita)",
+      "待たれました (mataremashita)"
+    ],
+    "ans": 0,
+    "exp": "অনিচ্ছায় কোনো কাজ করতে বাধ্য হওয়া = Causative-Passive (待つ → 待たされる)।",
+    "tts": "病院で二時間も待たされました"
+  },
+  {
+    "id": 3032,
+    "lesson": 61,
+    "cat": "grammar",
+    "q_jp": "明日は 大切な 試験が あるので、休む（　）。",
+    "q_romaji": "Ashita wa taisetsu na shiken ga aru node, yasumu ( ).",
+    "q_bn": "আগামীকাল গুরুত্বপূর্ণ পরীক্ষা আছে, তাই কোনোভাবেই অনুপস্থিত থাকা যাবে না।",
+    "options": [
+      "わけではない (wake de wa nai)",
+      "わけにはいかない (wake ni wa ikanai)",
+      "はずがない (hazu ga nai)",
+      "てたまらない (te tamaranai)"
+    ],
+    "ans": 1,
+    "exp": "দায়িত্ব বা নৈতিক কারণে কিছু করা সম্ভব নয় বোঝাতে V Dict + わけにはいかない বসে।",
+    "tts": "明日は大切な試験があるので、休むわけにはいかない"
+  },
+  {
+    "id": 3033,
+    "lesson": 61,
+    "cat": "grammar",
+    "q_jp": "故郷の 家族に 会いたくて（　）。",
+    "q_romaji": "Kokyō no kazoku ni aitakute ( ).",
+    "q_bn": "দেশের পরিবারের সাথে দেখা করার জন্য মনটা ভীষণ ছটফট করছে।",
+    "options": [
+      "しかたがない (shikata ga nai)",
+      "わけではない (wake de wa nai)",
+      "たまらない (tamaranai)",
+      "にちがいない (ni chigai nai)"
+    ],
+    "ans": 2,
+    "exp": "তীব্র ও অসহ্য অনুভূতি বোঝাতে ～くて + たまらない (会いたくてたまらない) বসে।",
+    "tts": "故郷の家族に会いたくてたまらない"
+  },
+  {
+    "id": 3034,
+    "lesson": 62,
+    "cat": "grammar",
+    "q_jp": "まず、私から 企画の 説明を（　）。",
+    "q_romaji": "Mazu, watashi kara kikaku no setsumei o ( ).",
+    "q_bn": "প্রথমে আমাকে প্রকল্পটির ব্যাখ্যা করার অনুমতি দিন।",
+    "options": [
+      "させていただきます (sasete itadakimasu)",
+      "なさいます (nasaimasu)",
+      "いらっしゃいます (irasshaimasu)",
+      "おっしゃいます (osshaimasu)"
+    ],
+    "ans": 0,
+    "exp": "অনুমতি নিয়ে বিনীতভাবে নিজের কাজ করার কেইগো হলো ～させていただきます।",
+    "tts": "まず、私から企画の説明をさせていただきます"
+  },
+  {
+    "id": 3035,
+    "lesson": 62,
+    "cat": "grammar",
+    "q_jp": "いつも 大変 お世話に なって（　）。",
+    "q_romaji": "Itsumo taihen osewa ni natte ( ).",
+    "q_bn": "আপনার নিরন্তর সহযোগিতার জন্য অসংখ্য ধন্যবাদ।",
+    "options": [
+      "いらっしゃいます (irasshaimasu)",
+      "おります (orimasu)",
+      "なさいます (nasaimasu)",
+      "くださいます (kudasaimasu)"
+    ],
+    "ans": 1,
+    "exp": "নিজের চলমান অবস্থা বিনয়ের সাথে প্রকাশ করতে ～ています-এর স্থলে ～ております বসে।",
+    "tts": "いつも大変お世話になっております"
+  },
+  {
+    "id": 3036,
+    "lesson": 62,
+    "cat": "grammar",
+    "q_jp": "さきほど 電話が あり、部長は 少し 遅れる（　）。",
+    "q_romaji": "Sakihodo denwa ga ari, buchō wa sukoshi okureru ( ).",
+    "q_bn": "একটু আগে ফোন এসেছিল, ম্যানেজার জানিয়েছেন তাঁর একটু দেরি হবে।",
+    "options": [
+      "おかげです (okage desu)",
+      "せいです (sei desu)",
+      "とのことです (to no koto desu)",
+      "ばかりです (bakari desu)"
+    ],
+    "ans": 2,
+    "exp": "অন্যের কাছ থেকে প্রাপ্ত বার্তা আনুষ্ঠানিকভাবে জানাতে Plain Form + とのことです বসে।",
+    "tts": "さきほど電話があり、部長は少し遅れるとのことです"
+  }
+]

@@ -38,10 +38,18 @@ export function createTestsFeature({ getData, getActiveTab, onStopAutoPlay }) {
 
   function populateScopes(level = "N5") {
     const sel = document.getElementById("testScopeSelect");
+    const isN3 = level === "N3";
     const isN4 = level === "N4";
-    const start = isN4 ? 26 : 1;
-    const end = isN4 ? 50 : 25;
-    const groups = isN4
+    const start = isN3 ? 51 : isN4 ? 26 : 1;
+    const end = isN3 ? 62 : isN4 ? 50 : 25;
+    const groups = isN3
+      ? [
+          ["all", "সব পাঠ (Lessons 51–62)"],
+          ["51-54", "Lessons 51–54 (～について, ～ことにする, ～おかげで/せいで)"],
+          ["55-58", "Lessons 55–58 (～ほど, ～としたら, ～らしい/にちがいない, ～わりに)"],
+          ["59-62", "Lessons 59–62 (～最中に/たとたん, ～にとって, 使役受身, Advanced Keigo)"]
+        ]
+      : isN4
       ? [
           ["all", "সব পাঠ (Lessons 26–50)"],
           ["26-30", "Lessons 26–30 (～んです, Potential, ～てある/おく)"],

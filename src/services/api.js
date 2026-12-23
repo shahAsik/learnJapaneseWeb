@@ -1,6 +1,9 @@
 // Static GitHub Pages API adapter — loads N5 & N4 JSON directly & persists progress/custom words in localStorage
 function lvlDir(level = "N5") {
-  return String(level).toUpperCase() === "N4" ? "n4" : "n5";
+  const up = String(level).toUpperCase();
+  if (up === "N3") return "n3";
+  if (up === "N4") return "n4";
+  return "n5";
 }
 
 async function loadStaticJson(path) {
@@ -50,7 +53,7 @@ export const api = {
     const item = {
       id: Date.now(),
       level,
-      lesson: Number(payload.lesson) || (level === "N4" ? 26 : 1),
+      lesson: Number(payload.lesson) || (level === "N3" ? 51 : level === "N4" ? 26 : 1),
       jp: String(payload.jp || "").trim(),
       romaji: String(payload.romaji || "").trim(),
       bn_pron: String(payload.bn_pron || "").trim(),

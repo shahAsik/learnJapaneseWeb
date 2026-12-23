@@ -109,7 +109,7 @@ export function createVocabFeature({ getVocab, getStories, getState, onProgressC
   function render() {
     const { currentLesson, isFlashcard, level } = getState();
     const list = getFiltered();
-    const rangeTxt = level === "N4" ? "Lessons 26–50" : "Lessons 1–25";
+    const rangeTxt = level === "N3" ? "Lessons 51–62" : level === "N4" ? "Lessons 26–50" : "Lessons 1–25";
     document.getElementById("showingCount").textContent =
       (currentLesson === 0 ? `সকল পাঠ (${rangeTxt})` : `Lesson ${currentLesson}`) +
       ` — মোট ${list.length}টি শব্দ দেখাচ্ছে`;

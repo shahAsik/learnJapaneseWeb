@@ -1,7 +1,7 @@
 import { speakText } from "../../services/speech.js";
 
 export function getGrammarOrder(level) {
-  const start = level === "N4" ? 26 : 1;
+  const start = level === "N3" ? 51 : level === "N4" ? 26 : 1;
   return ["intro", ...Array.from({ length: 25 }, (_, i) => String(start + i)), "summary"];
 }
 
