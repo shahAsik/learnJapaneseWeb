@@ -3459,8 +3459,8 @@
     "romaji": "sono hō ga",
     "bn_pron": "সোনো হোউ গা",
     "kanji": "",
-    "en": "that is more...",
-    "bn": "সেটাই বরং বেশি...",
+    "en": "that is more....",
+    "bn": "সেটাই বরং বেশি....",
     "tts": "そのほうが",
     "id": 2315
   },
@@ -4086,8 +4086,8 @@
     "romaji": "sei",
     "bn_pron": "সেই",
     "kanji": "～製",
-    "en": "made in ...",
-    "bn": "...-এ তৈরি",
+    "en": "made in ....",
+    "bn": "....-এ তৈরি",
     "tts": "～せい",
     "id": 2372
   },
@@ -4284,8 +4284,8 @@
     "romaji": "gōshitsu",
     "bn_pron": "গোউশিৎসু",
     "kanji": "～号室",
-    "en": "room number ...",
-    "bn": "... নম্বর কক্ষ",
+    "en": "room number ....",
+    "bn": ".... নম্বর কক্ষ",
     "tts": "～ごうしつ",
     "id": 2390
   },
@@ -5791,8 +5791,8 @@
     "romaji": "bai",
     "bn_pron": "বাই",
     "kanji": "～倍",
-    "en": "... times (double/triple)",
-    "bn": "... গুণ",
+    "en": ".... times (double/triple)",
+    "bn": ".... গুণ",
     "tts": "～ばい",
     "id": 2527
   },

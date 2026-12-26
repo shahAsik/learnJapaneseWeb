@@ -116,8 +116,8 @@
     "romaji": "~jin",
     "bn_pron": "জিন",
     "kanji": "〜⼈",
-    "en": "Suffix meaning \"a national of\". e.g .. アメリカじん、an American",
-    "bn": "নাগরিক (কোন দেশের নাগরিক বঝুাতে ঐ দেশের নামের পরে বসে যেমন: আমেরিকান)",
+    "en": "Suffix meaning \"a national of\". e.g ... アメリカじん、an American",
+    "bn": "নাগরিক (কোন দেশের নাগরিক বুঝাতে ঐ দেশের নামের পরে বসে যেমন: আমেরিকান)",
     "tts": "じん"
   },
   {
@@ -160,8 +160,8 @@
     "romaji": "kaishain",
     "bn_pron": "কাইশাইন",
     "kanji": "会社員",
-    "en": "Com pany employee",
-    "bn": "কোম্পানি কমর্চারী",
+    "en": "Company employee",
+    "bn": "কোম্পানি কর্মচারী",
     "tts": "かいしゃいん"
   },
   {
@@ -171,8 +171,8 @@
     "romaji": "shain",
     "bn_pron": "শাইন",
     "kanji": "社員",
-    "en": "Employee of ~ com pany",
-    "bn": "কমর্চারী (কোম্পানির নাম)",
+    "en": "Employee of ~ company",
+    "bn": "কর্মচারী (কোম্পানির নাম)",
     "tts": "しゃいん"
   },
   {
@@ -183,7 +183,7 @@
     "bn_pron": "গিনকোউইন",
     "kanji": "銀⾏員",
     "en": "Bank employee",
-    "bn": "ব্যাংক কমর্চারী",
+    "bn": "ব্যাংক কর্মচারী",
     "tts": "ぎんこういん"
   },
   {
@@ -282,7 +282,7 @@
     "bn_pron": "নানসাই (ওইকুৎসু)",
     "kanji": "何歳",
     "en": "How old (おいくつ is the polite equivalent of なんさい)",
-    "bn": "কত বছর বয়স ?",
+    "bn": "কত বছর বয়স?",
     "tts": "なんさい、おいくつ"
   },
   {
@@ -315,7 +315,7 @@
     "bn_pron": "শিৎসুরেইদেসুগা",
     "kanji": "失礼ですが",
     "en": "Excuse me, but",
-    "bn": "দঃুখিত/ মাফ করবেন, কিন্তু",
+    "bn": "দুঃখিত/ মাফ করবেন, কিন্তু",
     "tts": "しつれいですが"
   },
   {
@@ -323,10 +323,10 @@
     "lesson": 1,
     "jp": "おなまえは？",
     "romaji": "onamaeha?",
-    "bn_pron": "ওনামায়েওয়া ?",
+    "bn_pron": "ওনামায়েওয়া?",
     "kanji": "お名前は？",
-    "en": "May I have your name ?",
-    "bn": "আপনার নাম জানতে পারি কি ?",
+    "en": "May I have your name?",
+    "bn": "আপনার নাম জানতে পারি কি?",
     "tts": "おなまえは？"
   },
   {
@@ -369,7 +369,7 @@
     "romaji": "~karakimashita.",
     "bn_pron": "কারা কিমাশিতা",
     "kanji": "〜から来ました。",
-    "en": "I came (com e) from ~.",
+    "en": "I came (come) from ~.",
     "bn": "আমি ~ এসেছি",
     "tts": "からきました"
   },
@@ -392,7 +392,7 @@
     "bn_pron": "ইগিরিসু",
     "kanji": "",
     "en": "U.K.",
-    "bn": "যক্তুরাজ্য , ইউ.কে.",
+    "bn": "যুক্তরাজ্য, ইউ.কে.",
     "tts": "イギリス"
   },
   {
@@ -798,7 +798,7 @@
     "romaji": "konpyūtā",
     "bn_pron": "কোনপিউতা",
     "kanji": "",
-    "en": "Com puter",
+    "en": "Computer",
     "bn": "কম্পিউটার",
     "tts": "コンピュータ"
   },
@@ -809,7 +809,7 @@
     "romaji": "jidōsha",
     "bn_pron": "জিদৌশা",
     "kanji": "⾃動⾞",
-    "en": "Autom obile, car",
+    "en": "Automobile, car",
     "bn": "অটোমোবাইল, গাড়ি",
     "tts": "じどうしゃ"
   },
@@ -920,7 +920,7 @@
     "bn_pron": "সৌদেসকা",
     "kanji": "",
     "en": "I see. / Is that so?",
-    "bn": "আমি দেখি / তাই নাকি ?",
+    "bn": "আমি দেখি / তাই নাকি?",
     "tts": "そうですか"
   },
   {
@@ -952,7 +952,7 @@
     "romaji": "dōzo",
     "bn_pron": "দৌজো",
     "kanji": "",
-    "en": "Please./Here you are. (used when offering som eone som ething)",
+    "en": "Please./Here you are. (used when offering someone something)",
     "bn": "দয়া করে / আপনি এখানে। (কাউকে কোন কিছু অফার করার ক্ষেত্রে বসে)",
     "tts": "どうぞ"
   },
@@ -1128,7 +1128,7 @@
     "romaji": "kaigishitsu",
     "bn_pron": "কাইগিশিৎসু",
     "kanji": "会議室",
-    "en": "Conference room , assembly room",
+    "en": "Conference room, assembly room",
     "bn": "সমাবেশ কক্ষ, মিটিং রুম",
     "tts": "かいぎしつ"
   },
@@ -1227,7 +1227,7 @@
     "romaji": "kaisha",
     "bn_pron": "কাইশা",
     "kanji": "会社",
-    "en": "Com pany",
+    "en": "Company",
     "bn": "কোম্পানি",
     "tts": "かいしゃ"
   },
@@ -1238,7 +1238,7 @@
     "romaji": "uchi",
     "bn_pron": "উচি",
     "kanji": "家",
-    "en": "House, hom e",
+    "en": "House, home",
     "bn": "বাড়ি",
     "tts": "うち"
   },
@@ -1360,7 +1360,7 @@
     "bn_pron": "ইকুরা",
     "kanji": "",
     "en": "How much",
-    "bn": "কত ?",
+    "bn": "কত?",
     "tts": "いくら"
   },
   {
@@ -1404,7 +1404,7 @@
     "bn_pron": "সুমিমাসেন",
     "kanji": "",
     "en": "Excuse me.",
-    "bn": "দঃুখিত / মাফ করবেন",
+    "bn": "দুঃখিত / মাফ করবেন",
     "tts": "すみません"
   },
   {
@@ -1678,8 +1678,8 @@
     "romaji": "gozen",
     "bn_pron": "গোজেন",
     "kanji": "午前",
-    "en": "A.M. , morning",
-    "bn": "রাত ১২টা থেকে দপুর ১২ টা , সকাল",
+    "en": "A.M., morning",
+    "bn": "রাত ১২টা থেকে দুপুর ১২ টা, সকাল",
     "tts": "ごぜん"
   },
   {
@@ -1690,7 +1690,7 @@
     "bn_pron": "গোগো",
     "kanji": "午後",
     "en": "P.M., afternoon",
-    "bn": "দপুর ১২ টা থেকে রাত ১২টা , বিকেল",
+    "bn": "দুপুর ১২ টা থেকে রাত ১২টা, বিকেল",
     "tts": "ごご"
   },
   {
@@ -1975,8 +1975,8 @@
     "romaji": "~made",
     "bn_pron": "〜 মাদে",
     "kanji": "",
-    "en": "Up to 〜 , until 〜",
-    "bn": "পযর্ন্ত",
+    "en": "Up to 〜, until 〜",
+    "bn": "পর্যন্ত",
     "tts": "まで"
   },
   {
@@ -2008,8 +2008,8 @@
     "romaji": "taihendesune.",
     "bn_pron": "তাইহেনদেসনে",
     "kanji": "⼤変ですね。",
-    "en": "That's tough, isn't it ? (used to expressing sympathy)",
-    "bn": "এটা কঠিন , তাই না ? (সহানুভূতি প্রকাশে ব্যবহার হয় )",
+    "en": "That's tough, isn't it? (used to expressing sympathy)",
+    "bn": "এটা কঠিন, তাই না? (সহানুভূতি প্রকাশে ব্যবহার হয়)",
     "tts": "たいへんですね"
   },
   {
@@ -2151,7 +2151,7 @@
     "romaji": "kimasu",
     "bn_pron": "কিমাস",
     "kanji": "来ます",
-    "en": "Com e",
+    "en": "Come",
     "bn": "আসা",
     "tts": "きます"
   },
@@ -2162,7 +2162,7 @@
     "romaji": "kaerimasu",
     "bn_pron": "কায়েরিমাস",
     "kanji": "帰ります",
-    "en": "Go hom e, return",
+    "en": "Go home, return",
     "bn": "ফিরে যাওয়া/ আসা",
     "tts": "かえります"
   },
@@ -2723,7 +2723,7 @@
     "romaji": "dōitashimashite",
     "bn_pron": "দৌইতাশিমাশিতে",
     "kanji": "",
-    "en": "You're welcom e./ Don't mention it.",
+    "en": "You're welcome./ Don't mention it.",
     "bn": "আপনাকে স্বাগতম",
     "tts": "どういたしまして"
   },
@@ -2811,7 +2811,7 @@
     "romaji": "suimasu [tabakoo~]",
     "bn_pron": "সুইমাস [তাবাকো ও 〜]",
     "kanji": "吸います",
-    "en": "Smoke [ a cigarette ]",
+    "en": "Smoke [a cigarette]",
     "bn": "ধমুপান করা",
     "tts": "すいます"
   },
@@ -2877,8 +2877,8 @@
     "romaji": "torimasu [shashino~]",
     "bn_pron": "তোরিমাস [শাশিন ও 〜]",
     "kanji": "取ります [写真を〜]",
-    "en": "Take [ a photograph ]",
-    "bn": "তোলা [ ছবি ]",
+    "en": "Take [a photograph]",
+    "bn": "তোলা [ছবি]",
     "tts": "とります"
   },
   {
@@ -2899,8 +2899,8 @@
     "romaji": "aimasu [tomodachini~]",
     "bn_pron": "আইমাস [তোমোদাচিনি〜]",
     "kanji": "会います [友達に〜]",
-    "en": "Meet [ a friend ]",
-    "bn": "সাক্ষাৎ করা [ বন্ধুর সাথে ]",
+    "en": "Meet [a friend]",
+    "bn": "সাক্ষাৎ করা [বন্ধুর সাথে]",
     "tts": "あいます"
   },
   {
@@ -3119,7 +3119,7 @@
     "romaji": "CD",
     "bn_pron": "সিডি",
     "kanji": "",
-    "en": "CD, Com pact Disc",
+    "en": "CD, Compact Disc",
     "bn": "সিডি",
     "tts": "CD"
   },
@@ -3196,7 +3196,7 @@
     "romaji": "shukudai",
     "bn_pron": "শুকুদাই",
     "kanji": "宿題",
-    "en": "Hom ework",
+    "en": "Homework",
     "bn": "বাড়ির কাজ",
     "tts": "しゅくだい"
   },
@@ -3241,7 +3241,7 @@
     "bn_pron": "নানি",
     "kanji": "何",
     "en": "What",
-    "bn": "কি, কী ?",
+    "bn": "কি, কী?",
     "tts": "なに"
   },
   {
@@ -3284,7 +3284,7 @@
     "romaji": "tokidoki",
     "bn_pron": "তোকিদোকি",
     "kanji": "時々",
-    "en": "Som etimes",
+    "en": "Sometimes",
     "bn": "মাঝেমাঝে",
     "tts": "ときどき"
   },
@@ -3339,8 +3339,8 @@
     "romaji": "nandesuka.",
     "bn_pron": "নানদেসকা",
     "kanji": "何ですか。",
-    "en": "Yes ?",
-    "bn": "হ্যা, কি হয়েছে ?",
+    "en": "Yes?",
+    "bn": "হ্যা, কি হয়েছে?",
     "tts": "なんですか"
   },
   {
@@ -3348,10 +3348,10 @@
     "lesson": 6,
     "jp": "じゃ、また [あした]",
     "romaji": "ja, mata [ashita]",
-    "bn_pron": "জা, মাতা [ আশিতা ]",
+    "bn_pron": "জা, মাতা [আশিতা]",
     "kanji": "",
-    "en": "See you [ tom orrow ]",
-    "bn": "দেখা হবে [ আগামীকাল ]",
+    "en": "See you [tom orrow]",
+    "bn": "দেখা হবে [আগামীকাল]",
     "tts": "じゃ、また あした"
   },
   {
@@ -3458,10 +3458,10 @@
     "lesson": 7,
     "jp": "かけます Ⅱ [でんわ を〜]",
     "romaji": "kakemasu [denwa o~]",
-    "bn_pron": "কাকেমাস [দেনওয়া ও ]",
+    "bn_pron": "কাকেমাস [দেনওয়া ও]",
     "kanji": "[電話 を〜]",
-    "en": "Make [ a telephone call ]",
-    "bn": "তৈরি করা [ টেলিফোন কল করা]",
+    "en": "Make [a telephone call]",
+    "bn": "তৈরি করা [টেলিফোন কল করা]",
     "tts": "かけます"
   },
   {
@@ -3559,7 +3559,7 @@
     "romaji": "pasokon",
     "bn_pron": "পাসোকোন",
     "kanji": "",
-    "en": "Personal com puter",
+    "en": "Personal computer",
     "bn": "ব্যক্তিগত কম্পিউটার",
     "tts": "パソコン"
   },
@@ -3724,7 +3724,7 @@
     "romaji": "otōsan",
     "bn_pron": "ওতৌসান",
     "kanji": "お⽗さん",
-    "en": "Som eone else's father",
+    "en": "Someone else's father",
     "bn": "অন্যের বাবা",
     "tts": "おとうさん"
   },
@@ -3735,7 +3735,7 @@
     "romaji": "okaasan",
     "bn_pron": "ওকাআসান",
     "kanji": "お⺟さん",
-    "en": "Som eone else's mother",
+    "en": "Someone else's mother",
     "bn": "অন্যের মা",
     "tts": "おかあさん"
   },
@@ -3779,8 +3779,8 @@
     "romaji": "[~,] sutekidesune",
     "bn_pron": "সুতেকিদেসনে",
     "kanji": "",
-    "en": "What a nice [ 〜 ]",
-    "bn": "কি সুন্দর [ 〜 !]",
+    "en": "What a nice [〜]",
+    "bn": "কি সুন্দর [〜!]",
     "tts": "すてきですね"
   },
   {
@@ -3790,8 +3790,8 @@
     "romaji": "gomenkudasai",
     "bn_pron": "গোমেন কুদাসাই",
     "kanji": "",
-    "en": "Excuse me./ Anybody hom e ?/ May I com e in ? (an expression used by a visitor)",
-    "bn": "মাফ করবেন / বাড়িতে কেউ আছেন? আমি কি ভেতরে আসতে পারি? (দশর্নার্থী জিজ্ঞাসা করে)",
+    "en": "Excuse me./ Anybody home?/ May I come in? (an expression used by a visitor)",
+    "bn": "মাফ করবেন / বাড়িতে কেউ আছেন? আমি কি ভেতরে আসতে পারি? (দর্শনার্থী জিজ্ঞাসা করে)",
     "tts": "ごめんください"
   },
   {
@@ -3801,8 +3801,8 @@
     "romaji": "irasshai",
     "bn_pron": "ইরাশ্শাই",
     "kanji": "",
-    "en": "How nice of you com e. (welcom e)",
-    "bn": "কি সুন্দর আপনি এসেছেন (স্বাগতম )",
+    "en": "How nice of you come. (welcome)",
+    "bn": "কি সুন্দর আপনি এসেছেন (স্বাগতম)",
     "tts": "いらっしゃい"
   },
   {
@@ -3812,7 +3812,7 @@
     "romaji": "dōzo oagari kudasai",
     "bn_pron": "দৌজো ওআগারি কুদাসাই",
     "kanji": "どうぞ お上がりください",
-    "en": "Do com e in.",
+    "en": "Do come in.",
     "bn": "ভেতরে আসুন",
     "tts": "どうぞ おあがり ください"
   },
@@ -3824,7 +3824,7 @@
     "bn_pron": "শিৎসুরেইশিমাস",
     "kanji": "失礼します",
     "en": "Thank you./May I? (I'm afraid I'll be disturbing you)",
-    "bn": "আপনাকে ধন্যবাদ./ আমি কি ? (ভয় করছে আপনাকে বিরক্ত করবো )",
+    "bn": "আপনাকে ধন্যবাদ./ আমি কি? (ভয় করছে আপনাকে বিরক্ত করবো)",
     "tts": "しつれいします"
   },
   {
@@ -3834,7 +3834,7 @@
     "romaji": "[~ha] ikagadesuka.",
     "bn_pron": "[〜 ওয়া] ইকাগাদেসকা",
     "kanji": "",
-    "en": "Won't you have Would you like to have [〜]? (when offering som ething)",
+    "en": "Won't you have Would you like to have [〜]? (when offering something)",
     "bn": "তোমার তো নেই [〜]? / আপনাকে কি আরও দেবো [〜]? (যখন কিছু অফার করা হয়)",
     "tts": "いかがですか"
   },
@@ -3846,7 +3846,7 @@
     "bn_pron": "ইতাদাকিমাস",
     "kanji": "",
     "en": "Thank you./ I accept. (said before starting to eat or drink)",
-    "bn": "ধন্যবাদ./ গ্রহণ করছি । (খাবার বা পান করার শুরুতে বলতে হয়)",
+    "bn": "ধন্যবাদ./ গ্রহণ করছি। (খাবার বা পান করার শুরুতে বলতে হয়)",
     "tts": "いただきます"
   },
   {
@@ -3900,7 +3900,7 @@
     "romaji": "hansamu [na]",
     "bn_pron": "হানসামু [না]",
     "kanji": "",
-    "en": "Handsom e",
+    "en": "Handsome",
     "bn": "সুদশর্ন",
     "tts": "ハンサム な"
   },
@@ -4099,7 +4099,7 @@
     "bn_pron": "ৎসুমেতাই",
     "kanji": "冷たい",
     "en": "Cold (referring to touch)",
-    "bn": "ঠান্ডা (স্পশ র্করে , ফ্রিজিং)",
+    "bn": "ঠান্ডা (স্পর্শ করে, ফ্রিজিং)",
     "tts": "つめたい"
   },
   {
@@ -4132,7 +4132,7 @@
     "bn_pron": "তাকাই",
     "kanji": "⾼い",
     "en": "Expensive, tall, high",
-    "bn": "ব্যয়বহুল , লম্বা, উচঁু",
+    "bn": "ব্যয়বহুল, লম্বা, উঁচু",
     "tts": "たかい"
   },
   {
@@ -4252,7 +4252,7 @@
     "romaji": "sakura",
     "bn_pron": "সাকুরা",
     "kanji": "桜",
-    "en": "Cherry (blossom )",
+    "en": "Cherry (blossom)",
     "bn": "চেরি (ফুল ফোটা)",
     "tts": "さくら"
   },
@@ -4417,7 +4417,7 @@
     "romaji": "soshite",
     "bn_pron": "সোশিতে",
     "kanji": "",
-    "en": "And ( used to connect sentences)",
+    "en": "And (used to connect sentences)",
     "bn": "এবং (দিুট বাক্যকে যোগ করে)",
     "tts": "そして"
   },
@@ -4428,7 +4428,7 @@
     "romaji": "~ ga, ~",
     "bn_pron": "~ গা, ~",
     "kanji": "",
-    "en": "〜 , but 〜",
+    "en": "〜, but 〜",
     "bn": "কিন্তু",
     "tts": "が"
   },
@@ -4439,7 +4439,7 @@
     "romaji": "ogenkidesuka.",
     "bn_pron": "ওগেনকিদেসকা",
     "kanji": "お元気ですか。",
-    "en": "How are you ?",
+    "en": "How are you?",
     "bn": "কেমন আছেন/আছো?",
     "tts": "おげんきですか"
   },
@@ -4462,7 +4462,7 @@
     "bn_pron": "নিহোননো সেইকাৎসুনি নারেমাশতাকা?",
     "kanji": "⽇本の ⽣活に 慣れましたか?",
     "en": "Have you got used to the life in Japan?",
-    "bn": "আপনি কি জাপানি জীবন যাপনে অভ্যস্ত ?",
+    "bn": "আপনি কি জাপানি জীবন যাপনে অভ্যস্ত?",
     "tts": "にほんの せいかつに なれましたか?"
   },
   {
@@ -4473,7 +4473,7 @@
     "bn_pron": "মৌ ইপ্পাই ইকাগাদেসকা?",
     "kanji": "[〜,]もう ⼀ 杯 いかがでか。",
     "en": "Won't you have another cup of [〜]?",
-    "bn": "[~] আরও এক কাপ দেবো কি ?",
+    "bn": "[~] আরও এক কাপ দেবো কি?",
     "tts": "もう いっぱいいかがですか"
   },
   {
@@ -4516,7 +4516,7 @@
     "romaji": "mata irasshatte kudasai",
     "bn_pron": "মাতা ইরাশ্শাত্তে কুদাসাই",
     "kanji": "",
-    "en": "Please com e again.",
+    "en": "Please come again.",
     "bn": "দয়া করে আবার আসবেন।",
     "tts": "また いらっしゃって ください"
   },
@@ -4648,7 +4648,7 @@
     "romaji": "ryōri",
     "bn_pron": "রিয়ৌরি",
     "kanji": "料理",
-    "en": "Dish (cook ed food )",
+    "en": "Dish (cook ed food)",
     "bn": "ডিশ (রান্না করা খাবার)",
     "tts": "りょうり"
   },
@@ -4835,7 +4835,7 @@
     "romaji": "rōmaji",
     "bn_pron": "রো-মাজি",
     "kanji": "",
-    "en": "The Rom an alphabet",
+    "en": "The Roman alphabet",
     "bn": "রোমান বণর্মালা",
     "tts": "ローマジ"
   },
@@ -4879,7 +4879,7 @@
     "romaji": "yōji",
     "bn_pron": "ইয়ৌজি",
     "kanji": "⽤事",
-    "en": "Som ething to do, errand",
+    "en": "Something to do, errand",
     "bn": "কিছু করা, কাজ",
     "tts": "ようじ"
   },
@@ -4890,7 +4890,7 @@
     "romaji": "yakusoku",
     "bn_pron": "ইয়াকুসোকু",
     "kanji": "約束",
-    "en": "Appointment, prom ise",
+    "en": "Appointment, promise",
     "bn": "প্রতিশ্রু তি",
     "tts": "やくそく"
   },
@@ -4901,7 +4901,7 @@
     "romaji": "goshujin",
     "bn_pron": "গোশুজিন",
     "kanji": "ご主⼈",
-    "en": "Som eone else's husband",
+    "en": "Someone else's husband",
     "bn": "অন্যের স্বামী",
     "tts": "ごしゅじん"
   },
@@ -4923,7 +4923,7 @@
     "romaji": "okusan",
     "bn_pron": "ওকুসান",
     "kanji": "奥さん",
-    "en": "Som eone else's wife",
+    "en": "Someone else's wife",
     "bn": "অন্যের বউ",
     "tts": "おくさん"
   },
@@ -5045,7 +5045,7 @@
     "bn_pron": "জাননেন দেসনে",
     "kanji": "残念ですね",
     "en": "I'm sorry (to hear that)./ That's a pity.",
-    "bn": "দঃুখিত ( কিছু শুনে)।/ এটা সুন্দর।",
+    "bn": "দুঃখিত (কিছু শুনে)।/ এটা সুন্দর।",
     "tts": "ざんねんですね"
   },
   {
@@ -5056,7 +5056,7 @@
     "bn_pron": "সুমিমাসেন",
     "kanji": "",
     "en": "I am sorry.",
-    "bn": "আমি দঃুখিত",
+    "bn": "আমি দুঃখিত",
     "tts": "すみません"
   },
   {
@@ -5088,16 +5088,16 @@
     "romaji": "isshoni ikagadesuka",
     "bn_pron": "ইশ্শোনি ইকাগাদেসকা",
     "kanji": "",
-    "en": "Won't you join me (us) ?",
-    "bn": "(আমার/আমাদের) সাথে যোগ দিবে নাকি ?",
+    "en": "Won't you join me (us)?",
+    "bn": "(আমার/আমাদের) সাথে যোগ দিবে নাকি?",
     "tts": "いっしょに いかがですか"
   },
   {
     "id": 464,
     "lesson": 9,
-    "jp": "[〜は] ちょっと....。",
-    "romaji": "[~ha] chotto.....",
-    "bn_pron": "[~ওয়া] চোত্তো.....",
+    "jp": "[〜は] ちょっと.....。",
+    "romaji": "[~ha] chotto......",
+    "bn_pron": "[~ওয়া] চোত্তো......",
     "kanji": "",
     "en": "[~] is a bit difficult. (an euphemism used when declining an invitation)",
     "bn": "একটু সমস্যা [~]. (শ্রুতিম ধরু ভাবে আমন্ত্রণ অস্বীকার করা)",
@@ -5106,11 +5106,11 @@
   {
     "id": 465,
     "lesson": 9,
-    "jp": "だめですか 。",
+    "jp": "だめですか。",
     "romaji": "damedesuka .",
     "bn_pron": "দামে দেসকা",
     "kanji": "",
-    "en": "So you cannot (com e)?",
+    "en": "So you cannot (come)?",
     "bn": "তাহলে আপনি পারবেন না (আসতে)?",
     "tts": "だめですか"
   },
@@ -5121,7 +5121,7 @@
     "romaji": "mata kondo onegaishimasu.",
     "bn_pron": "মাতা কোনদো ওনেগাইশিমাস",
     "kanji": "また 今度 お願いします",
-    "en": "Please ask me again som e other time. (used when refusing an invitation indirectly, considering som eone's feelings)",
+    "en": "Please ask me again some other time. (used when refusing an invitation indirectly, considering someone's feelings)",
     "bn": "দয়া করে আমাকে অন্য কোন সময় বলবেন। (কারো অনুভূতি বিবেচনা করে পরোক্ষভাবে কোন আমন্ত্রণ প্রত্যাখান করা)",
     "tts": "また こんど おねがいします"
   },
@@ -5176,7 +5176,7 @@
     "romaji": "onnanohito",
     "bn_pron": "ওননানোহিতো",
     "kanji": "⼥の⼈",
-    "en": "Wom an",
+    "en": "Woman",
     "bn": "মহিলা",
     "tts": "おんなのひと"
   },
@@ -5570,7 +5570,7 @@
     "lesson": 10,
     "jp": "〜や〜、[など]",
     "romaji": "~ya~, [nado]",
-    "bn_pron": "~ইয়া ~ , [নাদো]",
+    "bn_pron": "~ইয়া ~, [নাদো]",
     "kanji": "",
     "en": "~,~, and so on",
     "bn": "~,~, এবং আরও অনেক কিছু",
@@ -5603,10 +5603,10 @@
     "lesson": 10,
     "jp": "[どうも] すみません",
     "romaji": "[dōmo] sumimasen",
-    "bn_pron": "[ দৌমো ] সুমিমাসেন",
+    "bn_pron": "[দৌমো] সুমিমাসেন",
     "kanji": "",
-    "en": "[Thank you ] Sorry",
-    "bn": "[ধন্যবাদ] দঃুখিত",
+    "en": "[Thank you] Sorry",
+    "bn": "[ধন্যবাদ] দুঃখিত",
     "tts": "どうも すみません"
   },
   {
@@ -5639,7 +5639,7 @@
     "bn_pron": "সুপাইসু কো-না-",
     "kanji": "",
     "en": "Spice corner",
-    "bn": "স্পাইস কণার্র",
+    "bn": "স্পাইস কর্নার",
     "tts": "スパイス . コーナ"
   },
   {
@@ -5661,7 +5661,7 @@
     "bn_pron": "ইমাস [কোদোমো গা ~]",
     "kanji": "[⼦供が〜]",
     "en": "Have [a child]",
-    "bn": "আছে [ বাচ্চা ]",
+    "bn": "আছে [বাচ্চা]",
     "tts": "います"
   },
   {
@@ -5669,10 +5669,10 @@
     "lesson": 11,
     "jp": "います II [にほんに 〜]",
     "romaji": "imasu [nihonni ~]",
-    "bn_pron": "ইমাস [ নিহোন নি ]",
+    "bn_pron": "ইমাস [নিহোন নি]",
     "kanji": "[⽇本に〜]",
     "en": "Stay, be [in Japan]",
-    "bn": "অবস্থান, থাকা [ জাপানে ]",
+    "bn": "অবস্থান, থাকা [জাপানে]",
     "tts": "います"
   },
   {
@@ -5683,7 +5683,7 @@
     "bn_pron": "কাকারিমাস",
     "kanji": "",
     "en": "Take (time or money)",
-    "bn": "নেওয়া , লাগা ( সময় বা টাকা)",
+    "bn": "নেওয়া, লাগা (সময় বা টাকা)",
     "tts": "かかります"
   },
   {
@@ -5691,10 +5691,10 @@
     "lesson": 11,
     "jp": "やすみます I [かいしゃを〜]",
     "romaji": "yasumimasu [kaishao~]",
-    "bn_pron": "ইয়াসুমিমাস [ কাইশা ও ~]",
+    "bn_pron": "ইয়াসুমিমাস [কাইশা ও ~]",
     "kanji": "休みます [会社を〜]",
     "en": "Take a day off [work]",
-    "bn": "ছুটি নেওয়া [ কাজ থেকে ]",
+    "bn": "ছুটি নেওয়া [কাজ থেকে]",
     "tts": "やすみます"
   },
   {
@@ -5815,7 +5815,7 @@
     "bn_pron": "ইকুৎসু",
     "kanji": "",
     "en": "How many",
-    "bn": "কয়টা ?",
+    "bn": "কয়টা?",
     "tts": "いくつ"
   },
   {
@@ -5925,7 +5925,7 @@
     "bn_pron": "কারে [রাইসু]",
     "kanji": "",
     "en": "Curry [and rice]",
-    "bn": "তরকারি [ এবং ভাত]",
+    "bn": "তরকারি [এবং ভাত]",
     "tts": "カーレ ライス"
   },
   {
@@ -6067,7 +6067,7 @@
     "romaji": "oniisan",
     "bn_pron": "ওনিইসান",
     "kanji": "お兄さん",
-    "en": "Som eone else's elder brother",
+    "en": "Someone else's elder brother",
     "bn": "অন্যের বড় ভাই",
     "tts": "おにいさん"
   },
@@ -6089,7 +6089,7 @@
     "romaji": "oneesan",
     "bn_pron": "ওনেএসান",
     "kanji": "お姉さん",
-    "en": "Som eone else's elder sister",
+    "en": "Someone else's elder sister",
     "bn": "অন্যের বড় বোন",
     "tts": "おねえさん"
   },
@@ -6111,7 +6111,7 @@
     "romaji": "otōtosan",
     "bn_pron": "ওতৌতোসান",
     "kanji": "弟さん",
-    "en": "Som eone else's younger brother",
+    "en": "Someone else's younger brother",
     "bn": "অন্যের ছোট ভাই",
     "tts": "おとうとさん"
   },
@@ -6133,7 +6133,7 @@
     "romaji": "imōtosan",
     "bn_pron": "ইমৌতোসান",
     "kanji": "妹さん",
-    "en": "Som eone else's younger sister",
+    "en": "Someone else's younger sister",
     "bn": "অন্যের ছোট বোন",
     "tts": "いもうとさん"
   },
@@ -6254,8 +6254,8 @@
     "romaji": "irasshaimase",
     "bn_pron": "ইরাশ্ শাইমাসে",
     "kanji": "",
-    "en": "Welcom e./May I help you? (a greeting to a custom er or guest entering a shop,etc.)",
-    "bn": "স্বাগতম । কিভাবে সাহায্য করতে পারি ? ( দোকানে গেস্ট বা কাষ্টমার আসলে বলা হয়)",
+    "en": "Welcome./May I help you? (a greeting to a customer or guest entering a shop,etc.)",
+    "bn": "স্বাগতম। কিভাবে সাহায্য করতে পারি? (দোকানে গেস্ট বা কাষ্টমার আসলে বলা হয়)",
     "tts": "いらっしゃいませ"
   },
   {
@@ -6265,8 +6265,8 @@
     "romaji": "ii [o] tenkidesune",
     "bn_pron": "ইই [ও] তেনকিদেসনে",
     "kanji": "いい [お] 天気ですね",
-    "en": "Nice weather, isn't it ?",
-    "bn": "সুন্দর আবহাওয়া, তাই নয় কি ?",
+    "en": "Nice weather, isn't it?",
+    "bn": "সুন্দর আবহাওয়া, তাই নয় কি?",
     "tts": "いい お てんきですね"
   },
   {
@@ -6276,8 +6276,8 @@
     "romaji": "odekakedesuka.",
     "bn_pron": "ওদেকাকেদেসকা",
     "kanji": "お出かけですか。",
-    "en": "Are you going out ?",
-    "bn": "বাইরে যাচ্ছো কি ?",
+    "en": "Are you going out?",
+    "bn": "বাইরে যাচ্ছো কি?",
     "tts": "おでかけですか"
   },
   {
@@ -6288,7 +6288,7 @@
     "bn_pron": "চোত্তো 〜 মাদে",
     "kanji": "",
     "en": "I'm just going to ~.",
-    "bn": "আমি একটু .....",
+    "bn": "আমি একটু ......",
     "tts": "ちょっとまで"
   },
   {
@@ -6298,8 +6298,8 @@
     "romaji": "itte irasshai",
     "bn_pron": "ইত্তে ইরাশ্ শাই",
     "kanji": "⾏って いらっしゃい",
-    "en": "So long.( go and com e back)",
-    "bn": "এতক্ষ ন। ( যাও এবং ফিরে এসো)",
+    "en": "So long.(go and come back)",
+    "bn": "এতক্ষ ন। (যাও এবং ফিরে এসো)",
     "tts": "いって いらっしゃい"
   },
   {
@@ -6309,7 +6309,7 @@
     "romaji": "itte mairimasu",
     "bn_pron": "ইত্তে মাইরিমাস",
     "kanji": "⾏って まいります",
-    "en": "So long. (I'm going and com ing back.)",
+    "en": "So long. (I'm going and coming back.)",
     "bn": "এতক্ষ ন। (আমি যাচ্ছি এবং ফিরে আসবো)",
     "tts": "いって まいります"
   },
@@ -6376,7 +6376,7 @@
     "bn_pron": "হাইয়াই",
     "kanji": "早い",
     "en": "Fast, early",
-    "bn": "দ্রুত , তারাতারি",
+    "bn": "দ্রুত, তারাতারি",
     "tts": "はやい"
   },
   {
@@ -6397,8 +6397,8 @@
     "romaji": "ooi [hito ga~]",
     "bn_pron": "ওওই [হিতো গা 〜]",
     "kanji": "多い [⼈が 〜]",
-    "en": "Many [ people ], much",
-    "bn": "অনেক [ মানুষ ], প্রচুর",
+    "en": "Many [people], much",
+    "bn": "অনেক [মানুষ], প্রচুর",
     "tts": "おおい"
   },
   {
@@ -6407,9 +6407,9 @@
     "jp": "すくない [ひと が 〜]",
     "romaji": "sukunai [hito ga ~]",
     "bn_pron": "সুকুনাই [হিতো গা 〜]",
-    "kanji": "少ない [⼈が 〜 ]",
-    "en": "Few [ people ], a little",
-    "bn": "কম [ মানুষ ], অল্প",
+    "kanji": "少ない [⼈が 〜]",
+    "en": "Few [people], a little",
+    "bn": "কম [মানুষ], অল্প",
     "tts": "すくない"
   },
   {
@@ -6485,7 +6485,7 @@
     "romaji": "ii [kōhīga ~]",
     "bn_pron": "ইই [কোহি গা 〜]",
     "kanji": "",
-    "en": "Prefer [ coffee ]",
+    "en": "Prefer [coffee]",
     "bn": "প্রাধান্য",
     "tts": "いい"
   },
@@ -6683,8 +6683,8 @@
     "romaji": "sashimi",
     "bn_pron": "সাশিমি",
     "kanji": "刺⾝",
-    "en": "Sashimi ( sliced raw fish)",
-    "bn": "সাশিমি ( কাচঁা মাছের পাতলা টুকরা)",
+    "en": "Sashimi (sliced raw fish)",
+    "bn": "সাশিমি (কাচঁা মাছের পাতলা টুকরা)",
     "tts": "さしみ"
   },
   {
@@ -6694,8 +6694,8 @@
     "romaji": "[o] sushi",
     "bn_pron": "[ও] সুশি",
     "kanji": "",
-    "en": "Sushi ( vinegared rice topped with raw fish)",
-    "bn": "সুশি ( ভিনেগার ভাতের সাথে কাচঁা মাছ)",
+    "en": "Sushi (vinegared rice topped with raw fish)",
+    "bn": "সুশি (ভিনেগার ভাতের সাথে কাচঁা মাছ)",
     "tts": "お すし"
   },
   {
@@ -6706,7 +6706,7 @@
     "bn_pron": "তেনপুরা",
     "kanji": "",
     "en": "Tempura (seafood and vegetables deep fried in batter)",
-    "bn": "তেম্পুরা ( মাখনে ভাজা সামুদ্রিক খাবার ও শাকসবজি )",
+    "bn": "তেম্পুরা (মাখনে ভাজা সামুদ্রিক খাবার ও শাকসবজি)",
     "tts": "てんぷら"
   },
   {
@@ -6738,7 +6738,7 @@
     "romaji": "dochira",
     "bn_pron": "দোচিরা",
     "kanji": "",
-    "en": "Which one ( between two things)",
+    "en": "Which one (between two things)",
     "bn": "কোনটা (দইুটা জিনিসের মধ্যে)",
     "tts": "どちら"
   },
@@ -6761,7 +6761,7 @@
     "bn_pron": "জেুত্তা",
     "kanji": "",
     "en": "By far",
-    "bn": "এখন পযর্ন্ত",
+    "bn": "এখন পর্যন্ত",
     "tts": "ずっと"
   },
   {
@@ -6782,7 +6782,7 @@
     "romaji": "tadaima",
     "bn_pron": "তাদাইমা",
     "kanji": "",
-    "en": "I'm hom e",
+    "en": "I'm home",
     "bn": "বাড়িতে আসছি",
     "tts": "ただいま"
   },
@@ -6793,7 +6793,7 @@
     "romaji": "okaerinasai",
     "bn_pron": "ওকায়েরিনাসাই",
     "kanji": "お帰りなさい",
-    "en": "Welcom e hom e",
+    "en": "Welcome home",
     "bn": "বাড়িতে স্বাগতম",
     "tts": "おかえりなさい"
   },
@@ -6826,8 +6826,8 @@
     "romaji": "tsukaremashita",
     "bn_pron": "ৎসুকারেমাশিতা",
     "kanji": "疲れました",
-    "en": "[ I am ] Tired.",
-    "bn": "[ আমি ] ক্লান্ত",
+    "en": "[I am] Tired.",
+    "bn": "[আমি] ক্লান্ত",
     "tts": "つかれました"
   },
   {
@@ -6892,7 +6892,7 @@
     "romaji": "mukaemasu",
     "bn_pron": "মুকায়েমাস",
     "kanji": "迎えます",
-    "en": "Go to meet, welcom e",
+    "en": "Go to meet, welcome",
     "bn": "সাক্ষাৎ করতে যাওয়া, স্বাগত জানানো",
     "tts": "むかえます"
   },
@@ -6914,8 +6914,8 @@
     "romaji": "dashimasu [tegamio~]",
     "bn_pron": "দাশিমাস [তেগামি ও 〜]",
     "kanji": "出します [⼿ 紙を〜]",
-    "en": "Send [ a letter ]",
-    "bn": "পাঠানো [ চিঠি ]",
+    "en": "Send [a letter]",
+    "bn": "পাঠানো [চিঠি]",
     "tts": "だします"
   },
   {
@@ -6925,8 +6925,8 @@
     "romaji": "hairimasu [kissaten ni~]",
     "bn_pron": "হাইরিমাস [কিস্ সাতেন নি 〜]",
     "kanji": "⼊ります [喫茶店 に〜]",
-    "en": "Enter [ a coffee shop]",
-    "bn": "প্রবেশ [ কফি দোকানে]",
+    "en": "Enter [a coffee shop]",
+    "bn": "প্রবেশ [কফি দোকানে]",
     "tts": "はいります"
   },
   {
@@ -6936,8 +6936,8 @@
     "romaji": "demasu [kissaten o~]",
     "bn_pron": "দেমাস [কিস্ সাতেন ও 〜]",
     "kanji": "出ます [喫茶店 を〜]",
-    "en": "Go out [ of a coffee shop]",
-    "bn": "বেরিয়ে যাওয়া [কফি দোকান থেকে ]",
+    "en": "Go out [of a coffee shop]",
+    "bn": "বেরিয়ে যাওয়া [কফি দোকান থেকে]",
     "tts": "でます"
   },
   {
@@ -6978,10 +6978,10 @@
     "lesson": 13,
     "jp": "さんぽします III [こうえん を〜]",
     "romaji": "sanposhimasu [kōen o~]",
-    "bn_pron": "সানপোশিমাস [কৌয়েন ও 〜 ]",
+    "bn_pron": "সানপোশিমাস [কৌয়েন ও 〜]",
     "kanji": "散歩します [公園 を〜]",
-    "en": "Take a walk [ in a park]",
-    "bn": "হাটাহাটি করা [ উদ্যানে ]",
+    "en": "Take a walk [in a park]",
+    "bn": "হাটাহাটি করা [উদ্যানে]",
     "tts": "さんぽします"
   },
   {
@@ -7002,8 +7002,8 @@
     "romaji": "hoshii",
     "bn_pron": "হোশিই",
     "kanji": "欲しい",
-    "en": "Want ( som ething)",
-    "bn": "চাওয়া ( কিছু )",
+    "en": "Want (something)",
+    "bn": "চাওয়া (কিছু)",
     "tts": "ほしい"
   },
   {
@@ -7035,8 +7035,8 @@
     "romaji": "semai",
     "bn_pron": "সেমাই",
     "kanji": "狭い",
-    "en": "Narrow, small (room , etc.)",
-    "bn": "সরু, ছোট ( রুম)",
+    "en": "Narrow, small (room, etc.)",
+    "bn": "সরু, ছোট (রুম)",
     "tts": "せまい"
   },
   {
@@ -7079,7 +7079,7 @@
     "romaji": "keizai",
     "bn_pron": "কেইজাই",
     "kanji": "経済",
-    "en": "Econom y",
+    "en": "Economy",
     "bn": "অথর্নীতি",
     "tts": "けいざい"
   },
@@ -7156,8 +7156,8 @@
     "romaji": "~goro",
     "bn_pron": "〜গোরো",
     "kanji": "",
-    "en": "About ( time )",
-    "bn": "প্রায় ( সময় )",
+    "en": "About (time)",
+    "bn": "প্রায় (সময়)",
     "tts": "ごろ"
   },
   {
@@ -7167,7 +7167,7 @@
     "romaji": "nanika",
     "bn_pron": "নানিকা",
     "kanji": "何か",
-    "en": "Som ething",
+    "en": "Something",
     "bn": "কিছু",
     "tts": "なにか"
   },
@@ -7178,7 +7178,7 @@
     "romaji": "dokoka",
     "bn_pron": "দোকোকা",
     "kanji": "",
-    "en": "Som ewhere, som e place",
+    "en": "Somewhere, some place",
     "bn": "কোথাও, কোন জায়গা",
     "tts": "どこか"
   },
@@ -7189,8 +7189,8 @@
     "romaji": "onakaga sukimashita",
     "bn_pron": "ওনাকাগা সুকিমাশিতা",
     "kanji": "",
-    "en": "( I'm ) Hungry",
-    "bn": "( আমি ) ক্ষুধার্ত",
+    "en": "(I'm) Hungry",
+    "bn": "(আমি) ক্ষুধার্ত",
     "tts": "おなかが すきました"
   },
   {
@@ -7200,8 +7200,8 @@
     "romaji": "onakaga ippaidesu",
     "bn_pron": "ওনাকাগা ইপ্পাইদেস",
     "kanji": "",
-    "en": "( I'm ) full",
-    "bn": "( আমি ) পেট ভর্তি",
+    "en": "(I'm) full",
+    "bn": "(আমি) পেট ভর্তি",
     "tts": "おなかが いっぱいです"
   },
   {
@@ -7211,8 +7211,8 @@
     "romaji": "nodoga kawakimashita",
     "bn_pron": "নোদোগা কাওয়াকিমাশিতা",
     "kanji": "",
-    "en": "( I'm ) thirsty",
-    "bn": "( আমি ) তৃষ্ণার্ত",
+    "en": "(I'm) thirsty",
+    "bn": "(আমি) তৃষ্ণার্ত",
     "tts": "のどが かわきました"
   },
   {
@@ -7233,7 +7233,7 @@
     "romaji": "sō shimashō.",
     "bn_pron": "সৌশিমাশৌ",
     "kanji": "",
-    "en": "Let's do that. ( agree with som eone's suggestion)",
+    "en": "Let's do that. (agree with someone's suggestion)",
     "bn": "করা যাক (কারও সাথে একমত হওয়া)",
     "tts": "そう しましょう"
   },
@@ -7242,9 +7242,9 @@
     "lesson": 13,
     "jp": "ごちゅうもんは?",
     "romaji": "gochūmonha?",
-    "bn_pron": "গোচু্যমোনওয়া ?",
-    "kanji": "ご注⽂は ?",
-    "en": "May I take your order ?",
+    "bn_pron": "গোচু্যমোনওয়া?",
+    "kanji": "ご注⽂は?",
+    "en": "May I take your order?",
     "bn": "আপনার নর্দিেশ পেতে পারি কি?",
     "tts": "ごちゅうもんは?"
   },
@@ -7275,9 +7275,9 @@
     "lesson": 13,
     "jp": "[しょうしょう] おまち ください",
     "romaji": "[shōshō] omachi kudasai",
-    "bn_pron": "[শৌশৌ ] ওমাচি কুদাসাই",
+    "bn_pron": "[শৌশৌ] ওমাচি কুদাসাই",
     "kanji": "[少々] お待ち ください。",
-    "en": "Please wait ( a mom ent).",
+    "en": "Please wait (a mom ent).",
     "bn": "দয়া করে একটু অপেক্ষা করুন দয়া করে।",
     "tts": "しょうしょう おまち ください"
   },
@@ -7706,19 +7706,19 @@
     "romaji": "saa",
     "bn_pron": "সাআ",
     "kanji": "",
-    "en": "Right (Encouraging som e course of action)",
+    "en": "Right (Encouraging some course of action)",
     "bn": "ডান/ঠিক (কোন কাজে উৎসাহ দেয়ার জন্য)",
     "tts": "さあ"
   },
   {
     "id": 702,
     "lesson": 14,
-    "jp": "あれ ？",
-    "romaji": "are ?",
-    "bn_pron": "আরে ?",
+    "jp": "あれ？",
+    "romaji": "are?",
+    "bn_pron": "আরে?",
     "kanji": "",
-    "en": "Oh ! (in surprise or in wonder)",
-    "bn": "ওহ ! (অবাক বা আশ্চয র্হলে)",
+    "en": "Oh! (in surprise or in wonder)",
+    "bn": "ওহ! (অবাক বা আশ্চয র্হলে)",
     "tts": "あれ ？"
   },
   {
@@ -8179,7 +8179,7 @@
     "romaji": "yamemasu [kaishao~]",
     "bn_pron": "ইয়ামেমাস [কাইশা ও 〜]",
     "kanji": "⽌めます [会社を〜]",
-    "en": "Quit or retire from [a com pany], stop, give up",
+    "en": "Quit or retire from [a company], stop, give up",
     "bn": "অবসর বা বিশ্রাম [কোম্পানি থেকে], ত্যাগ করা, ছেড়ে দেয়া",
     "tts": "やめます"
   },
@@ -8377,7 +8377,7 @@
     "romaji": "onaka",
     "bn_pron": "ওনাকা",
     "kanji": "",
-    "en": "Stom ach",
+    "en": "Stomach",
     "bn": "পেট",
     "tts": "おなか"
   },
@@ -8520,8 +8520,8 @@
     "romaji": "ohikidashidesuka.",
     "bn_pron": "ওহিকিদাশিদেসকা",
     "kanji": "お引き出しですか",
-    "en": "Are you making a withdrawal ?",
-    "bn": "আপনি কি টাকা উত্তোলন করবেন ?",
+    "en": "Are you making a withdrawal?",
+    "bn": "আপনি কি টাকা উত্তোলন করবেন?",
     "tts": "おひきだしですか"
   },
   {
@@ -8784,7 +8784,7 @@
     "romaji": "motteikimasu",
     "bn_pron": "মোত্তে ইকিমাস",
     "kanji": "持って⾏きます",
-    "en": "Take (som ething)",
+    "en": "Take (something)",
     "bn": "নিয়ে যাওয়া (কিছু)",
     "tts": "もっていきます"
   },
@@ -8795,7 +8795,7 @@
     "romaji": "mottekimasu",
     "bn_pron": "মোত্তে কিমাস",
     "kanji": "持って来ます",
-    "en": "Bring(som ething)",
+    "en": "Bring(something)",
     "bn": "নিয়ে আসা (কিছু)",
     "tts": "もってきます"
   },
@@ -8807,7 +8807,7 @@
     "bn_pron": "শিনপাইশিমাস",
     "kanji": "⼼配します",
     "en": "Worry",
-    "bn": "দঃুচিন্তা করা",
+    "bn": "দুঃচিন্তা করা",
     "tts": "しんぱいします"
   },
   {
@@ -8839,8 +8839,8 @@
     "romaji": "nomimasu [kusurio~]",
     "bn_pron": "নোমিমাস [কুসুরি ও 〜]",
     "kanji": "飲みます [薬を〜]",
-    "en": "Take [ medicine]",
-    "bn": "পান করা, নেয়া [ ঔষধ ]",
+    "en": "Take [medicine]",
+    "bn": "পান করা, নেয়া [ঔষধ]",
     "tts": "のみます"
   },
   {
@@ -8851,7 +8851,7 @@
     "bn_pron": "হাইরিমাস [ওফুরো নি 〜]",
     "kanji": "⼊ります",
     "en": "Take [a bath]",
-    "bn": "প্রবেশ করা , নেওয়া [ গোসল ]",
+    "bn": "প্রবেশ করা, নেওয়া [গোসল]",
     "tts": "はいります"
   },
   {
@@ -8925,8 +8925,8 @@
     "lesson": 17,
     "jp": "[けんこう] ほけんしょう",
     "romaji": "[kenkō] hokenshō",
-    "bn_pron": "[ কেনকৌ ] হোকেনশৌ",
-    "kanji": "[ 健康 ] 保険証",
+    "bn_pron": "[কেনকৌ] হোকেনশৌ",
+    "kanji": "[健康] 保険証",
     "en": "[Health] Insurance card",
     "bn": "[স্বাস্থ্য] ইন্স্যেুরন্স কার্ড",
     "tts": "けんこう ほけんしょう"
@@ -9015,7 +9015,7 @@
     "romaji": "~ga itaidesu.",
     "bn_pron": "~গা ইতাইদেস",
     "kanji": "〜が 痛いです",
-    "en": "( I ) have a pain [ in my ~ ]",
+    "en": "(I) have a pain [in my ~]",
     "bn": "ব্যথা (আমার ~)",
     "tts": "が いたいです"
   },
@@ -9081,7 +9081,7 @@
     "romaji": "~ madeni",
     "bn_pron": "~ মাদেনি",
     "kanji": "",
-    "en": "Before ~ , by ~ (time limit)",
+    "en": "Before ~, by ~ (time limit)",
     "bn": "পূবে,র্ মধ্যে (সময়ের সীমাবদ্ধতা)",
     "tts": "までに"
   },
@@ -9104,7 +9104,7 @@
     "bn_pron": "দৌশিমাশতাকা",
     "kanji": "",
     "en": "What's the matter?",
-    "bn": "কি ব্যাপার ?",
+    "bn": "কি ব্যাপার?",
     "tts": "どうしましたか"
   },
   {
@@ -9213,7 +9213,7 @@
     "romaji": "kengakushimasu",
     "bn_pron": "কেনগাকুশিমাস",
     "kanji": "⾒学します",
-    "en": "Visit som e place for study",
+    "en": "Visit some place for study",
     "bn": "শিক্ষার উদ্দেশ্যে কোন জায়গায় যাওয়া, শিক্ষাসফর",
     "tts": "けんがくします"
   },
@@ -9323,7 +9323,7 @@
     "romaji": "shachō",
     "bn_pron": "শাচৌ",
     "kanji": "社⻑",
-    "en": "President of a com pany",
+    "en": "President of a company",
     "bn": "কোম্পানির মালিক",
     "tts": "しゃちょう"
   },
@@ -9390,7 +9390,7 @@
     "bn_pron": "বোকুজৌ",
     "kanji": "牧場",
     "en": "Ranch, stock farm",
-    "bn": "পালক , স্টক ফার্ম",
+    "bn": "পালক, স্টক ফার্ম",
     "tts": "ぼくじょう"
   },
   {
@@ -9398,10 +9398,10 @@
     "lesson": 18,
     "jp": "ほんとうですか。",
     "romaji": "hontōdesuka.",
-    "bn_pron": "হোনতৌদেসকা ?",
+    "bn_pron": "হোনতৌদেসকা?",
     "kanji": "本当ですか。",
-    "en": "Really ?",
-    "bn": "সত্যি ?",
+    "en": "Really?",
+    "bn": "সত্যি?",
     "tts": "ほんとうですか"
   },
   {
@@ -9432,8 +9432,8 @@
     "jp": "のぼります Ⅰ [やま に〜]",
     "romaji": "noborimasu [yama ni~]",
     "bn_pron": "নোবোরিমাস [ইয়মা নি ~]",
-    "kanji": "上ります [ ⼭ に〜[",
-    "en": "Climb [ a mountain]",
+    "kanji": "上ります [⼭ に〜[",
+    "en": "Climb [a mountain]",
     "bn": "আরোহণ করা [পবর্ত]",
     "tts": "のぼります"
   },
@@ -9444,8 +9444,8 @@
     "romaji": "tomarimasu [hoteru ni~]",
     "bn_pron": "তোমারিমাস [হোতেরু নি ~]",
     "kanji": "⽌まります",
-    "en": "Stay [ at a hotel ]",
-    "bn": "অবস্থান করা, থাকা [ হোটেল ]",
+    "en": "Stay [at a hotel]",
+    "bn": "অবস্থান করা, থাকা [হোটেল]",
     "tts": "とまります"
   },
   {
@@ -9455,7 +9455,7 @@
     "romaji": "sōjishimasu",
     "bn_pron": "সৌজিশিমাস",
     "kanji": "掃除します",
-    "en": "Clean ( a room )",
+    "en": "Clean (a room)",
     "bn": "পরিষ্কার করা (রুম)",
     "tts": "そうじします"
   },
@@ -9466,8 +9466,8 @@
     "romaji": "sentakushimasu",
     "bn_pron": "সেনতাকুশিমাস",
     "kanji": "洗濯します",
-    "en": "Wash ( clothes )",
-    "bn": "ধৌত করা ( পোশাক)",
+    "en": "Wash (clothes)",
+    "bn": "ধৌত করা (পোশাক)",
     "tts": "せんたくします"
   },
   {
@@ -9488,7 +9488,7 @@
     "romaji": "narimasu",
     "bn_pron": "নারিমাস",
     "kanji": "成ります",
-    "en": "Becom e",
+    "en": "Become",
     "bn": "হওয়া",
     "tts": "なります"
   },
@@ -9631,8 +9631,8 @@
     "romaji": "ichidomo",
     "bn_pron": "ইচিদোমো",
     "kanji": "⼀度も",
-    "en": "Not once, never ( used negetive)",
-    "bn": "একবারও না, কখনো না ( নাবোধক )",
+    "en": "Not once, never (used negetive)",
+    "bn": "একবারও না, কখনো না (নাবোধক)",
     "tts": "いちども"
   },
   {
@@ -9665,7 +9665,7 @@
     "bn_pron": "ওকাগেসামাদে",
     "kanji": "",
     "en": "Thank you (expressing gratitude for help received)",
-    "bn": "ধন্যবাদ (সাহায্য পাওয়ার পর কৃতজ্ঞ তা )",
+    "bn": "ধন্যবাদ (সাহায্য পাওয়ার পর কৃতজ্ঞ তা)",
     "tts": "おかげさまで"
   },
   {
@@ -9675,7 +9675,7 @@
     "romaji": "kanpai",
     "bn_pron": "কানপাই",
     "kanji": "乾杯",
-    "en": "Bottom s up./ Cheers !",
+    "en": "Bottom s up./ Cheers!",
     "bn": "চিয়াস র্করা",
     "tts": "かんぱい"
   },
@@ -9731,7 +9731,7 @@
     "bn_pron": "মুরি [না]",
     "kanji": "無理 [な]",
     "en": "Exessive, impossible",
-    "bn": "ব্যয়বহুল , অসম্ভব",
+    "bn": "ব্যয়বহুল, অসম্ভব",
     "tts": "むり な"
   },
   {
@@ -9763,8 +9763,8 @@
     "romaji": "irimasu [bizaga~]",
     "bn_pron": "ইরিমাস [ভিজা গা ~]",
     "kanji": "要ります",
-    "en": "Need, require [ a visa ]",
-    "bn": "প্রয়োজন, দরকার [ ভিসা ]",
+    "en": "Need, require [a visa]",
+    "bn": "প্রয়োজন, দরকার [ভিসা]",
     "tts": "いります"
   },
   {
@@ -9819,7 +9819,7 @@
     "bn_pron": "বোকু",
     "kanji": "僕",
     "en": "I (informal equivalent of わたし)",
-    "bn": "আমি (ইনফরমাল ব্যবহার )",
+    "bn": "আমি (ইনফরমাল ব্যবহার)",
     "tts": "ぼく"
   },
   {
@@ -9830,7 +9830,7 @@
     "bn_pron": "কিমি",
     "kanji": "君",
     "en": "You (informal equivalent of あなた)",
-    "bn": "তুমি, তুই (ইনফরমাল ব্যবহার )",
+    "bn": "তুমি, তুই (ইনফরমাল ব্যবহার)",
     "tts": "きみ"
   },
   {
@@ -9841,7 +9841,7 @@
     "bn_pron": "~ কুন",
     "kanji": "〜君",
     "en": "Mr. (informal equivalent of 〜さん)",
-    "bn": "জনাব (ইনফরমাল ব্যবহার )",
+    "bn": "জনাব (ইনফরমাল ব্যবহার)",
     "tts": "くん"
   },
   {
@@ -9852,7 +9852,7 @@
     "bn_pron": "উন",
     "kanji": "",
     "en": "Yes (informal equivalent of はい)",
-    "bn": "হ্যা (ইনফরমাল ব্যবহার )",
+    "bn": "হ্যা (ইনফরমাল ব্যবহার)",
     "tts": "うん"
   },
   {
@@ -9863,7 +9863,7 @@
     "bn_pron": "উউন",
     "kanji": "",
     "en": "No (informal equivalent of いいえ)",
-    "bn": "না (ইনফরমাল ব্যবহার )",
+    "bn": "না (ইনফরমাল ব্যবহার)",
     "tts": "ううん"
   },
   {
@@ -9884,7 +9884,7 @@
     "romaji": "kotoba",
     "bn_pron": "কোতোবা",
     "kanji": "⾔葉",
-    "en": "Word , language",
+    "en": "Word, language",
     "bn": "শব্দ, ভাষা",
     "tts": "ことば"
   },
@@ -9895,7 +9895,7 @@
     "romaji": "bukka",
     "bn_pron": "বক্কুা",
     "kanji": "物価",
-    "en": "Com modity prices",
+    "en": "Commodity prices",
     "bn": "পণ্যের দাম",
     "tts": "ぶっか"
   },
@@ -10017,7 +10017,7 @@
     "bn_pron": "~ কেদো",
     "kanji": "",
     "en": "~, but",
-    "bn": "~, কিন্তু ( が এর ইনফরমাল ব্যবহার )",
+    "bn": "~, কিন্তু (が এর ইনফরমাল ব্যবহার)",
     "tts": "けど"
   },
   {
@@ -10025,10 +10025,10 @@
     "lesson": 20,
     "jp": "くにへかえるの？",
     "romaji": "kunihekaeruno?",
-    "bn_pron": "কুনি এ কায়েরুনো ?",
+    "bn_pron": "কুনি এ কায়েরুনো?",
     "kanji": "国へ帰るの？",
     "en": "Are you going back ti your country?",
-    "bn": "দেশে যাবেন নাকি ?",
+    "bn": "দেশে যাবেন নাকি?",
     "tts": "くにへかえるの？"
   },
   {
@@ -10036,10 +10036,10 @@
     "lesson": 20,
     "jp": "どうするの？",
     "romaji": "dōsuruno?",
-    "bn_pron": "দৌসুরুনো ?",
+    "bn_pron": "দৌসুরুনো?",
     "kanji": "",
-    "en": "What will you do ?",
-    "bn": "তুমি কি করবে ?",
+    "en": "What will you do?",
+    "bn": "তুমি কি করবে?",
     "tts": "どうするの？"
   },
   {
@@ -10049,8 +10049,8 @@
     "romaji": "dōshiyōkana.",
     "bn_pron": "দৌশিইয়োকানা",
     "kanji": "",
-    "en": "What shall I do ?",
-    "bn": "আমি কি করবো ?",
+    "en": "What shall I do?",
+    "bn": "আমি কি করবো?",
     "tts": "どうしようかな"
   },
   {
@@ -10135,7 +10135,7 @@
     "lesson": 21,
     "jp": "あります I [おまつり が〜]",
     "romaji": "arimasu [omatsuri ga~]",
-    "bn_pron": "আরিমাস [ওমাৎসুরি গা ]",
+    "bn_pron": "আরিমাস [ওমাৎসুরি গা]",
     "kanji": "[お祭り が 〜]",
     "en": "[a festival] be held, take place",
     "bn": "[উৎসব] অনুষ্ঠিত হওয়া, জায়গা",
@@ -10358,7 +10358,7 @@
     "bn_pron": "সাইকিন",
     "kanji": "最近",
     "en": "Recently, these days",
-    "bn": "সাম্প্রি তক , এইদিনগুলি",
+    "bn": "সাম্প্রি তক, এইদিনগুলি",
     "tts": "さいきん"
   },
   {
@@ -10443,9 +10443,9 @@
     "lesson": 21,
     "jp": "〜でも のみませんか。",
     "romaji": "~demo nomimasenka.",
-    "bn_pron": "〜দেমো নোমিমাসেনকা ?",
+    "bn_pron": "〜দেমো নোমিমাসেনকা?",
     "kanji": "〜でも 飲みませんか。",
-    "en": "How about drinking〜 or som ething?",
+    "en": "How about drinking〜 or something?",
     "bn": "পানীয় কিছু পান করবেন কি না অন্য কিছু 〜?",
     "tts": "でも のみませんか"
   },
@@ -10454,8 +10454,8 @@
     "lesson": 21,
     "jp": "みないと……。",
     "romaji": "minaito…….",
-    "bn_pron": "মিনাইতো… ..",
-    "kanji": "⾒ないと 。",
+    "bn_pron": "মিনাইতো… ...",
+    "kanji": "⾒ないと。",
     "en": "I've got to watch it.",
     "bn": "আমি দেখতে পেয়েছি।",
     "tts": "みないと……"
@@ -10498,10 +10498,10 @@
     "lesson": 22,
     "jp": "きます III [シャッツを〜]",
     "romaji": "kimasu [shattsuo~]",
-    "bn_pron": "কিমাস [শাৎসু ও ]",
+    "bn_pron": "কিমাস [শাৎসু ও]",
     "kanji": "着ます",
-    "en": "Put on [ shirt, etc.]",
-    "bn": "পড়া , পরিধান করা [শার্ট]",
+    "en": "Put on [shirt, etc.]",
+    "bn": "পড়া, পরিধান করা [শার্ট]",
     "tts": "きます"
   },
   {
@@ -10509,10 +10509,10 @@
     "lesson": 22,
     "jp": "はきます I [くつ を 〜]",
     "romaji": "hakimasu [kutsu o ~]",
-    "bn_pron": "হাকিমাস [ কুৎসু ও ]",
+    "bn_pron": "হাকিমাস [কুৎসু ও]",
     "kanji": "履きます",
-    "en": "Put on [ shoes, trousers, etc.]",
-    "bn": "পরিধান করা [ জতাু, ট্রাউজার ইত্যাদি।",
+    "en": "Put on [shoes, trousers, etc.]",
+    "bn": "পরিধান করা [জতাু, ট্রাউজার ইত্যাদি।",
     "tts": "はきます"
   },
   {
@@ -10520,10 +10520,10 @@
     "lesson": 22,
     "jp": "かぶきます I [ぼうし を〜]",
     "romaji": "kabukimasu [bōshi o~]",
-    "bn_pron": "কাবিুকমাস [ বৌশি ও ]",
+    "bn_pron": "কাবিুকমাস [বৌশি ও]",
     "kanji": "[帽⼦ を〜]",
-    "en": "Put on [ a hat, etc.]",
-    "bn": "পরিধান করা [ টুপি ]",
+    "en": "Put on [a hat, etc.]",
+    "bn": "পরিধান করা [টুপি]",
     "tts": "かぶきます"
   },
   {
@@ -10531,10 +10531,10 @@
     "lesson": 22,
     "jp": "かけます II [めがねを〜]",
     "romaji": "kakemasu [meganeo~]",
-    "bn_pron": "কাকেমাস [মেগানে ও ]",
+    "bn_pron": "কাকেমাস [মেগানে ও]",
     "kanji": "[眼鏡 を〜]",
-    "en": "Put on [ glasses]",
-    "bn": "পরিধান করা [ চশমা, গ্লাসেস ]",
+    "en": "Put on [glasses]",
+    "bn": "পরিধান করা [চশমা, গ্লাসেস]",
     "tts": "かけます"
   },
   {
@@ -10622,7 +10622,7 @@
     "bn_pron": "উমেদেতৌ গোজাইমাস",
     "kanji": "",
     "en": "Congratulations (at weadding, birthday, New year's day, etc.)",
-    "bn": "অভিনন্দন (বিয়ে, জন্মদিন, নববর্ষ )",
+    "bn": "অভিনন্দন (বিয়ে, জন্মদিন, নববর্ষ)",
     "tts": "おめでとう ございます"
   },
   {
@@ -10762,10 +10762,10 @@
     "lesson": 23,
     "jp": "ききます I [せんせいに〜]",
     "romaji": "kikimasu [senseini~]",
-    "bn_pron": "কিকিমাস [ সেনসেই নি ]",
+    "bn_pron": "কিকিমাস [সেনসেই নি]",
     "kanji": "聞きます [先 ⽣に〜]",
-    "en": "Ask [ the teacher]",
-    "bn": "জিজ্ঞাসা করা [ শিক্ষককে ]",
+    "en": "Ask [the teacher]",
+    "bn": "জিজ্ঞাসা করা [শিক্ষককে]",
     "tts": "ききます"
   },
   {
@@ -10806,10 +10806,10 @@
     "lesson": 23,
     "jp": "さわります I [ドアに〜]",
     "romaji": "sawarimasu [doani~]",
-    "bn_pron": "সাওয়ারিমাস [দোআ নি ]",
+    "bn_pron": "সাওয়ারিমাস [দোআ নি]",
     "kanji": "触ります",
-    "en": "Touch [ a door ]",
-    "bn": "স্পশ র্করা [দরজা ]",
+    "en": "Touch [a door]",
+    "bn": "স্পশ র্করা [দরজা]",
     "tts": "さわります"
   },
   {
@@ -10817,10 +10817,10 @@
     "lesson": 23,
     "jp": "でます II [おつり が 〜]",
     "romaji": "demasu [otsuri ga ~]",
-    "bn_pron": "দেমাস [ ওৎসুরি গা ]",
+    "bn_pron": "দেমাস [ওৎসুরি গা]",
     "kanji": "出ます [お釣が〜]",
-    "en": "[ Change ] com e out",
-    "bn": "পরিবতর্ন , বাইরে আসা",
+    "en": "[Change] come out",
+    "bn": "পরিবতর্ন, বাইরে আসা",
     "tts": "でます"
   },
   {
@@ -10828,9 +10828,9 @@
     "lesson": 23,
     "jp": "うごきます I [とけい が〜]",
     "romaji": "ugokimasu [tokei ga~]",
-    "bn_pron": "উগোকিমাস [তোকেই গা ]",
+    "bn_pron": "উগোকিমাস [তোকেই গা]",
     "kanji": "動きます [時計 が〜]",
-    "en": "[ a watch ] move, work",
+    "en": "[a watch] move, work",
     "bn": "[ঘড়ি] চলাচল করা, কাজ করা",
     "tts": "うごきます"
   },
@@ -10839,10 +10839,10 @@
     "lesson": 23,
     "jp": "あるきます I [みちを〜]",
     "romaji": "arukimasu [michio~]",
-    "bn_pron": "আরুকিমাস [মিচি ও ]",
+    "bn_pron": "আরুকিমাস [মিচি ও]",
     "kanji": "歩きます [道を〜]",
-    "en": "Walk [ along a road ]",
-    "bn": "হাটাহাটি করা [ রাস্তায় ]",
+    "en": "Walk [along a road]",
+    "bn": "হাটাহাটি করা [রাস্তায়]",
     "tts": "あるきます"
   },
   {
@@ -10852,8 +10852,8 @@
     "romaji": "watarimasu [hashio~]",
     "bn_pron": "ওয়াতারিমাস [হাশি ও]",
     "kanji": "渡ります [橋を〜]",
-    "en": "Cross [ a bridge ]",
-    "bn": "পার হওয়া [ ব্রিজ ]",
+    "en": "Cross [a bridge]",
+    "bn": "পার হওয়া [ব্রিজ]",
     "tts": "わたります"
   },
   {
@@ -10861,10 +10861,10 @@
     "lesson": 23,
     "jp": "きをつけます II [くるま に〜]",
     "romaji": "kiotsukemasu [kuruma ni~]",
-    "bn_pron": "কি ও ৎসুকেমাস [কুরুমা নি ]",
+    "bn_pron": "কি ও ৎসুকেমাস [কুরুমা নি]",
     "kanji": "気を付けます [⾞ に〜]",
     "en": "Pay attention [to cars], take care",
-    "bn": "মনোযোগ দেয়া [ গাড়ি ], যত্ন নেয়া",
+    "bn": "মনোযোগ দেয়া [গাড়ি], যত্ন নেয়া",
     "tts": "きをつけます"
   },
   {
@@ -10874,8 +10874,8 @@
     "romaji": "hikkoshishimasu",
     "bn_pron": "হিক্কোশিশিমাস",
     "kanji": "引越しします",
-    "en": "Move ( house )",
-    "bn": "স্থানান্তর করা [ বাসা ]",
+    "en": "Move (house)",
+    "bn": "স্থানান্তর করা [বাসা]",
     "tts": "ひっこしします"
   },
   {
@@ -10941,7 +10941,7 @@
     "bn_pron": "ৎসুমামি",
     "kanji": "摘み",
     "en": "Knob",
-    "bn": "হাতল , হ্যান্ডেল",
+    "bn": "হাতল, হ্যান্ডেল",
     "tts": "つまみ"
   },
   {
@@ -10996,7 +10996,7 @@
     "bn_pron": "কাদো",
     "kanji": "⾓",
     "en": "Corner",
-    "bn": "কণার্র",
+    "bn": "কর্নার",
     "tts": "かど"
   },
   {
@@ -11160,7 +11160,7 @@
     "romaji": "tsurete ikimasu",
     "bn_pron": "ৎসুরেতে ইকিমাস",
     "kanji": "連れて ⾏きます",
-    "en": "Take (som eone)",
+    "en": "Take (someone)",
     "bn": "কাউকে নিয়ে যাওয়া",
     "tts": "つれて いきます"
   },
@@ -11171,7 +11171,7 @@
     "romaji": "tsuretekimasu",
     "bn_pron": "ৎসুরেতে কিমাস",
     "kanji": "つれて来ます",
-    "en": "Bring (som eone)",
+    "en": "Bring (someone)",
     "bn": "কাউকে নিয়ে আসা",
     "tts": "つれてきます"
   },
@@ -11182,7 +11182,7 @@
     "romaji": "okurimasu [hitoo~]",
     "bn_pron": "ওকুরিমাস [হিতো ও]",
     "kanji": "送ります [⼈ を~]",
-    "en": "Escort (som eone), go with",
+    "en": "Escort (someone), go with",
     "bn": "এসকর্ট [ব্যক্তি], সাথে যাওয়া",
     "tts": "おくります"
   },
@@ -11248,7 +11248,7 @@
     "romaji": "obaasan / obaachan",
     "bn_pron": "ওবাআসান / ওবাআচান",
     "kanji": "",
-    "en": "Grandmother, old wom an",
+    "en": "Grandmother, old woman",
     "bn": "দাদী, বদ্ধৃ মহিলা",
     "tts": "おばあさん 、 おばあちゃん"
   },
@@ -11402,7 +11402,7 @@
     "romaji": "inaka",
     "bn_pron": "ইনাকা",
     "kanji": "⽥舎",
-    "en": "Countryside, hom etown",
+    "en": "Countryside, hometown",
     "bn": "গ্রামের বাড়ি",
     "tts": "いなか"
   },
